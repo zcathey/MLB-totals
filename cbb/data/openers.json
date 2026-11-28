@@ -1144,5 +1144,173 @@
   "total": 158.5,
   "seen": "2026-11-28T14:01:30.888454+00:00",
   "home": "Louisville"
+ },
+ "bb502e0e547e35d840d2acffd8e4f7dd": {
+  "home_spread": 2.75,
+  "total": 129.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Merrimack"
+ },
+ "60fe9691991c32d81c4d45707e723701": {
+  "home_spread": 1.75,
+  "total": 135.75,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Niagara"
+ },
+ "56b433db7a6487f4c917073e0c29b8f7": {
+  "home_spread": -11.0,
+  "total": 138.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Appalachian St."
+ },
+ "5acf62e5e9eebcb6ac0156a08a866933": {
+  "home_spread": 6.5,
+  "total": 154.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Dayton"
+ },
+ "44c302a7e1d52172cd67f507935fd583": {
+  "home_spread": 1.5,
+  "total": 145.25,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Massachusetts"
+ },
+ "b46825da5e84e527b98f5141b915763a": {
+  "home_spread": -2.5,
+  "total": 139.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "UMass Lowell"
+ },
+ "4569596013a2a881d7eea9f7fc92783c": {
+  "home_spread": -22.5,
+  "total": 136.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Illinois Chicago"
+ },
+ "1d2966e3aefcf699170091faaea6c2f2": {
+  "home_spread": -5.5,
+  "total": 168.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Arkansas St."
+ },
+ "9978124919a8b654fac6b9a68f496e2b": {
+  "home_spread": 2.25,
+  "total": 146.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Florida Atlantic"
+ },
+ "d8b29737cf79d52c109999aa4c38b7ef": {
+  "home_spread": -9.5,
+  "total": 148.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Green Bay"
+ },
+ "f4e648bfb8162b115001d455207c89c2": {
+  "home_spread": 3.5,
+  "total": 135.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Holy Cross"
+ },
+ "5476e4e7231b422fb650fdff973114ed": {
+  "home_spread": -16.0,
+  "total": 155.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Tulsa"
+ },
+ "80408e77ca89916ab5ef55f35855750f": {
+  "home_spread": 3.5,
+  "total": 163.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "New Mexico"
+ },
+ "b6748de5dfda41a60f48b74199808e2d": {
+  "home_spread": -9.5,
+  "total": 141.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Yale"
+ },
+ "bd343dceed9452762724af245793d0d5": {
+  "home_spread": -10.5,
+  "total": 151.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Tulane"
+ },
+ "6328f213a97d19b577596b19340bad9b": {
+  "home_spread": -19.5,
+  "total": 158.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Oregon St."
+ },
+ "aecfab9514f9020c9efd6acfdf0cec30": {
+  "home_spread": -12.5,
+  "total": 144.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Charlotte"
+ },
+ "a55f4ab51113ba687d5c93c093187efd": {
+  "home_spread": -13.0,
+  "total": 147.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Wyoming"
+ },
+ "db282dec3fa2f7783383e3624eae2b79": {
+  "home_spread": -24.5,
+  "total": 171.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Oklahoma St."
+ },
+ "79785b951a34e5e93f120e1c08537943": {
+  "home_spread": -4.5,
+  "total": 165.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Saint Louis"
+ },
+ "fa0b9a454f2baf6865f176eecdd13a69": {
+  "home_spread": -9.5,
+  "total": 152.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Boise St."
+ },
+ "ebcbfe7255c2183f8f197f3e0c7bdd16": {
+  "home_spread": -13.5,
+  "total": 134.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "East Tennessee St."
+ },
+ "3d13c908e58cf2d69913e2837efe0c8b": {
+  "home_spread": -39.25,
+  "total": 161.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Houston"
+ },
+ "b8c8f2d5afb4a12e451e2696767f04dc": {
+  "home_spread": -6.5,
+  "total": 160.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "James Madison"
+ },
+ "0bbc7d3691b970ab8f64500e6a2a9e9a": {
+  "home_spread": -16.5,
+  "total": 149.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Stanford"
+ },
+ "da0d55780ff0ae9a85b9823910888c19": {
+  "home_spread": -1.5,
+  "total": 145.0,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "SIU Edwardsville"
+ },
+ "bc36d47e7b1529ac7cad7834ff113dfc": {
+  "home_spread": -2.0,
+  "total": 150.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "Fresno St."
+ },
+ "6806538a8cb9486a624500a9e35f4e43": {
+  "home_spread": -1.5,
+  "total": 140.5,
+  "seen": "2026-11-28T20:40:40.875677+00:00",
+  "home": "North Texas"
  }
 }
