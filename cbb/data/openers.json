@@ -1312,5 +1312,35 @@
   "total": 140.5,
   "seen": "2026-11-28T20:40:40.875677+00:00",
   "home": "North Texas"
+ },
+ "1e8c2a27e68b2f6a13c4c4e835db0c96": {
+  "home_spread": -6.0,
+  "total": 133.5,
+  "seen": "2026-11-28T22:14:37.937805+00:00",
+  "home": "Fairfield"
+ },
+ "deef3786f2abac69866f66a985112e21": {
+  "home_spread": -8.0,
+  "total": 155.5,
+  "seen": "2026-11-28T22:14:37.937805+00:00",
+  "home": "Charleston"
+ },
+ "91f432a44181d0d106b6f6abf6037b94": {
+  "home_spread": -7.0,
+  "total": 148.0,
+  "seen": "2026-11-28T22:14:37.937805+00:00",
+  "home": "Sacred Heart"
+ },
+ "cba436501adcfda33c4c6e9b1339b914": {
+  "home_spread": -1.0,
+  "total": 148.0,
+  "seen": "2026-11-28T22:14:37.937805+00:00",
+  "home": "USC Upstate"
+ },
+ "58855c553b37f6a546b87f0f77309c30": {
+  "home_spread": -2.5,
+  "total": 134.0,
+  "seen": "2026-11-28T22:14:37.937805+00:00",
+  "home": "Hofstra"
  }
 }

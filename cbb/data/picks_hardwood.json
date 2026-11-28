@@ -11914,7 +11914,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": 3.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   62,
+   60
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "d1b2e22fe4fa54fcd8ac9966b38cf884",
@@ -11941,7 +11947,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -13.5,
-  "clv": -1.0
+  "clv": -1.0,
+  "final": [
+   93,
+   89
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "923661fc9ba31e71be2397b67fb56406",
@@ -11968,7 +11980,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -21.0,
-  "clv": -0.5
+  "clv": -0.5,
+  "final": [
+   42,
+   75
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "888b36820cccba73b0fffe14653301b8",
@@ -11995,7 +12013,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -25.0,
-  "clv": 1.0
+  "clv": 1.0,
+  "final": [
+   89,
+   95
+  ],
+  "final_src": "odds_api",
+  "result": "W"
  },
  {
   "event_id": "01b42eb6b1e23ee85c7d97b0c211ef15",
@@ -12022,7 +12046,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -33.0,
-  "clv": -0.2
+  "clv": -0.2,
+  "final": [
+   47,
+   88
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "f4c15568a4f2e4ddda4225f9ef6558f7",
@@ -12049,7 +12079,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -11.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   57,
+   60
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "272849edde5e6d9a5c5a87943769a3c4",
@@ -12076,7 +12112,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -3.5,
-  "clv": 0.5
+  "clv": 0.5,
+  "final": [
+   54,
+   65
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "74d396c4a2e6763a77d3f70ba178d6b9",
@@ -12157,7 +12199,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -10.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   76,
+   99
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "8ec4611ab3948ec44a5bf544d46e2be5",
@@ -12209,7 +12257,9 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -3.5,
+  "clv": 1.0
  },
  {
   "event_id": "c4d72aab67be860276350ff12a4f3a8d",
@@ -12234,7 +12284,9 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -7.0,
+  "clv": 1.0
  },
  {
   "event_id": "53f34d62a4396a78eba1a3f07bf441b8",
@@ -12259,7 +12311,9 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -6.5,
+  "clv": 0.0
  },
  {
   "event_id": "afe9b977319660e9f1e02a017df59625",
@@ -12284,7 +12338,9 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -7.0,
+  "clv": 0.5
  },
  {
   "event_id": "f9ac77918057b5ecfb5f2a1c9f49e911",
@@ -12309,7 +12365,9 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -10.0,
+  "clv": -0.5
  },
  {
   "event_id": "a7e275b0f34afb8919e072cfe61a7c2e",
@@ -12561,7 +12619,13 @@
   "site_neutral": true,
   "neutral_missed": false,
   "close": -1.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   49,
+   50
+  ],
+  "result": "P",
+  "final_src": "espn"
  },
  {
   "event_id": "a4bba989a865bb1cae29196209ac44ee",
@@ -12588,7 +12652,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -7.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   59,
+   88
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "970ac6b6a3844cdfce7fc20d35cae505",
@@ -12615,7 +12685,13 @@
   "site_neutral": true,
   "neutral_missed": false,
   "close": 1.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   83,
+   75
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "ac9fe04c3340e41135fd294d1af14bf9",
@@ -12643,5 +12719,30 @@
   "neutral_missed": false,
   "close": -4.0,
   "clv": 0.0
+ },
+ {
+  "event_id": "74d5ac66072f44d8588f37b9ba1dd114",
+  "date": "2026-11-28",
+  "tip": "2026-11-29T00:00:00Z",
+  "away": "Rider",
+  "home": "Army",
+  "side": "home",
+  "pick": "Army -7.5",
+  "line": -7.5,
+  "model_spread": -11.6,
+  "edge": -4.1,
+  "market": "against",
+  "move_at_pick": 2.0,
+  "best": {
+   "pt": -6.5,
+   "px": -110,
+   "book": "Bovada"
+  },
+  "torvik_spread": -8.8,
+  "both_models": false,
+  "neutral": false,
+  "logged": "2026-11-28T22:14:37.937805+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]
