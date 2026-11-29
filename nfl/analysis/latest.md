@@ -1,25 +1,16 @@
-# Week 12 — Black Friday, Nov 27
+# Week 12 — Sunday, Nov 29
 
-**No play today.** Broncos–Steelers is QB-flagged: Mason Rudolph starts for the benched Aaron Rodgers. Even without the flag, the model has no edge (0.6 on the spread, 0.8 on the total). Nothing was logged.
+**No plays today.** The only two games without a QB flag, Saints–Bengals and Titans–Jaguars, are below both thresholds, so the model logged nothing. Every edge on the slate is QB-flagged. It's a backup-QB Sunday: Herbert, Purdy, Maye and Carson Beck are all out ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/)).
 
-Data: the 8 AM run hadn't fired by 11:15 AM ET (the last NFL data was the 12:53 AM ET "late" run), so I started a picks run at 11:16 AM ET. It finished at 11:16. Lines OK (26 events, 8 books on today's game). Written about 11:30 AM ET, before inactives.
+Data: the 8 AM run hadn't fired by 8:40 AM ET (the last NFL data was Saturday's "late" run at 8:40 PM ET), so I started a picks run at 8:42. It finished at 8:42. Lines OK (22 events, 8 books per game). Written about 9 AM ET, before inactives.
 
 ---
 
-## Results since last night's write-up
+## Results since Friday's write-up
 
-| Pick | Market | Result | CLV* |
-|---|---|---|---|
-| Chiefs +2.5 | flat (against by kickoff) | L (10-13) | −0.5 |
-| Over 46 KC–BUF | against | L (23) | +0.5 |
+No logged picks have finished. Broncos–Steelers was QB-flagged and not logged. Final: **PIT 27, DEN 5** with Mason Rudolph starting. The model had no edge there (0.6 toward PIT, 0.8 over). PIT +4.5 would have covered easily, and the over lost (32 points in the rain).
 
-*Against nflverse's close (BUF −3, 46.5). The page shows 0.0 on the total because its last pre-game snapshot was 5:13 PM (46).
-
-Both were passes, and both lost. The weather call on the total was right: 23 points in rain and wind. The spread lost by exactly 3. At the +3 I listed as the only number worth taking, it would have pushed. At the logged +2.5 it's a loss.
-
-Eagles 39, Cowboys 38. That game was QB-flagged and not logged (the model was on PHI +8.5; it would have won).
-
-## Running record (logged picks)
+## Running record (logged picks, unchanged)
 
 | | W-L | CLV (nflverse close) |
 |---|---|---|
@@ -29,9 +20,9 @@ Eagles 39, Cowboys 38. That game was QB-flagged and not logged (the model was on
 | Against | 4-2 (2-1 spreads, 2-1 totals) | — |
 | Flat | 6-3 (5-2 spreads, 1-1 totals) | — |
 
-The page shows −0.14 for spreads and +0.08 for totals; it uses its own snapshots where it has them. Seventeen picks, CLV about zero. Thursday went 0-3, and the one endorsed play lost. Still no evidence of an edge either way.
+The page shows −0.14 (spreads) and +0.08 (totals) because it uses its own snapshots. Its agrees/against counts are spread-only (0-1 / 2-1) and it has no flat bucket. Seventeen picks with CLV about zero: still no evidence of an edge either way.
 
-## Backtest (Weeks 4–12, closing lines)
+## Backtest (Weeks 4–12, closing lines, unchanged)
 
 | | ATS | O/U |
 |---|---|---|
@@ -39,33 +30,82 @@ The page shows −0.14 for spreads and +0.08 for totals; it uses its own snapsho
 | Clean (no QB flag) | 22-18-3 (55%) | 21-17 (55%) |
 | QB-flagged | 12-14 (46%) | 8-6 |
 
-Thursday added a clean ATS loss (DET), a clean push (KC at the closing 3), a flagged ATS win (PHI) and a clean O/U loss (KC–BUF over).
+Broncos–Steelers added no backtest edge.
 
 ---
 
-## Broncos at Steelers, 3:00 PM ET (Acrisure Stadium, outdoors)
+## The card
+
+Nothing to bet, and nothing logged.
+
+---
+
+## Unflagged games (no edge)
+
+### Saints at Bengals, 1:00 PM ET (Paycor Stadium, outdoors)
 
 | | Model | Market (page open) | Edge | Move |
 |---|---|---|---|---|
-| Spread | DEN −3.9 | DEN −4.5 (−2.5) | 0.6 toward PIT | 2 toward DEN |
-| Total | 37.8 | 37 (38) | 0.8 over | 1 down |
+| Spread | CIN −8.4 | CIN −10.5 (−10) | 2.1 toward NO | 0.5 toward CIN |
+| Total | 51.4 | 48 (50.5) | 3.4 over | 2.5 down |
 
-**QB-flagged, never a play. Also no edge.** Best numbers if you're curious: PIT +5 (−110, BetMGM), DEN −4.5 (−106, Pinnacle), under 37.5 (−120, ESPN BET).
+**Below both thresholds.** The total is the closest call, but the market has already moved 2.5 points *away* from the model, and the weather explains why. DraftKings Network has 50°F, S wind 13 mph and 100% light rain ([DK Network, Nov 27](https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/)). NFLWeather has 83% at kickoff rising to 94% in the 4th, gusts of 22–27 mph, and thunderstorms possible after 4 PM ([NFLWeather](https://www.nflweather.com/games/2026/week-12/saints-at-bengals)). Even at 4+ points this would have been a market-against pass.
 
-**The 2-point move is the QB news.** The Steelers announced late Tuesday that Rodgers will be inactive and Rudolph will start ([NFL.com](https://www.nfl.com/news/aaron-rodgers-will-be-inactive-for-steelers-friday-vs-broncos-mason-rudolph-to-start)). ESPN reports it was a coaches' decision, not an injury ([ESPN, Nov 24](https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph)). The page's opener was seen Monday night, before the news. Rudolph has thrown four passes this season. The model's Pittsburgh rating is built entirely on Rodgers' 10 starts, so it can't tell us how Pittsburgh plays with Rudolph. The flag exists for exactly this case.
+Injuries ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season), [Yahoo, Nov 28](https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-parker-washington-shoulder-bhayshul-tuten-anklefoot-all-out-for-sunday-135804835.html)):
+- Saints **out**: TE Juwan Johnson. Questionable: TE Noah Fant and both starting tackles, Taliese Fuaga and Asim Richards (knees).
+- Bengals **out**: G Dalton Risner. CB Jalen Davis is doubtful. WR Tee Higgins (hamstring) is questionable; Zac Taylor says he should be fine. WR Andrei Iosivas is questionable.
+- Neither QB (Shough, Burrow) is on the report.
 
-**Weather:** 93% chance of rain, 41°F at kickoff, sustained wind 15 mph with gusts to about 35 (MySportsWeather via [The Big Lead/Yahoo, this morning](https://sports.yahoo.com/nfl/articles/broncos-vs-steelers-weather-forecast-134710647.html)). Sean Payton: "this is a weather game" ([Denver Sports](https://denversports.com/nfl/denver-broncos/sean-payton-on-black-friday-in-pittsburgh-this-is-a-weather-game)). The total has already dropped to 37. That's the same pattern as Thursday night, but here the model doesn't disagree with the market.
+Best numbers: NO +10.5 (−130, Pinnacle), under 48.5 (−108, BetRivers), over 47.5 (−113, DraftKings). The feed has CIN −8.5 (−115) at ESPN BET, 2 points off the market. That's probably an alternate line, not a real best price.
 
-**Injuries.** I couldn't find a final injury report for either team; the steelers.com result was from 2018. What I did find:
+### Titans at Jaguars, 1:00 PM ET (EverBank Stadium, outdoors)
 
-- Broncos: RB J.K. Dobbins is suspended one game for conduct detrimental to the team ([Denver Sports](https://denversports.com/nfl/denver-broncos/sean-payton-on-black-friday-in-pittsburgh-this-is-a-weather-game)). A related headline there says DL Sai'vion Jones won't play; I didn't read that article. Bo Nix is starting.
-- Steelers: the AP preview on [CBS](https://www.cbssports.com/nfl/gametracker/preview/NFL_20261127_DEN@PIT/) has Spencer Anderson replacing the injured Mason McCormick at left guard, and WR Michael Pittman Jr. possibly coming off IR. I only got a partial read of that page, so treat both as unconfirmed.
+| | Model | Market (page open) | Edge | Move |
+|---|---|---|---|---|
+| Spread | JAX −10.7 | JAX −13.5 (−14.5) | 2.8 toward TEN | 1 toward TEN |
+| Total | 51.4 | 48.5 (47.5) | 2.9 over | 1 up |
+
+**Below both thresholds,** though both markets have moved a point toward the model. Weather is a non-factor: 65°F, wind 9 mph, 0% rain ([DK Network](https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/)).
+
+Injuries ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season), [Yahoo](https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-parker-washington-shoulder-bhayshul-tuten-anklefoot-all-out-for-sunday-135804835.html)):
+- Jaguars **out**: RB Bhayshul Tuten, WR Parker Washington (shoulder), G Patrick Mekari, DE BJ Green II. C Robert Hainsey is questionable. Chris Rodriguez Jr. is the lead back.
+- Titans **out**: CB Cordale Flott, S Terrell Burgess. OT Dan Moore Jr. and G Fernando Carmona are questionable.
+- Neither QB (Ward, Lawrence) is on the report.
+
+Best numbers: TEN +14.5 (−120, FanDuel) or +13.5 elsewhere, JAX −13.5 (−109, Pinnacle).
+
+---
+
+## QB-flagged (never plays)
+
+| Game | Model edge | Market move | Flag |
+|---|---|---|---|
+| Ravens at Texans | 4.7 toward BAL (+6.5) | 0 | Brissett started 1 of 11 |
+| Jets at Dolphins | 5.0 toward MIA (+6) | 2.5 toward NYJ | McCord started 2 of 10 |
+| Falcons at Vikings | 5.3 toward ATL (+7) | 0 | Cousins started 2 of 10 |
+| Patriots at Chargers | total 13.3 over (36.5) | spread 4.75 toward NE | Uiagalelei, no starts |
+| Commanders at Cardinals | 5.5 toward ARI (+6.5); total 4.0 over | 1 toward ARI | Josh Johnson started 1 of 11 |
+| Seahawks at 49ers | 4.3 toward SF (+1) | 4 toward SEA; total 5.5 down | Mac Jones, no starts |
+| Raiders at Browns | 4.3 toward LV (+6); total 9.8 over (39) | 1.5 toward CLE; total 2.5 down | Mendoza started 2 of 11 |
+
+Giants–Colts is flagged twice (McCarthy, Richardson) and has no edge.
+
+What's behind the big moves:
+- **Patriots–Chargers:** both starters are out. Justin Herbert has a concussion, and DJ Uiagalelei makes his first NFL start ([Yahoo](https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-parker-washington-shoulder-bhayshul-tuten-anklefoot-all-out-for-sunday-135804835.html)). Drake Maye is out too ([Pats Pulpit](https://www.patspulpit.com/new-england-patriots-news/145393/patriots-vs-chargers-friday-injury-report-drake-maye-aj-brown-carlton-davis-out-christian-barmore-questionable)), along with WRs A.J. Brown and Romeo Doubs ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season)). One headline says Tommy DeVito starts ([Bettors Insider](https://bettorsinsider.com/nfl/2026/11/23/patriots-qb-drake-maye-fractures-fibula-devito-starts-vs-chargers-as-spread-drops/)); I didn't read that article. The model's 49.8 is built on Maye and Herbert. A 36.5 total is the market pricing two backups.
+- **Seahawks–49ers:** Brock Purdy (ankle) is out and Mac Jones starts ([Yahoo](https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-parker-washington-shoulder-bhayshul-tuten-anklefoot-all-out-for-sunday-135804835.html)). The forecast at Levi's is 83% light rain with wind at 15 mph ([DK Network](https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/)), which fits the 5.5-point drop in the total. Seattle is missing OT Abraham Lucas and G Quenton Nelson; SF WR Mike Evans (Achilles) is questionable ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season)).
+- **Raiders–Browns (8:20 PM):** 99% light rain, S wind 14 mph rising to W 21 by 11 PM ([DK Network](https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/)). That's the 2.5-point drop in the total, and it's the opposite of the model's 9.8 over. TE Brock Bowers (ankle) is questionable; C Jackson Powers-Johnson is out ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season)).
+- **Commanders–Cardinals:** Carson Beck (back) is out and Josh Johnson starts ([Yahoo](https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-parker-washington-shoulder-bhayshul-tuten-anklefoot-all-out-for-sunday-135804835.html)).
+- **Jets–Dolphins (2.5 toward NYJ)** and **Ravens–Texans:** I couldn't find what moved the Miami line, or a source on why Brissett is starting for Baltimore. Neither Lamar Jackson nor Tua Tagovailoa is on NFL.com's Week 12 report.
+- Vikings: WR Jordan Addison and LT Christian Darrisaw are out ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season)).
+
+**Monday preview:** Panthers at Buccaneers is unflagged with a 3.1-point edge toward CAR +3. The line has moved half a point toward TB (−2.5 to −3), against the model. It gets logged Monday morning.
 
 ---
 
 ## Data notes
 
-- **The 8 AM run missed again** (fourth straight game day). Thursday's 7 PM "late" run fired at 12:53 AM ET, after the game, so Chiefs–Bills "closed" on the page at the 5:13 PM line.
-- **The KC +2.5 / +3 gap matters.** The pick is logged at the morning line (+2.5), not at the best available number. That's why it shows as a loss instead of a push.
+- **The 8 AM run missed again,** the fifth straight game day. If the 11:30 AM "late" run is also hours late, the 1 PM games will "close" at the 8:42 AM line.
+- **The Patriots' listed starter is stale.** The page lists Drake Maye and doesn't flag New England, but Maye is out ([NFL.com](https://www.nfl.com/news/nfl-week-12-injury-report-2026-season)). The game is already blocked by the Chargers' flag, so nothing was logged. But nflverse's starter field can lag injury news, so the flag can't be trusted to catch every QB change.
+- **Off-market "best" prices:** ESPN BET's CIN −8.5 is 2 points off consensus. The best-price picker probably needs a sanity filter against alternate lines.
+- **Openers are Tuesday snapshots** (2:06 AM ET Nov 24). The Maye fibula headline is dated Nov 23, so the page's Patriots–Chargers opener may already include it. Moves measured from those openers can understate the full week's move.
 - **Totals still have no market tag** in `picks.json`. The bucket splits above are tagged by hand.
-- The model's numbers for Thursday's games have moved since they were logged (KC–BUF is now 51.0 instead of 55.2) because the ratings were refit with Thursday's results. Logged picks keep the morning numbers.
