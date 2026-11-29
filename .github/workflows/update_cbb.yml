@@ -1,10 +1,16 @@
 name: Update CBB Data
 
 on:
-  schedule:
-    - cron: '0 13 * * *'    # 8:00 AM ET  - opening snapshot + grade yesterday
-    - cron: '45 15 * * *'   # 10:45 AM ET - main run, logs model picks (analysis reads this at 11:30)
-    - cron: '30 23 * * *'   # 6:30 PM ET  - late snapshot for closing lines
+  # GitHub's scheduled runs started 4-11 hours late every day (Nov 8-28), so the schedule is off.
+  # Claude scheduled tasks dispatch this workflow on time instead:
+  #   7:45 AM ET  mode=open   - opening snapshot + grade yesterday
+  #   10:45 AM ET mode=picks  - main run, logs model picks (daily analysis reads it ~11:45)
+  #   6:15 PM ET  mode=late   - late snapshot for closing lines
+  # To go back to GitHub's schedule, restore:
+  # schedule:
+  #   - cron: '0 13 * * *'
+  #   - cron: '45 15 * * *'
+  #   - cron: '30 23 * * *'
   workflow_dispatch:
     inputs:
       mode:
