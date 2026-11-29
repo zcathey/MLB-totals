@@ -12103,7 +12103,7 @@
    89,
    95
   ],
-  "final_src": "odds_api",
+  "final_src": "espn",
   "result": "W"
  },
  {
@@ -12230,7 +12230,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -6.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   69,
+   74
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "4d3181aff49adf02f99ab8b2329d95ff",
@@ -12257,7 +12263,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -6.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   67,
+   61
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "f9ac77918057b5ecfb5f2a1c9f49e911",
@@ -12284,7 +12296,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -10.0,
-  "clv": -0.5
+  "clv": -0.5,
+  "final": [
+   92,
+   102
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "154f6ed9e99356bd23a0acd542c26f5c",
@@ -12309,7 +12327,15 @@
   "neutral": true,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": true,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   70,
+   82
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -4.5,
+  "clv": 0.5
  },
  {
   "event_id": "72a6c6f2d7b437d489d489b8850db58a",
@@ -12334,7 +12360,15 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   74,
+   75
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -9.5,
+  "clv": 1.0
  },
  {
   "event_id": "675af2e2acc87f1c2e6733db1fae1e4e",
@@ -12359,7 +12393,15 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   85,
+   80
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -6.5,
+  "clv": 0.5
  },
  {
   "event_id": "89d7f45fe31e4356f1089f7590e2f644",
@@ -12384,7 +12426,15 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   53,
+   79
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -17.5,
+  "clv": 2.0
  },
  {
   "event_id": "ec961e773c72348f784ad65dd8fd83a3",
@@ -12409,6 +12459,14 @@
   "neutral": false,
   "logged": "2026-11-28T14:01:30.888454+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   51,
+   70
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -29.5,
+  "clv": 1.0
  }
 ]
