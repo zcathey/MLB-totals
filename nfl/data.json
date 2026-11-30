@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:49:34.324171+00:00",
+ "generated_at": "2026-11-30T01:38:25.518662+00:00",
  "mode": "late",
  "season": 2026,
  "week": 12,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 13,
-  "credits_remaining": "52"
+  "events": 15,
+  "credits_remaining": "48"
  },
  "settings": {
   "points_base": 23.0,
@@ -472,30 +472,14 @@
    "started": true,
    "away_qb": "Drake Maye",
    "home_qb": "DJ Uiagalelei",
-   "books": 7,
-   "mkt_spread": 12.0,
-   "mkt_total": 44.5,
-   "spread_src": "Pinnacle",
-   "best_home": {
-    "pt": 16.5,
-    "px": -115,
-    "book": "BetMGM"
-   },
-   "best_away": {
-    "pt": -12.0,
-    "px": -115,
-    "book": "Pinnacle"
-   },
-   "best_over": {
-    "pt": 44.5,
-    "px": -109,
-    "book": "Pinnacle"
-   },
-   "best_under": {
-    "pt": 45.0,
-    "px": -115,
-    "book": "Bovada"
-   },
+   "books": 0,
+   "mkt_spread": 3.0,
+   "mkt_total": 36.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": -1.25,
    "open_total": 35.5,
    "flags": [
@@ -507,14 +491,11 @@
     "home_spread": 3.4,
     "total": 49.7
    },
-   "edge": -8.6,
-   "move": 13.2,
-   "pick": "LA Chargers +12",
-   "pick_side": "home",
-   "market": "against",
-   "total_edge": 5.2,
-   "total_move": 9.0,
-   "total_pick": "Over 44.5",
+   "edge": 0.4,
+   "move": 4.2,
+   "total_edge": 13.2,
+   "total_move": 1.0,
+   "total_pick": "Over 36.5",
    "total_side": "over",
    "blocked": true
   },
@@ -531,30 +512,14 @@
    "started": true,
    "away_qb": "Jayden Daniels",
    "home_qb": "Josh Johnson",
-   "books": 6,
-   "mkt_spread": 3.5,
-   "mkt_total": 34.5,
-   "spread_src": "median",
-   "best_home": {
-    "pt": 4.0,
-    "px": -110,
-    "book": "Bovada"
-   },
-   "best_away": {
-    "pt": -3.5,
-    "px": -118,
-    "book": "DraftKings"
-   },
-   "best_over": {
-    "pt": 33.5,
-    "px": -122,
-    "book": "BetRivers"
-   },
-   "best_under": {
-    "pt": 34.5,
-    "px": -120,
-    "book": "ESPN BET"
-   },
+   "books": 0,
+   "mkt_spread": 6.0,
+   "mkt_total": 41.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": 7.5,
    "open_total": 41.25,
    "flags": [
@@ -566,12 +531,13 @@
     "home_spread": 0.9,
     "total": 44.8
    },
-   "edge": -2.6,
-   "move": -4.0,
-   "total_edge": 10.3,
-   "total_move": -6.8,
-   "total_pick": "Over 34.5",
-   "total_side": "over",
+   "edge": -5.1,
+   "move": -1.5,
+   "pick": "Arizona +6",
+   "pick_side": "home",
+   "market": "agrees",
+   "total_edge": 3.3,
+   "total_move": 0.2,
    "blocked": true
   },
   {
@@ -587,30 +553,14 @@
    "started": true,
    "away_qb": "Sam Darnold",
    "home_qb": "Mac Jones",
-   "books": 6,
-   "mkt_spread": 13.5,
-   "mkt_total": 39.5,
-   "spread_src": "median",
-   "best_home": {
-    "pt": 14.5,
-    "px": -118,
-    "book": "DraftKings"
-   },
-   "best_away": {
-    "pt": -13.5,
-    "px": -110,
-    "book": "BetMGM"
-   },
-   "best_over": {
-    "pt": 39.5,
-    "px": -118,
-    "book": "FanDuel"
-   },
-   "best_under": {
-    "pt": 40.0,
-    "px": -110,
-    "book": "BetRivers"
-   },
+   "books": 0,
+   "mkt_spread": 1.5,
+   "mkt_total": 40.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": -3.0,
    "open_total": 46.5,
    "flags": [
@@ -623,13 +573,13 @@
     "home_spread": -3.2,
     "total": 43.2
    },
-   "edge": -16.7,
-   "move": 16.5,
-   "pick": "San Francisco +13.5",
+   "edge": -4.7,
+   "move": 4.5,
+   "pick": "San Francisco +1.5",
    "pick_side": "home",
    "market": "against",
-   "total_edge": 3.7,
-   "total_move": -7.0,
+   "total_edge": 2.7,
+   "total_move": -6.0,
    "blocked": true
   },
   {
@@ -642,32 +592,32 @@
    "away_rank": 24,
    "home_rank": 23,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Fernando Mendoza",
    "home_qb": "Deshaun Watson",
-   "books": 8,
-   "mkt_spread": -6.0,
-   "mkt_total": 38.0,
-   "spread_src": "Pinnacle",
+   "books": 6,
+   "mkt_spread": -6.5,
+   "mkt_total": 32.5,
+   "spread_src": "median",
    "best_home": {
     "pt": -6.0,
-    "px": -104,
-    "book": "Pinnacle"
+    "px": -113,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": 6.5,
-    "px": -120,
-    "book": "FanDuel"
+    "px": -118,
+    "book": "DraftKings"
    },
    "best_over": {
-    "pt": 37.0,
-    "px": -113,
-    "book": "BetOnline"
+    "pt": 31.5,
+    "px": -110,
+    "book": "Bovada"
    },
    "best_under": {
-    "pt": 38.5,
-    "px": -120,
-    "book": "FanDuel"
+    "pt": 32.5,
+    "px": -109,
+    "book": "BetRivers"
    },
    "open_spread": -4.5,
    "open_total": 41.5,
@@ -680,14 +630,14 @@
     "home_spread": -1.8,
     "total": 49.0
    },
-   "edge": 4.2,
-   "move": -1.5,
-   "pick": "Las Vegas +6",
+   "edge": 4.7,
+   "move": -2.0,
+   "pick": "Las Vegas +6.5",
    "pick_side": "away",
    "market": "against",
-   "total_edge": 11.0,
-   "total_move": -3.5,
-   "total_pick": "Over 38",
+   "total_edge": 16.5,
+   "total_move": -9.0,
+   "total_pick": "Over 32.5",
    "total_side": "over",
    "blocked": true
   },
@@ -710,13 +660,13 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -3.0,
-    "px": -108,
-    "book": "BetMGM"
+    "px": -112,
+    "book": "Pinnacle"
    },
    "best_away": {
-    "pt": 3.0,
-    "px": -104,
-    "book": "Pinnacle"
+    "pt": 3.5,
+    "px": -122,
+    "book": "Bovada"
    },
    "best_over": {
     "pt": 43.5,
@@ -2811,14 +2761,14 @@
     12
    ],
    "all_ats": {
-    "w": 60,
-    "l": 61,
+    "w": 62,
+    "l": 62,
     "p": 4,
-    "pct": 0.496
+    "pct": 0.5
    },
    "edge_ats": {
-    "w": 35,
-    "l": 34,
+    "w": 36,
+    "l": 35,
     "p": 3,
     "pct": 0.507
    },
@@ -2829,28 +2779,28 @@
     "pct": 0.55
    },
    "edge_ats_flagged": {
-    "w": 13,
-    "l": 16,
+    "w": 14,
+    "l": 17,
     "p": 0,
-    "pct": 0.448
+    "pct": 0.452
    },
    "su": {
-    "w": 78,
+    "w": 81,
     "l": 46,
     "p": 0,
-    "pct": 0.629
+    "pct": 0.638
    },
    "all_ou": {
-    "w": 63,
-    "l": 62,
+    "w": 65,
+    "l": 63,
     "p": 0,
-    "pct": 0.504
+    "pct": 0.508
    },
    "edge_ou": {
-    "w": 30,
+    "w": 32,
     "l": 23,
     "p": 0,
-    "pct": 0.566
+    "pct": 0.582
    },
    "edge_ou_clean": {
     "w": 22,
@@ -3042,10 +2992,10 @@
       "pct": 0.5
      },
      "all": {
-      "w": 3,
-      "l": 7,
+      "w": 5,
+      "l": 8,
       "p": 1,
-      "pct": 0.3
+      "pct": 0.385
      }
     }
    ]
@@ -5443,6 +5393,63 @@
     "model_total": 39.5,
     "total_line": 41.5,
     "total_edge": -2.0,
+    "ou": "L"
+   },
+   {
+    "week": 12,
+    "away": "NE",
+    "home": "LAC",
+    "model": 3.1,
+    "line": 3.0,
+    "edge": 0.1,
+    "final": [
+     35,
+     10
+    ],
+    "qb_flag": true,
+    "ats": "W",
+    "su": "W",
+    "model_total": 49.5,
+    "total_line": 36.5,
+    "total_edge": 13.0,
+    "ou": "W"
+   },
+   {
+    "week": 12,
+    "away": "WAS",
+    "home": "ARI",
+    "model": 0.6,
+    "line": 6.0,
+    "edge": -5.4,
+    "final": [
+     27,
+     17
+    ],
+    "qb_flag": true,
+    "ats": "L",
+    "su": "W",
+    "model_total": 46.0,
+    "total_line": 41.5,
+    "total_edge": 4.5,
+    "ou": "W"
+   },
+   {
+    "week": 12,
+    "away": "SEA",
+    "home": "SF",
+    "model": -3.3,
+    "line": 1.5,
+    "edge": -4.8,
+    "final": [
+     17,
+     20
+    ],
+    "qb_flag": true,
+    "ats": "W",
+    "su": "W",
+    "model_total": 43.4,
+    "total_line": 40.5,
+    "total_edge": 2.9,
     "ou": "L"
    }
   ]
