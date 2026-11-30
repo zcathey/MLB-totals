@@ -7812,5 +7812,41 @@
   "hardwood_live": -17.4,
   "torvik_total": 160.8,
   "hardwood_total_live": 161.4
+ },
+ "6806538a8cb9486a624500a9e35f4e43": {
+  "date": "2026-11-29",
+  "away": "Drake",
+  "home": "North Texas",
+  "neutral": true,
+  "close": -1.0,
+  "total": 141.5,
+  "torvik": -1.2,
+  "hardwood_live": 0.7,
+  "torvik_total": 144.2,
+  "hardwood_total_live": 144.3
+ },
+ "1980e98252fe236d7b6ba297643dc8de": {
+  "date": "2026-11-29",
+  "away": "Norfolk St.",
+  "home": "Washington",
+  "neutral": false,
+  "close": -21.0,
+  "total": 143.5,
+  "torvik": -23.1,
+  "hardwood_live": -18.5,
+  "torvik_total": 148.8,
+  "hardwood_total_live": 146.4
+ },
+ "b7e390fab133d61c3b77dc3d080068c1": {
+  "date": "2026-11-29",
+  "away": "Incarnate Word",
+  "home": "Grand Canyon",
+  "neutral": false,
+  "close": -30.5,
+  "total": 152.5,
+  "torvik": -26.7,
+  "hardwood_live": -26.4,
+  "torvik_total": 153.0,
+  "hardwood_total_live": 156.7
  }
 }

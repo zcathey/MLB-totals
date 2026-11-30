@@ -12758,7 +12758,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": 3.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   95,
+   86
+  ],
+  "final_src": "odds_api",
+  "result": "L"
  },
  {
   "event_id": "33df35f47bd149098cd898b120c91ea5",
@@ -12785,7 +12791,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -25.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   71,
+   93
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "b7e390fab133d61c3b77dc3d080068c1",
@@ -12810,6 +12822,14 @@
   "neutral": false,
   "logged": "2026-11-29T16:44:28.585778+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   71,
+   91
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -30.5,
+  "clv": 1.0
  }
 ]
