@@ -2,7 +2,7 @@
 
 The one play the daily write-up rates highest. Paper trades until about mid-December. The line is the number at write-up time. "Close" is the closing home spread from `data/closers.json`. Nov 12 and Nov 17 are backfilled from the write-ups that named a top play.
 
-**Record: 7-5-1**
+**Record: 8-5-1**
 
 | Date | Best bet | Line (book) | Final | Close | Result |
 |---|---|---|---|---|---|
@@ -19,4 +19,5 @@ The one play the daily write-up rates highest. Paper trades until about mid-Dece
 | 2026-11-27 | Bowling Green at Indiana | +22.5 (BetRivers −108) | 57-93 | IND −22.5 | L |
 | 2026-11-28 | Ball St. at Southern Indiana | +3.5 (FanDuel −120) | 62-60 | USI +3 | W |
 | 2026-11-29 | Canisius at Illinois Chicago | +22.5 (Bovada −110) | 66-83 | UIC −22 | W |
-| 2026-11-30 | Montana at Arizona St. | +22.5 (FanDuel −110) |  |  | pending |
+| 2026-11-30 | Montana at Arizona St. | +22.5 (FanDuel −110) | 57-72 | ASU −21 | W |
+| 2026-12-01 | Wisconsin at Northwestern | +6.5 (BetRivers −113) |  |  | pending |
