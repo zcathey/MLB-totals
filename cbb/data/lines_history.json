@@ -7968,5 +7968,41 @@
   "hardwood_live": -15.8,
   "torvik_total": 142.9,
   "hardwood_total_live": 147.0
+ },
+ "0a6251bbd1c02694ce071d2784338bbb": {
+  "date": "2026-12-01",
+  "away": "Southern Indiana",
+  "home": "West Georgia",
+  "neutral": false,
+  "close": -3.0,
+  "total": 147.0,
+  "torvik": -1.5,
+  "hardwood_live": 11.4,
+  "torvik_total": 147.4,
+  "hardwood_total_live": 150.2
+ },
+ "51d22203600b070da50c4e4e3eb46d2c": {
+  "date": "2026-12-01",
+  "away": "Boston College",
+  "home": "Georgia",
+  "neutral": false,
+  "close": -8.5,
+  "total": 149.5,
+  "torvik": -7.1,
+  "hardwood_live": -3.5,
+  "torvik_total": 144.0,
+  "hardwood_total_live": 147.4
+ },
+ "061b766259ea84d85e1d2c1363399d25": {
+  "date": "2026-12-01",
+  "away": "UNC Greensboro",
+  "home": "VMI",
+  "neutral": false,
+  "close": -2.5,
+  "total": 147.5,
+  "torvik": -4.1,
+  "hardwood_live": -5.8,
+  "torvik_total": 149.5,
+  "hardwood_total_live": 152.1
  }
 }
