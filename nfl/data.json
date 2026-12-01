@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:18:12.419632+00:00",
+ "generated_at": "2026-12-01T03:43:55.804206+00:00",
  "mode": "picks",
  "season": 2026,
  "week": 12,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 15,
-  "credits_remaining": "36"
+  "events": 13,
+  "credits_remaining": "498"
  },
  "settings": {
   "points_base": 23.0,
@@ -635,32 +635,32 @@
    "away_rank": 14,
    "home_rank": 19,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Bryce Young",
    "home_qb": "Baker Mayfield",
-   "books": 8,
-   "mkt_spread": -3.5,
-   "mkt_total": 43.5,
+   "books": 7,
+   "mkt_spread": 3.5,
+   "mkt_total": 57.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -3.5,
-    "px": 100,
-    "book": "FanDuel"
+    "pt": 14.0,
+    "px": -121,
+    "book": "BetRivers"
    },
    "best_away": {
-    "pt": 3.5,
-    "px": -110,
-    "book": "BetMGM"
+    "pt": -3.5,
+    "px": -115,
+    "book": "Pinnacle"
    },
    "best_over": {
-    "pt": 43.5,
-    "px": -105,
+    "pt": 57.0,
+    "px": 109,
     "book": "Pinnacle"
    },
    "best_under": {
-    "pt": 43.5,
-    "px": -107,
-    "book": "Pinnacle"
+    "pt": 68.5,
+    "px": -120,
+    "book": "BetRivers"
    },
    "open_spread": -2.5,
    "open_total": 43.5,
@@ -671,13 +671,15 @@
     "home_spread": 0.2,
     "total": 41.9
    },
-   "edge": 3.7,
-   "move": -1.0,
-   "pick": "Carolina +3.5",
-   "pick_side": "away",
+   "edge": -3.3,
+   "move": 6.0,
+   "pick": "Tampa Bay +3.5",
+   "pick_side": "home",
    "market": "against",
-   "total_edge": -1.6,
-   "total_move": 0.0,
+   "total_edge": -15.1,
+   "total_move": 13.5,
+   "total_pick": "Under 57",
+   "total_side": "under",
    "blocked": false
   }
  ],
@@ -2735,7 +2737,9 @@
     "pt": 3.5,
     "px": -110,
     "book": "BetMGM"
-   }
+   },
+   "close": -3.5,
+   "clv": 0.0
   }
  ],
  "record": {
@@ -2745,7 +2749,7 @@
    "p": 0,
    "pct": 0.636,
    "picks": 12,
-   "avg_clv": -0.14,
+   "avg_clv": -0.12,
    "beat_close": 0.0
   },
   "totals": {
