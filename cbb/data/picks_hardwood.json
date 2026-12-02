@@ -14750,7 +14750,15 @@
   "neutral": false,
   "logged": "2026-12-02T15:46:08.473173+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   72,
+   58
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -2.0,
+  "clv": 0.0
  },
  {
   "event_id": "dff2d965dcd6eaf286ec34a1be7bb4ec",
@@ -14775,7 +14783,9 @@
   "neutral": false,
   "logged": "2026-12-02T15:46:08.473173+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": 5.5,
+  "clv": 0.0
  },
  {
   "event_id": "9f136a9fcf18819aeff46dcb5b9e7f70",
