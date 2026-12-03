@@ -1,76 +1,4 @@
 {
- "11767384c935f5875445cd3bc650b1f5": {
-  "home_spread": -6.25,
-  "total": 143.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Lafayette"
- },
- "652a93442380127cc898265d2aa9ff65": {
-  "home_spread": -27.5,
-  "total": 154.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Florida St."
- },
- "9eddf5043567bf745894b7e68e7b34af": {
-  "home_spread": -14.5,
-  "total": 140.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Longwood"
- },
- "b50b4b6fc34355bb725646e8c72864ba": {
-  "home_spread": -8.5,
-  "total": 133.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "American"
- },
- "42c31e0d3fedf84eebf7dba81640c402": {
-  "home_spread": -1.5,
-  "total": 127.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Bryant"
- },
- "249d50fe178920476d4775ffbac89466": {
-  "home_spread": -8.5,
-  "total": 151.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Southern Miss"
- },
- "8b7ed1307b4852aa9b70021bf2690172": {
-  "home_spread": 6.5,
-  "total": 152.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Texas Southern"
- },
- "2fb6b63ff48e713929c3bf363a31faf1": {
-  "home_spread": 1.5,
-  "total": 146.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "New Orleans"
- },
- "c29a9021203f23ac4ca253fdfbc4843d": {
-  "home_spread": -19.5,
-  "total": 142.0,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Texas St."
- },
- "33df35f47bd149098cd898b120c91ea5": {
-  "home_spread": -24.5,
-  "total": 161.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Ohio St."
- },
- "1980e98252fe236d7b6ba297643dc8de": {
-  "home_spread": -22.5,
-  "total": 144.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Washington"
- },
- "b7e390fab133d61c3b77dc3d080068c1": {
-  "home_spread": -32.5,
-  "total": 154.5,
-  "seen": "2026-11-29T03:53:02.686159+00:00",
-  "home": "Grand Canyon"
- },
  "48f42ed200daf1ebace7f90ee82b55a0": {
   "home_spread": -43.5,
   "total": 137.5,
@@ -928,5 +856,41 @@
   "total": 147.5,
   "seen": "2026-12-02T23:16:35.147749+00:00",
   "home": "UC San Diego"
+ },
+ "666c5f86d3a66590f5bfd9a9c81bb436": {
+  "home_spread": 1.5,
+  "total": 137.5,
+  "seen": "2026-12-03T12:47:06.692830+00:00",
+  "home": "Vermont"
+ },
+ "b9e81b09a9030c0fac9f9293d9a3077d": {
+  "home_spread": -1.5,
+  "total": 144.5,
+  "seen": "2026-12-03T12:47:06.692830+00:00",
+  "home": "Le Moyne"
+ },
+ "9ca100f820a86c279af434d60235d4a4": {
+  "home_spread": -31.5,
+  "total": 138.5,
+  "seen": "2026-12-03T12:47:06.692830+00:00",
+  "home": "VCU"
+ },
+ "3662a84a4a0b05f880b9d683c3b6d81d": {
+  "home_spread": -1.5,
+  "total": 163.0,
+  "seen": "2026-12-03T12:47:06.692830+00:00",
+  "home": "North Florida"
+ },
+ "b5266f575ce562f92506f4c093ecb49f": {
+  "home_spread": -9.5,
+  "total": 144.5,
+  "seen": "2026-12-03T12:47:06.692830+00:00",
+  "home": "Howard"
+ },
+ "c14dc8860e39223b7045b729d803006e": {
+  "home_spread": 1.5,
+  "total": 140.5,
+  "seen": "2026-12-03T12:47:06.692830+00:00",
+  "home": "Nicholls St."
  }
 }
