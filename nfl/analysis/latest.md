@@ -1,72 +1,80 @@
-# Week 12 — Monday, Nov 30
+# Week 13 — Thursday, Dec 3
 
-**No play tonight.** The model logged Panthers +3.5 (3.7-point edge), but the line has moved a point *away* from it, from TB −2.5 to −3.5, through the key number 3. That makes it a market-against pass. The total has no edge.
+**No play tonight.** The model logged Over 43 in Chiefs–Rams (8.1-point edge), but the total has moved *down* since open (43.5 to 43 in the feed, 42.5 at DraftKings). That makes it a market-against pass. The spread edge (2.3 on KC) is under the 3-point threshold.
 
-Data: the 8 AM run never fired. The last NFL data was Sunday's "late" run at 11:31 PM ET, so I started a picks run at 5:18 PM ET. It finished in under a minute. Lines OK (15 events, 8 books on this game). Written about 5:30 PM ET, before inactives (6:45 PM).
+Data: the 8 AM run fired at 10:46 AM ET, almost three hours late. By 5:17 PM ET that data was 6.5 hours old, so I started a picks run. It finished in under a minute. Lines OK (29 events, 8 books on tonight's game). Written about 5:30 PM ET, before inactives (about 6:45 PM).
 
 ---
 
-## Results since Sunday's write-up
+## Results since Monday's write-up
 
-No logged picks have finished. Nothing was logged Sunday. Finals for the two unflagged Sunday games, neither of which had an edge:
-- **CIN 19, NO 9.** CIN −10.5 failed to cover by half a point (it covered at nflverse's 9.5 close). 28 points, well under 47.5–48. That fits the rain-driven drop in the total.
-- **JAX 37, TEN 20.** JAX −13.5 covered. 57 points, over 48.5. The model leaned over (51.4) but was below the threshold.
+| Pick | Market | Result | CLV* |
+|---|---|---|---|
+| Panthers +3.5 | against | W (CAR 38, TB 20) | 0.0 |
 
-## Running record (logged picks, unchanged)
+*Against nflverse's close (TB −3.5). The page agrees.
+
+It was a pass, and it won outright. Carolina +3.5 was the one number worth taking, and it closed there. The total went 58, well over 43.5. The model leaned under (41.9), but below the threshold.
+
+## Running record (logged picks)
 
 | | W-L | CLV (nflverse close) |
 |---|---|---|
-| Spreads | 7-4 | −0.09 |
+| Spreads | 8-4 | −0.08 |
 | Totals | 4-2 | 0.00 |
 | Agrees | 1-1 (0-1 spreads, 1-0 totals) | — |
-| Against | 4-2 (2-1 spreads, 2-1 totals) | — |
+| Against | 5-2 (3-1 spreads, 2-1 totals) | — |
 | Flat | 6-3 (5-2 spreads, 1-1 totals) | — |
 
-The page shows −0.14 (spreads) and +0.08 (totals) because it uses its own snapshots. Its spread count is now 12 because tonight's Carolina pick is pending, and its "against" bucket shows 4 picks for the same reason. Seventeen graded picks with CLV about zero: still no evidence of an edge either way.
+The page shows −0.08 for both markets. For totals it uses its own 47.5 close on the Nov 22 over (−1.0), where nflverse has 48.5. Its totals count is 7 because tonight's over is pending. Eighteen graded picks, CLV still about zero. The record is 12-6, but the closing line hasn't moved our way, so there's still no evidence of an edge. The market-against bucket keeps winning (5-2), which is the opposite of what the framework assumes. At seven picks that's noise, not a reason to change the rule.
 
 ## Backtest (Weeks 4–12, closing lines)
 
 | | ATS | O/U |
 |---|---|---|
-| All edges | 37-35-3 (51%) | 32-24 (57%) |
-| Clean (no QB flag) | 22-18-3 (55%) | 22-17 (56%) |
+| All edges | 38-35-3 (52%) | 32-24 (57%) |
+| Clean (no QB flag) | 23-18-3 (56%) | 22-17 (56%) |
 | QB-flagged | 15-17 (47%) | 10-7 |
 
-Sunday added 3-3 ATS and 2-1 O/U on flagged edges, and one clean over win. The clean ATS number hasn't moved since Thursday. The flagged ATS number is still under 50%, which is the case for the flag.
+Monday added one clean ATS win (CAR). The flag is still doing its job on spreads.
 
 ---
 
-## Panthers at Buccaneers, 8:15 PM ET (Raymond James Stadium, outdoors)
+## Chiefs at Rams, 8:15 PM ET (SoFi Stadium)
 
 | | Model | Market (page open) | Edge | Move |
 |---|---|---|---|---|
-| Spread | CAR −0.2 | TB −3.5 (−2.5) | 3.7 toward CAR | 1 toward TB |
-| Total | 41.9 | 43.5 (43.5) | 1.6 under | 0 |
+| Spread | KC −3.3 | KC −1 (−2.5) | 2.3 toward KC | 1.5 toward LA |
+| Total | 51.1 | 43 (43.5) | 8.1 over | 0.5 down |
 
-**Spread: logged, not endorsed.** The model makes this a coin flip and the market has TB by more than a field goal. But the move went the wrong way. Sunday's preview had it at −2.5 to −3. Now it's −3.5, and the half point through 3 matters more than most. Sportsbetting Dime's last-minute piece also has TB −2.5 at BetMGM moving to −3.5 ([SBD, Nov 30](https://www.sportsbettingdime.com/news/nfl/last-minute-picks-closing-odds-weather-forecast-for-panthers-vs-buccaneers-nov-30/)). It's a 1-point move, not the 2+ that usually means news. I couldn't find a source that explains it. The likeliest candidate is Carolina's linebacker injuries (below), but nobody I read tied the move to them.
+**Total: logged, not endorsed (market against).** The model has this at 51. Every book I can see is at 42.5–43.5. SI has DraftKings down a full point, from 43.5 to 42.5 (over −118). They put it down to the two defenses: the Rams defense ranks No. 1 in EPA per play ([SI, Dec 2](https://www.si.com/betting/chiefs-vs-rams-odds-total-drops-ahead-of-thursday-night-football-in-nfl-week-13-2026)). The move is small, but it's in the wrong direction. There are also two good reasons to doubt the model's number:
+- **The Rams' ratings include receivers they no longer have.** Puka Nacua tore knee ligaments on Nov 8 and is likely out for the season. Davante Adams (hamstring) had been out for about a month as of Nov 20 ([KSL/AP, Nov 20](https://www.ksl.com/article/51647205/rams-wr-puka-nacua-has-knee-surgery-likely-out-for-season-mcvay-says)). TE Terrance Ferguson is also out for the year ([SBD](https://www.sportsbettingdime.com/news/nfl/final-chiefs-vs-rams-injury-reports-for-tnf-updates-on-mahomes-stafford-kelce-walker-iii/)). The season-long yards-per-play rating still counts the weeks they played.
+- **Kansas City is down two offensive linemen** (below).
 
-**Total: no edge.** SBD quotes 44.5 at Novig ([SBD](https://www.sportsbettingdime.com/news/nfl/last-minute-picks-closing-odds-weather-forecast-for-panthers-vs-buccaneers-nov-30/)). That's a point higher than the feed's 43.5, but it's still not near the model's threshold.
+Neither one is a QB change, so the game isn't flagged. But both push the same way as the market.
 
-Best numbers (feed): CAR +3.5 (−110, BetMGM), TB −3.5 (+100, FanDuel), over 43.5 (−105, Pinnacle), under 43.5 (−107, Pinnacle). If you want Carolina anyway, +3.5 is the number to have. Don't take +3.
+**Spread: no edge.** The page's opener (KC −2.5) was first seen Tuesday morning. SI says KC actually opened −1.5, went to −2.5 when Kenneth Walker III came back, then returned to −1.5 about 12 hours before kickoff ([SI, Dec 3](https://www.si.com/betting/chiefs-vs-rams-odds-move-again-ahead-of-week-13-insights-from-oddsmakers-on-why-k-c-is-rated-ahead-of-la)). Measured from the true open, the spread has barely moved. I couldn't find a source that explains the drift back. The likeliest reason is the KC line injuries, but no source I read tied the move to them.
+
+Best numbers (feed): KC −0.5 (−112, BetRivers), LA +1.5 (−120, FanDuel), over 43 (−109, Pinnacle), under 43.5 (−110, BetOnline). This morning FanDuel had over 42.5 (−116). If you want the over anyway, 42.5 is the number to have. SI's 42.5 at DraftKings carries −118 juice.
 
 ### Injuries
 
-Both QBs practiced fully all week: Bryce Young (foot) and Baker Mayfield (foot/right thumb) ([Buccaneers.com, Nov 28](https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12)). No offensive linemen are on either report.
+Both QBs practiced fully and have no designation: Mahomes (knee/elbow) and Stafford (elbow) ([SBD, Dec 3](https://www.sportsbettingdime.com/news/nfl/final-chiefs-vs-rams-injury-reports-for-tnf-updates-on-mahomes-stafford-kelce-walker-iii/)).
 
-- **Panthers out:** LB Bobby Okereke (foot, 4th straight game) and OLB Patrick Jones II (ankle). Questionable: RB Jonathon Brooks (groin), TE Feleipe Franks (wrist), Thomas Incoom (calf, in his IR window). WR Tetairoa McMillan (foot) is cleared ([Panthers.com, Nov 28](https://www.panthers.com/news/week-12-saturday-injury-report-two-ruled-out-for-bucs-game-tetairoa-mcmillan-cleared)). Edge Jaelan Phillips (ankle) was limited but has no game status ([Buccaneers.com](https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12)).
-- **Buccaneers out:** S Antoine Winfield Jr. (ankle), CB Benjamin Morrison (hamstring/back), CB Josh Hayes (knee). Questionable: WR Jalen McMillan (knee; would be his first game since Week 3), LB SirVocea Dennis (back), LB Christian Rozeboom (finger), DL Elijah Simmons (concussion). Evans, Godwin and Egbuka aren't on the report ([Buccaneers.com](https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12), [Yahoo/ClutchPoints, Nov 30](https://sports.yahoo.com/nfl/articles/buccaneers-week-12-injury-report-163038773.html)).
+- **Chiefs out:** RG Trey Smith (ankle), OL Jaylon Moore (ankle), WR Jalen Royals (ankle), DT Omarr Norman-Lott (knee/personal). Questionable: OL Joshua Ezeudu (foot), DL Peter Woods (neck/ankle) ([Athlon, Dec 3](https://athlonsports.com/nfl/kansas-city-chiefs/final-injury-report-for-chiefs-rams-will-kenneth-walker-iii-myles-garrett-play)). Hunter Nourzad could replace Smith. Undrafted rookie Kahlil Benson has been filling in for Josh Simmons ([Yahoo/Heavy, Dec 3](https://sports.yahoo.com/nfl/articles/chiefs-announce-brutal-injury-report-192513645.html)). Walker III (groin, missed 3 games), Kelce (back) and Rashee Rice are all available ([Yahoo/Heavy](https://sports.yahoo.com/nfl/articles/chiefs-announce-brutal-injury-report-192513645.html)).
+- **Rams out:** OL Coleman Shelton (hamstring), the only player on their report. Myles Garrett (knee) and Kyren Williams (toe) were limited but have no designation ([Athlon](https://athlonsports.com/nfl/kansas-city-chiefs/final-injury-report-for-chiefs-rams-will-kenneth-walker-iii-myles-garrett-play)). Nacua, Adams and Ferguson are out, as above.
 
-The injuries roughly offset. Carolina is missing two front-seven starters, and Tampa is missing three defensive backs, including Winfield. I couldn't get the official inactives. They aren't out yet, and the one inactives page I found wouldn't load.
+The matchup to watch is a patched-up KC interior against Garrett and Kobie Turner. That favors the under and the Rams, which is the direction the market is leaning. I couldn't get the official inactives; they come out after this was written.
 
 ### Weather
 
-Not a factor. About 67–68°F at kickoff, wind around 3 mph, 14–16% chance of showers ([DK Network, Nov 30](https://dknetwork.draftkings.com/2026/11/30/panthers-vs-buccaneers-weather-forecast-mnf/), [NFLWeather](https://www.nflweather.com/games/2026/week-12/panthers-at-buccaneers)). Covers says 38% for scattered showers ([Covers](https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026)). Even then, wind is light.
+Not a factor. nflverse lists SoFi as a dome (covered roof).
 
 ---
 
 ## Data notes
 
-- **The 8 AM run missed again,** the sixth straight game day. The Monday 6:45 PM "late" run still needs to fire for tonight's closing line. If it's late, the pick will "close" at the 5:18 PM line.
-- **Odds API credits are at 36,** down from 46 at Sunday night's run. The key is shared with the MLB and CBB pages, so it's worth checking the monthly reset date before Week 13.
-- **Totals still have no market tag** in `picks.json`. The bucket splits above are tagged by hand.
-- **Off-feed numbers:** SBD's total of 44.5 (Novig) is a point above every book in the feed (43.5). It's probably a different market, not a stale feed.
+- **The 8 AM run was late again** (10:46 AM ET). The Thursday 7:00 PM "late" run has to fire for tonight's closing line. Monday's 6:45 PM late run didn't fire until 7:13 AM Tuesday, so Carolina's "close" was my 5:18 PM snapshot. It matched nflverse anyway.
+- **Odds API credits are back to 462** (36 on Monday), so the monthly reset has happened.
+- **Totals still have no market tag** in `picks.json`. The bucket splits above are tagged by hand. Tonight's over would go in "against."
+- **The page's opener is late.** It's from Tuesday morning, after the early KC −1.5 to −2.5 move, so the page's "move" column overstates tonight's spread move.
