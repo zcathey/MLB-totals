@@ -514,5 +514,26 @@
    20
   ],
   "result": "W"
+ },
+ {
+  "game_id": "2026_13_KC_LA",
+  "week": 13,
+  "date": "2026-12-03",
+  "kickoff": "2026-12-04T01:15:00+00:00",
+  "away": "KC",
+  "home": "LA",
+  "model_spread": 3.3,
+  "model_total": 51.1,
+  "logged": "2026-12-03T15:46:12.789471+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 43",
+  "line": 43.0,
+  "edge": 8.1,
+  "best": {
+   "pt": 42.5,
+   "px": -116,
+   "book": "FanDuel"
+  }
  }
 ]
