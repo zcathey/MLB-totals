@@ -9336,5 +9336,29 @@
   "hardwood_live": -5.6,
   "torvik_total": 158.2,
   "hardwood_total_live": 159.7
+ },
+ "eb41220c264ba40ec26945ff469374f3": {
+  "date": "2026-12-03",
+  "away": "Western Illinois",
+  "home": "Indiana",
+  "neutral": false,
+  "close": -37.0,
+  "total": 143.5,
+  "torvik": -29.5,
+  "hardwood_live": -26.9,
+  "torvik_total": 142.1,
+  "hardwood_total_live": 143.8
+ },
+ "666c5f86d3a66590f5bfd9a9c81bb436": {
+  "date": "2026-12-03",
+  "away": "Princeton",
+  "home": "Vermont",
+  "neutral": false,
+  "close": 2.0,
+  "total": 136.5,
+  "torvik": 1.0,
+  "hardwood_live": 3.3,
+  "torvik_total": 137.2,
+  "hardwood_total_live": 141.8
  }
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:45:49.462711+00:00",
- "mode": "picks",
+ "generated_at": "2026-12-03T23:16:17.415980+00:00",
+ "mode": "late",
  "ratings": {
   "status": "fresh",
   "updated": "2026-12-03T13:17:00+00:00",
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 24,
-  "credits_remaining": "468"
+  "events": 36,
+  "credits_remaining": "460"
  },
  "settings": {
   "hfa": 3.0,
@@ -27,22 +27,22 @@
    "home": "Indiana",
    "away_raw": "Western Illinois Leathernecks",
    "home_raw": "Indiana Hoosiers",
-   "started": false,
+   "started": true,
    "neutral": false,
    "neutral_src": null,
-   "books": 8,
-   "mkt_spread": -37.0,
-   "mkt_total": 143.5,
-   "spread_src": "Pinnacle",
+   "books": 7,
+   "mkt_spread": -38.5,
+   "mkt_total": 152.5,
+   "spread_src": "median",
    "best_home": {
-    "pt": -36.5,
-    "px": -108,
-    "book": "BetRivers"
+    "pt": -37.5,
+    "px": -110,
+    "book": "BetOnline"
    },
    "best_away": {
-    "pt": 37.5,
+    "pt": 40.5,
     "px": -110,
-    "book": "FanDuel"
+    "book": "Bovada"
    },
    "open_spread": -36.5,
    "open_total": 143.5,
@@ -64,16 +64,16 @@
    },
    "hw_away_rank": 310,
    "hw_home_rank": 19,
-   "hw_edge": 10.1,
+   "hw_edge": 11.6,
    "flags": [],
-   "edge": 7.5,
-   "move": -0.5,
-   "total_edge": -1.4,
-   "pick": "Western Illinois +37",
+   "edge": 9.0,
+   "move": -2.0,
+   "total_edge": -10.4,
+   "pick": "Western Illinois +38.5",
    "pick_side": "away",
    "market": "against",
    "both_models": true,
-   "hw_pick": "Western Illinois +37",
+   "hw_pick": "Western Illinois +38.5",
    "hw_pick_side": "away",
    "hw_market": "against"
   },
@@ -84,22 +84,22 @@
    "home": "Vermont",
    "away_raw": "Princeton Tigers",
    "home_raw": "Vermont Catamounts",
-   "started": false,
+   "started": true,
    "neutral": false,
    "neutral_src": null,
-   "books": 8,
+   "books": 7,
    "mkt_spread": 2.0,
-   "mkt_total": 136.5,
+   "mkt_total": 142.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 2.5,
-    "px": -118,
-    "book": "BetMGM"
+    "pt": 4.5,
+    "px": -110,
+    "book": "FanDuel"
    },
    "best_away": {
     "pt": -1.5,
-    "px": -120,
-    "book": "BetOnline"
+    "px": -130,
+    "book": "BetRivers"
    },
    "open_spread": 1.5,
    "open_total": 137.5,
@@ -125,7 +125,7 @@
    "flags": [],
    "edge": -1.0,
    "move": 0.5,
-   "total_edge": 0.7
+   "total_edge": -5.3
   },
   {
    "event_id": "0469ce9d4fa1c43e1fa013744e045631",
@@ -142,14 +142,14 @@
    "mkt_total": 148.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 3.0,
-    "px": -113,
-    "book": "BetOnline"
+    "pt": 3.5,
+    "px": -110,
+    "book": "FanDuel"
    },
    "best_away": {
     "pt": -2.5,
-    "px": -110,
-    "book": "FanDuel"
+    "px": -116,
+    "book": "Pinnacle"
    },
    "open_spread": 2.5,
    "open_total": 148.5,
@@ -188,17 +188,17 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -1.5,
-   "mkt_total": 145.5,
+   "mkt_spread": -2.0,
+   "mkt_total": 146.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -1.0,
-    "px": -116,
-    "book": "BetOnline"
+    "pt": -1.5,
+    "px": -121,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": 2.5,
-    "px": -115,
+    "px": -102,
     "book": "FanDuel"
    },
    "open_spread": -1.5,
@@ -221,11 +221,11 @@
    },
    "hw_away_rank": 267,
    "hw_home_rank": 307,
-   "hw_edge": 1.6,
+   "hw_edge": 2.1,
    "flags": [],
-   "edge": 0.2,
-   "move": 0.0,
-   "total_edge": -0.4
+   "edge": 0.7,
+   "move": -0.5,
+   "total_edge": -1.4
   },
   {
    "event_id": "3662a84a4a0b05f880b9d683c3b6d81d",
@@ -238,18 +238,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -1.5,
-   "mkt_total": 162.5,
+   "mkt_spread": -1.0,
+   "mkt_total": 163.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -1.5,
-    "px": -109,
-    "book": "BetRivers"
+    "pt": 1.5,
+    "px": -125,
+    "book": "BetMGM"
    },
    "best_away": {
-    "pt": 2.0,
-    "px": -108,
-    "book": "BetOnline"
+    "pt": 1.5,
+    "px": -115,
+    "book": "FanDuel"
    },
    "open_spread": -1.5,
    "open_total": 163.0,
@@ -271,11 +271,11 @@
    },
    "hw_away_rank": 281,
    "hw_home_rank": 276,
-   "hw_edge": -2.1,
+   "hw_edge": -2.6,
    "flags": [],
-   "edge": -1.6,
-   "move": 0.0,
-   "total_edge": 3.8
+   "edge": -2.1,
+   "move": 0.5,
+   "total_edge": 2.8
   },
   {
    "event_id": "9ca100f820a86c279af434d60235d4a4",
@@ -288,18 +288,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -31.0,
-   "mkt_total": 138.5,
+   "mkt_spread": -30.5,
+   "mkt_total": 140.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -30.5,
-    "px": -114,
+    "px": -108,
     "book": "DraftKings"
    },
    "best_away": {
-    "pt": 31.5,
-    "px": -110,
-    "book": "FanDuel"
+    "pt": 30.5,
+    "px": -105,
+    "book": "Bovada"
    },
    "open_spread": -31.5,
    "open_total": 138.5,
@@ -321,16 +321,16 @@
    },
    "hw_away_rank": 315,
    "hw_home_rank": 89,
-   "hw_edge": 12.0,
+   "hw_edge": 11.5,
    "flags": [],
-   "edge": 7.2,
-   "move": 0.5,
-   "total_edge": 2.0,
-   "pick": "Coppin St. +31",
+   "edge": 6.7,
+   "move": 1.0,
+   "total_edge": 0.5,
+   "pick": "Coppin St. +30.5",
    "pick_side": "away",
    "market": "agrees",
    "both_models": true,
-   "hw_pick": "Coppin St. +31",
+   "hw_pick": "Coppin St. +30.5",
    "hw_pick_side": "away",
    "hw_market": "agrees"
   },
@@ -346,12 +346,12 @@
    "neutral_src": null,
    "books": 7,
    "mkt_spread": -2.0,
-   "mkt_total": 141.5,
+   "mkt_total": 143.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -1.5,
-    "px": -110,
-    "book": "BetOnline"
+    "px": 102,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": 2.0,
@@ -382,7 +382,7 @@
    "flags": [],
    "edge": 0.2,
    "move": -0.5,
-   "total_edge": 5.8,
+   "total_edge": 4.3,
    "hw_pick": "Northern Illinois +2",
    "hw_pick_side": "away",
    "hw_market": "against"
@@ -398,12 +398,12 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -10.0,
-   "mkt_total": 159.5,
+   "mkt_spread": -10.5,
+   "mkt_total": 158.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -10.0,
-    "px": -117,
+    "pt": -10.5,
+    "px": -105,
     "book": "Pinnacle"
    },
    "best_away": {
@@ -431,12 +431,12 @@
    },
    "hw_away_rank": 172,
    "hw_home_rank": 170,
-   "hw_edge": 6.5,
+   "hw_edge": 7.0,
    "flags": [],
-   "edge": 0.8,
-   "move": -0.5,
-   "total_edge": -4.2,
-   "hw_pick": "Missouri St. +10",
+   "edge": 1.3,
+   "move": -1.0,
+   "total_edge": -3.2,
+   "hw_pick": "Missouri St. +10.5",
    "hw_pick_side": "away",
    "hw_market": "against"
   },
@@ -451,18 +451,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -9.5,
-   "mkt_total": 145.5,
+   "mkt_spread": -9.0,
+   "mkt_total": 145.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -9.5,
+    "pt": -8.5,
     "px": -110,
-    "book": "BetMGM"
+    "book": "BetOnline"
    },
    "best_away": {
     "pt": 9.5,
-    "px": -105,
-    "book": "ESPN BET"
+    "px": -113,
+    "book": "BetRivers"
    },
    "open_spread": -9.5,
    "open_total": 144.5,
@@ -484,14 +484,14 @@
    },
    "hw_away_rank": 235,
    "hw_home_rank": 188,
-   "hw_edge": 4.0,
+   "hw_edge": 3.5,
    "flags": [],
-   "edge": -0.5,
-   "move": 0.0,
-   "total_edge": -1.6,
-   "hw_pick": "Grambling St. +9.5",
+   "edge": -1.0,
+   "move": 0.5,
+   "total_edge": -1.1,
+   "hw_pick": "Grambling St. +9",
    "hw_pick_side": "away",
-   "hw_market": "flat"
+   "hw_market": "agrees"
   },
   {
    "event_id": "82cce98545aaab9a51634895ec0b346d",
@@ -504,17 +504,17 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": 4.0,
+   "mkt_spread": 3.5,
    "mkt_total": 148.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 4.5,
-    "px": -120,
-    "book": "FanDuel"
+    "pt": 3.5,
+    "px": -105,
+    "book": "ESPN BET"
    },
    "best_away": {
     "pt": -3.5,
-    "px": -107,
+    "px": -105,
     "book": "BetOnline"
    },
    "open_spread": 4.5,
@@ -537,12 +537,12 @@
    },
    "hw_away_rank": 54,
    "hw_home_rank": 222,
-   "hw_edge": 6.2,
+   "hw_edge": 6.7,
    "flags": [],
-   "edge": 1.4,
-   "move": -0.5,
+   "edge": 1.9,
+   "move": -1.0,
    "total_edge": -0.3,
-   "hw_pick": "Wright St. -4",
+   "hw_pick": "Wright St. -3.5",
    "hw_pick_side": "away",
    "hw_market": "against"
   },
@@ -561,9 +561,9 @@
    "mkt_total": 149.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 1.5,
-    "px": -125,
-    "book": "BetMGM"
+    "pt": 0.0,
+    "px": -110,
+    "book": "BetOnline"
    },
    "best_away": {
     "pt": 1.5,
@@ -597,8 +597,8 @@
    },
    "best_away": {
     "pt": -2.5,
-    "px": -105,
-    "book": "Pinnacle"
+    "px": -110,
+    "book": "BetMGM"
    },
    "open_spread": 1.5,
    "open_total": 140.5,
@@ -637,17 +637,17 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -4.5,
-   "mkt_total": 141.5,
+   "mkt_spread": -5.0,
+   "mkt_total": 143.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -4.5,
-    "px": -110,
-    "book": "BetOnline"
+    "px": -117,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 5.5,
-    "px": -110,
+    "px": -108,
     "book": "FanDuel"
    },
    "open_spread": -4.0,
@@ -670,12 +670,12 @@
    },
    "hw_away_rank": 255,
    "hw_home_rank": 303,
-   "hw_edge": 4.8,
+   "hw_edge": 5.3,
    "flags": [],
-   "edge": 1.3,
-   "move": -0.5,
-   "total_edge": 0.7,
-   "hw_pick": "UC Davis +4.5",
+   "edge": 1.8,
+   "move": -1.0,
+   "total_edge": -0.8,
+   "hw_pick": "UC Davis +5",
    "hw_pick_side": "away",
    "hw_market": "against"
   },
@@ -691,17 +691,17 @@
    "neutral_src": null,
    "books": 8,
    "mkt_spread": -1.0,
-   "mkt_total": 138.0,
+   "mkt_total": 137.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -1.0,
-    "px": -110,
-    "book": "BetOnline"
+    "px": -102,
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": 1.5,
-    "px": -110,
-    "book": "FanDuel"
+    "px": -114,
+    "book": "DraftKings"
    },
    "open_spread": -2.0,
    "open_total": 141.0,
@@ -727,7 +727,7 @@
    "flags": [],
    "edge": -2.5,
    "move": 1.0,
-   "total_edge": 2.2,
+   "total_edge": 3.2,
    "hw_pick": "Northern Arizona -1",
    "hw_pick_side": "home",
    "hw_market": "against"
@@ -743,18 +743,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": 1.0,
-   "mkt_total": 151.5,
+   "mkt_spread": 2.0,
+   "mkt_total": 153.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 1.5,
-    "px": -115,
-    "book": "ESPN BET"
+    "pt": 2.5,
+    "px": -118,
+    "book": "BetRivers"
    },
    "best_away": {
-    "pt": -1.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -1.5,
+    "px": -114,
+    "book": "FanDuel"
    },
    "open_spread": 1.5,
    "open_total": 149.5,
@@ -776,11 +776,11 @@
    },
    "hw_away_rank": 111,
    "hw_home_rank": 164,
-   "hw_edge": 0.6,
+   "hw_edge": -0.4,
    "flags": [],
-   "edge": 0.8,
-   "move": -0.5,
-   "total_edge": -2.2
+   "edge": -0.2,
+   "move": 0.5,
+   "total_edge": -4.2
   },
   {
    "event_id": "198b524f47711bdbc9d006e0e29e9b32",
@@ -794,17 +794,17 @@
    "neutral_src": null,
    "books": 8,
    "mkt_spread": -3.0,
-   "mkt_total": 151.5,
+   "mkt_total": 149.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -1.5,
-    "px": -124,
+    "pt": -2.5,
+    "px": -105,
     "book": "BetRivers"
    },
    "best_away": {
-    "pt": 3.5,
+    "pt": 3.0,
     "px": -115,
-    "book": "ESPN BET"
+    "book": "Pinnacle"
    },
    "open_spread": -2.5,
    "open_total": 153.5,
@@ -830,7 +830,7 @@
    "flags": [],
    "edge": -1.5,
    "move": -0.5,
-   "total_edge": -2.4,
+   "total_edge": -0.4,
    "hw_pick": "Idaho St. +3",
    "hw_pick_side": "away",
    "hw_market": "against"
@@ -846,18 +846,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -5.0,
+   "mkt_spread": -6.5,
    "mkt_total": 158.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -4.5,
-    "px": -118,
-    "book": "BetRivers"
+    "pt": -6.5,
+    "px": -107,
+    "book": "Pinnacle"
    },
    "best_away": {
-    "pt": 5.5,
-    "px": -115,
-    "book": "BetOnline"
+    "pt": 6.5,
+    "px": -109,
+    "book": "Pinnacle"
    },
    "open_spread": -4.5,
    "open_total": 160.5,
@@ -879,10 +879,10 @@
    },
    "hw_away_rank": 334,
    "hw_home_rank": 292,
-   "hw_edge": -1.8,
+   "hw_edge": -0.3,
    "flags": [],
-   "edge": -0.8,
-   "move": -0.5,
+   "edge": 0.7,
+   "move": -2.0,
    "total_edge": -2.7
   },
   {
@@ -896,18 +896,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": 9.5,
+   "mkt_spread": 9.0,
    "mkt_total": 148.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": 9.5,
-    "px": -113,
-    "book": "BetRivers"
+    "px": -112,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": -8.5,
-    "px": -111,
-    "book": "DraftKings"
+    "px": -115,
+    "book": "ESPN BET"
    },
    "open_spread": 10.5,
    "open_total": 147.5,
@@ -929,12 +929,12 @@
    },
    "hw_away_rank": 39,
    "hw_home_rank": 187,
-   "hw_edge": 1.0,
+   "hw_edge": 1.5,
    "flags": [],
-   "edge": 3.3,
-   "move": -1.0,
+   "edge": 3.8,
+   "move": -1.5,
    "total_edge": 2.6,
-   "pick": "UC Santa Barbara -9.5",
+   "pick": "UC Santa Barbara -9",
    "pick_side": "away",
    "market": "against",
    "both_models": false
@@ -950,18 +950,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -7.0,
-   "mkt_total": 167.5,
+   "mkt_spread": -6.5,
+   "mkt_total": 166.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -6.5,
-    "px": -112,
-    "book": "DraftKings"
+    "pt": -6.0,
+    "px": -115,
+    "book": "BetOnline"
    },
    "best_away": {
     "pt": 7.5,
-    "px": -110,
-    "book": "ESPN BET"
+    "px": -115,
+    "book": "FanDuel"
    },
    "open_spread": -6.5,
    "open_total": 164.5,
@@ -983,14 +983,14 @@
    },
    "hw_away_rank": 256,
    "hw_home_rank": 127,
-   "hw_edge": -4.7,
+   "hw_edge": -5.2,
    "flags": [],
-   "edge": 2.9,
-   "move": -0.5,
-   "total_edge": -3.0,
-   "hw_pick": "Cal St. Fullerton -7",
+   "edge": 2.4,
+   "move": 0.0,
+   "total_edge": -2.0,
+   "hw_pick": "Cal St. Fullerton -6.5",
    "hw_pick_side": "home",
-   "hw_market": "agrees"
+   "hw_market": "flat"
   },
   {
    "event_id": "f45a80ef26ed18e359c290916be3cdf5",
@@ -1003,18 +1003,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 7,
-   "mkt_spread": -4.5,
-   "mkt_total": 173.0,
+   "mkt_spread": -4.0,
+   "mkt_total": 174.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -4.5,
-    "px": -105,
-    "book": "ESPN BET"
+    "pt": -3.5,
+    "px": -107,
+    "book": "BetRivers"
    },
    "best_away": {
-    "pt": 5.5,
-    "px": -130,
-    "book": "BetRivers"
+    "pt": 4.0,
+    "px": -112,
+    "book": "BetOnline"
    },
    "open_spread": -4.5,
    "open_total": 171.5,
@@ -1036,11 +1036,11 @@
    },
    "hw_away_rank": 232,
    "hw_home_rank": 202,
-   "hw_edge": -0.4,
+   "hw_edge": -0.9,
    "flags": [],
-   "edge": 2.3,
-   "move": 0.0,
-   "total_edge": -2.1
+   "edge": 1.8,
+   "move": 0.5,
+   "total_edge": -3.1
   },
   {
    "event_id": "f9252b8d5b3b08ec4eb8cebf42bb5bec",
@@ -1054,17 +1054,17 @@
    "neutral_src": null,
    "books": 8,
    "mkt_spread": 7.0,
-   "mkt_total": 143.0,
+   "mkt_total": 145.5,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": 7.0,
-    "px": -117,
-    "book": "Pinnacle"
+    "px": -108,
+    "book": "BetOnline"
    },
    "best_away": {
     "pt": -6.5,
-    "px": -105,
-    "book": "BetRivers"
+    "px": -110,
+    "book": "FanDuel"
    },
    "open_spread": 6.0,
    "open_total": 145.5,
@@ -1090,7 +1090,7 @@
    "flags": [],
    "edge": -2.3,
    "move": 1.0,
-   "total_edge": 7.1
+   "total_edge": 4.6
   },
   {
    "event_id": "e8132cfc495cfcf6534d1d94af28b6b6",
@@ -1103,7 +1103,7 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -5.5,
+   "mkt_spread": -5.0,
    "mkt_total": 154.5,
    "spread_src": "Pinnacle",
    "best_home": {
@@ -1113,7 +1113,7 @@
    },
    "best_away": {
     "pt": 5.5,
-    "px": -108,
+    "px": -110,
     "book": "FanDuel"
    },
    "open_spread": -5.5,
@@ -1136,11 +1136,14 @@
    },
    "hw_away_rank": 272,
    "hw_home_rank": 176,
-   "hw_edge": -2.5,
+   "hw_edge": -3.0,
    "flags": [],
-   "edge": 0.0,
-   "move": 0.0,
-   "total_edge": -0.6
+   "edge": -0.5,
+   "move": 0.5,
+   "total_edge": -0.6,
+   "hw_pick": "Portland St. -5",
+   "hw_pick_side": "home",
+   "hw_market": "against"
   },
   {
    "event_id": "39fd59d3f5d176ba1cecb09ce2d5708c",
@@ -1153,18 +1156,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -10.0,
+   "mkt_spread": -9.0,
    "mkt_total": 142.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -9.5,
+    "pt": -8.5,
     "px": -110,
     "book": "ESPN BET"
    },
    "best_away": {
-    "pt": 10.0,
-    "px": -109,
-    "book": "Pinnacle"
+    "pt": 9.5,
+    "px": -120,
+    "book": "BetRivers"
    },
    "open_spread": -11.5,
    "open_total": 143.0,
@@ -1186,11 +1189,15 @@
    },
    "hw_away_rank": 184,
    "hw_home_rank": 118,
-   "hw_edge": 1.6,
+   "hw_edge": 0.6,
    "flags": [],
-   "edge": -2.9,
-   "move": 1.5,
-   "total_edge": 0.2
+   "edge": -3.9,
+   "move": 2.5,
+   "total_edge": 0.2,
+   "pick": "UC Irvine -9",
+   "pick_side": "home",
+   "market": "against",
+   "both_models": false
   },
   {
    "event_id": "8a82a396529aeff45dfd8adb28ef024d",
@@ -1213,8 +1220,8 @@
    },
    "best_away": {
     "pt": 12.5,
-    "px": -110,
-    "book": "BetRivers"
+    "px": -111,
+    "book": "DraftKings"
    },
    "open_spread": -12.5,
    "open_total": 147.5,
@@ -1245,9 +1252,609 @@
    "pick_side": "away",
    "market": "flat",
    "both_models": false
+  },
+  {
+   "event_id": "d764ede801e5af1168884ebcd2dab381",
+   "tip": "2026-12-04T23:30:00Z",
+   "away": "Mt. St. Mary's Mountaineers",
+   "home": "Niagara",
+   "away_raw": "Mt. St. Mary's Mountaineers",
+   "home_raw": "Niagara Purple Eagles",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -2.5,
+   "mkt_total": 146.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -1.5,
+    "px": -124,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "pt": 2.5,
+    "px": -105,
+    "book": "BetOnline"
+   },
+   "open_spread": -2.5,
+   "open_total": 146.5,
+   "flags": [
+    "away not matched"
+   ]
+  },
+  {
+   "event_id": "7ffdaf144caf6d5958269a1c24a56d02",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Rider",
+   "home": "Canisius",
+   "away_raw": "Rider Broncs",
+   "home_raw": "Canisius Golden Griffins",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 5,
+   "mkt_spread": -3.5,
+   "mkt_total": 140.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -3.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": 3.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "open_spread": -3.5,
+   "open_total": 140.5,
+   "model": {
+    "poss": 66.6,
+    "away_pts": 69.0,
+    "home_pts": 75.7,
+    "home_spread": -6.8,
+    "total": 144.7
+   },
+   "away_rank": 363,
+   "home_rank": 356,
+   "hardwood": {
+    "poss": 68.0,
+    "away_pts": 69.9,
+    "home_pts": 76.0,
+    "home_spread": -6.1,
+    "total": 146.0
+   },
+   "hw_away_rank": 361,
+   "hw_home_rank": 354,
+   "hw_edge": -2.6,
+   "flags": [],
+   "edge": -3.3,
+   "move": 0.0,
+   "total_edge": 4.2,
+   "pick": "Canisius -3.5",
+   "pick_side": "home",
+   "market": "flat",
+   "both_models": false
+  },
+  {
+   "event_id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Harvard",
+   "home": "Duke",
+   "away_raw": "Harvard Crimson",
+   "home_raw": "Duke Blue Devils",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -32.5,
+   "mkt_total": 141.0,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -32.5,
+    "px": -105,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": 32.5,
+    "px": -110,
+    "book": "FanDuel"
+   },
+   "open_spread": -32.5,
+   "open_total": 141.0,
+   "model": {
+    "poss": 66.2,
+    "away_pts": 57.9,
+    "home_pts": 82.1,
+    "home_spread": -24.1,
+    "total": 140.0
+   },
+   "away_rank": 207,
+   "home_rank": 4,
+   "hardwood": {
+    "poss": 68.3,
+    "away_pts": 57.9,
+    "home_pts": 83.6,
+    "home_spread": -25.7,
+    "total": 141.5
+   },
+   "hw_away_rank": 261,
+   "hw_home_rank": 9,
+   "hw_edge": 6.8,
+   "flags": [],
+   "edge": 8.4,
+   "move": 0.0,
+   "total_edge": -1.0,
+   "pick": "Harvard +32.5",
+   "pick_side": "away",
+   "market": "flat",
+   "both_models": true,
+   "hw_pick": "Harvard +32.5",
+   "hw_pick_side": "away",
+   "hw_market": "flat"
+  },
+  {
+   "event_id": "9d36d4750cce93f27b6557a2e1d504e9",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Manhattan",
+   "home": "Fairfield",
+   "away_raw": "Manhattan Jaspers",
+   "home_raw": "Fairfield Stags",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -8.5,
+   "mkt_total": 141.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -7.5,
+    "px": -121,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "pt": 8.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "open_spread": -8.5,
+   "open_total": 141.5,
+   "model": {
+    "poss": 67.6,
+    "away_pts": 65.8,
+    "home_pts": 74.1,
+    "home_spread": -8.2,
+    "total": 139.9
+   },
+   "away_rank": 333,
+   "home_rank": 250,
+   "hardwood": {
+    "poss": 68.0,
+    "away_pts": 65.5,
+    "home_pts": 72.9,
+    "home_spread": -7.4,
+    "total": 138.5
+   },
+   "hw_away_rank": 321,
+   "hw_home_rank": 264,
+   "hw_edge": 1.1,
+   "flags": [],
+   "edge": 0.3,
+   "move": 0.0,
+   "total_edge": -1.6
+  },
+  {
+   "event_id": "602ed7870d5f48de2f5a1a8d46b4c6af",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Connecticut",
+   "home": "Illinois",
+   "away_raw": "UConn Huskies",
+   "home_raw": "Illinois Fighting Illini",
+   "started": false,
+   "neutral": true,
+   "neutral_src": "ESPN: United Center, Chicago",
+   "books": 6,
+   "mkt_spread": -5.5,
+   "mkt_total": 160.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -4.5,
+    "px": -110,
+    "book": "ESPN BET"
+   },
+   "best_away": {
+    "pt": 5.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "open_spread": -5.5,
+   "open_total": 160.5,
+   "model": {
+    "poss": 71.9,
+    "away_pts": 79.0,
+    "home_pts": 83.4,
+    "home_spread": -4.4,
+    "total": 162.5
+   },
+   "away_rank": 15,
+   "home_rank": 2,
+   "hardwood": {
+    "poss": 74.1,
+    "away_pts": 79.4,
+    "home_pts": 91.8,
+    "home_spread": -12.3,
+    "total": 171.2
+   },
+   "hw_away_rank": 12,
+   "hw_home_rank": 1,
+   "hw_edge": -6.8,
+   "flags": [],
+   "edge": 1.1,
+   "move": 0.0,
+   "total_edge": 2.0,
+   "hw_pick": "Illinois -5.5",
+   "hw_pick_side": "home",
+   "hw_market": "flat"
+  },
+  {
+   "event_id": "64f935c7dacdb74d6f2a1129e7b5310e",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Quinnipiac",
+   "home": "Iona",
+   "away_raw": "Quinnipiac Bobcats",
+   "home_raw": "Iona Gaels",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -3.5,
+   "mkt_total": 133.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -2.5,
+    "px": -129,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "pt": 3.5,
+    "px": -105,
+    "book": "FanDuel"
+   },
+   "open_spread": -3.5,
+   "open_total": 133.5,
+   "model": {
+    "poss": 65.1,
+    "away_pts": 64.7,
+    "home_pts": 67.8,
+    "home_spread": -3.1,
+    "total": 132.4
+   },
+   "away_rank": 268,
+   "home_rank": 266,
+   "hardwood": {
+    "poss": 65.2,
+    "away_pts": 64.7,
+    "home_pts": 67.5,
+    "home_spread": -2.8,
+    "total": 132.2
+   },
+   "hw_away_rank": 279,
+   "hw_home_rank": 282,
+   "hw_edge": 0.7,
+   "flags": [],
+   "edge": 0.4,
+   "move": 0.0,
+   "total_edge": -1.1
+  },
+  {
+   "event_id": "1b43b5a4c1db07c2d49bdc90f9b247aa",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Sacred Heart",
+   "home": "Marist",
+   "away_raw": "Sacred Heart Pioneers",
+   "home_raw": "Marist Red Foxes",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -3.5,
+   "mkt_total": 142.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -3.0,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": 3.5,
+    "px": -105,
+    "book": "FanDuel"
+   },
+   "open_spread": -3.5,
+   "open_total": 142.5,
+   "model": {
+    "poss": 66.6,
+    "away_pts": 70.2,
+    "home_pts": 75.2,
+    "home_spread": -5.0,
+    "total": 145.5
+   },
+   "away_rank": 314,
+   "home_rank": 277,
+   "hardwood": {
+    "poss": 69.1,
+    "away_pts": 76.0,
+    "home_pts": 80.9,
+    "home_spread": -4.9,
+    "total": 156.9
+   },
+   "hw_away_rank": 305,
+   "hw_home_rank": 278,
+   "hw_edge": -1.4,
+   "flags": [],
+   "edge": -1.5,
+   "move": 0.0,
+   "total_edge": 3.0
+  },
+  {
+   "event_id": "9af19762d8ba8abd4f060915e666b3c8",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Kansas St.",
+   "home": "Seton Hall",
+   "away_raw": "Kansas St Wildcats",
+   "home_raw": "Seton Hall Pirates",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -10.5,
+   "mkt_total": 146.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -9.5,
+    "px": -115,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": 10.5,
+    "px": -115,
+    "book": "ESPN BET"
+   },
+   "open_spread": -10.5,
+   "open_total": 146.5,
+   "model": {
+    "poss": 68.9,
+    "away_pts": 67.4,
+    "home_pts": 76.5,
+    "home_spread": -9.1,
+    "total": 143.9
+   },
+   "away_rank": 115,
+   "home_rank": 58,
+   "hardwood": {
+    "poss": 71.5,
+    "away_pts": 65.8,
+    "home_pts": 79.8,
+    "home_spread": -14.0,
+    "total": 145.6
+   },
+   "hw_away_rank": 178,
+   "hw_home_rank": 66,
+   "hw_edge": -3.5,
+   "flags": [],
+   "edge": 1.4,
+   "move": 0.0,
+   "total_edge": -2.6,
+   "hw_pick": "Seton Hall -10.5",
+   "hw_pick_side": "home",
+   "hw_market": "flat"
+  },
+  {
+   "event_id": "9b55265ef1aab154902b33d2a926ac50",
+   "tip": "2026-12-05T00:00:00Z",
+   "away": "Merrimack",
+   "home": "Siena",
+   "away_raw": "Merrimack Warriors",
+   "home_raw": "Siena Saints",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -4.5,
+   "mkt_total": 150.0,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -3.5,
+    "px": -112,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "pt": 4.5,
+    "px": -110,
+    "book": "ESPN BET"
+   },
+   "open_spread": -4.5,
+   "open_total": 150.0,
+   "model": {
+    "poss": 69.8,
+    "away_pts": 74.0,
+    "home_pts": 78.4,
+    "home_spread": -4.4,
+    "total": 152.4
+   },
+   "away_rank": 206,
+   "home_rank": 175,
+   "hardwood": {
+    "poss": 69.3,
+    "away_pts": 73.9,
+    "home_pts": 79.8,
+    "home_spread": -6.0,
+    "total": 153.7
+   },
+   "hw_away_rank": 210,
+   "hw_home_rank": 154,
+   "hw_edge": -1.5,
+   "flags": [
+    "home tempo outlier (77)"
+   ],
+   "edge": 0.1,
+   "move": 0.0,
+   "total_edge": 2.4
+  },
+  {
+   "event_id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
+   "tip": "2026-12-05T01:00:00Z",
+   "away": "Bradley",
+   "home": "North Texas",
+   "away_raw": "Bradley Braves",
+   "home_raw": "North Texas Mean Green",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": -9.5,
+   "mkt_total": 130.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -9.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": 10.5,
+    "px": -110,
+    "book": "ESPN BET"
+   },
+   "open_spread": -9.5,
+   "open_total": 130.5,
+   "model": {
+    "poss": 64.1,
+    "away_pts": 58.8,
+    "home_pts": 67.8,
+    "home_spread": -9.0,
+    "total": 126.6
+   },
+   "away_rank": 246,
+   "home_rank": 128,
+   "hardwood": {
+    "poss": 64.7,
+    "away_pts": 58.3,
+    "home_pts": 66.2,
+    "home_spread": -7.9,
+    "total": 124.6
+   },
+   "hw_away_rank": 270,
+   "hw_home_rank": 160,
+   "hw_edge": 1.6,
+   "flags": [],
+   "edge": 0.5,
+   "move": 0.0,
+   "total_edge": -3.9
+  },
+  {
+   "event_id": "287c466528574545ebc2b79fe5f4fbf3",
+   "tip": "2026-12-05T01:00:00Z",
+   "away": "Sam Houston St.",
+   "home": "Rice",
+   "away_raw": "Sam Houston St Bearkats",
+   "home_raw": "Rice Owls",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 6,
+   "mkt_spread": 1.5,
+   "mkt_total": 158.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": 1.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": -1.5,
+    "px": -104,
+    "book": "BetRivers"
+   },
+   "open_spread": 1.5,
+   "open_total": 158.5,
+   "model": {
+    "poss": 72.9,
+    "away_pts": 79.3,
+    "home_pts": 77.3,
+    "home_spread": 2.1,
+    "total": 156.6
+   },
+   "away_rank": 119,
+   "home_rank": 176,
+   "hardwood": {
+    "poss": 78.1,
+    "away_pts": 83.0,
+    "home_pts": 80.4,
+    "home_spread": 2.6,
+    "total": 163.4
+   },
+   "hw_away_rank": 100,
+   "hw_home_rank": 152,
+   "hw_edge": 1.1,
+   "flags": [],
+   "edge": 0.6,
+   "move": 0.0,
+   "total_edge": -1.9
+  },
+  {
+   "event_id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+   "tip": "2026-12-05T03:00:00Z",
+   "away": "Hawaii",
+   "home": "Loyola Marymount",
+   "away_raw": "Hawai'i Rainbow Warriors",
+   "home_raw": "Loyola Marymount Lions",
+   "started": false,
+   "neutral": false,
+   "neutral_src": null,
+   "books": 5,
+   "mkt_spread": -5.5,
+   "mkt_total": 145.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -4.5,
+    "px": -120,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": 5.5,
+    "px": -112,
+    "book": "DraftKings"
+   },
+   "open_spread": -5.5,
+   "open_total": 145.5,
+   "model": {
+    "poss": 68.7,
+    "away_pts": 71.3,
+    "home_pts": 76.3,
+    "home_spread": -5.0,
+    "total": 147.6
+   },
+   "away_rank": 169,
+   "home_rank": 142,
+   "hardwood": {
+    "poss": 70.4,
+    "away_pts": 70.7,
+    "home_pts": 76.2,
+    "home_spread": -5.5,
+    "total": 146.9
+   },
+   "hw_away_rank": 225,
+   "hw_home_rank": 171,
+   "hw_edge": 0.0,
+   "flags": [],
+   "edge": 0.5,
+   "move": 0.0,
+   "total_edge": 2.1
   }
  ],
  "unmatched": [
+  "Mt. St. Mary's Mountaineers",
   "N Colorado Bears"
  ],
  "name_map": {
@@ -1298,7 +1905,31 @@
   "UC Riverside Highlanders": "UC Riverside",
   "UC Irvine Anteaters": "UC Irvine",
   "Cal Baptist Lancers": "Cal Baptist",
-  "UC San Diego Tritons": "UC San Diego"
+  "UC San Diego Tritons": "UC San Diego",
+  "Mt. St. Mary's Mountaineers": null,
+  "Niagara Purple Eagles": "Niagara",
+  "Rider Broncs": "Rider",
+  "Canisius Golden Griffins": "Canisius",
+  "Harvard Crimson": "Harvard",
+  "Duke Blue Devils": "Duke",
+  "Manhattan Jaspers": "Manhattan",
+  "Fairfield Stags": "Fairfield",
+  "UConn Huskies": "Connecticut",
+  "Illinois Fighting Illini": "Illinois",
+  "Quinnipiac Bobcats": "Quinnipiac",
+  "Iona Gaels": "Iona",
+  "Kansas St Wildcats": "Kansas St.",
+  "Seton Hall Pirates": "Seton Hall",
+  "Sacred Heart Pioneers": "Sacred Heart",
+  "Marist Red Foxes": "Marist",
+  "Merrimack Warriors": "Merrimack",
+  "Siena Saints": "Siena",
+  "Bradley Braves": "Bradley",
+  "North Texas Mean Green": "North Texas",
+  "Sam Houston St Bearkats": "Sam Houston St.",
+  "Rice Owls": "Rice",
+  "Hawai'i Rainbow Warriors": "Hawaii",
+  "Loyola Marymount Lions": "Loyola Marymount"
  },
  "picks": [
   {
@@ -6142,7 +6773,9 @@
    "neutral": false,
    "logged": "2026-12-03T15:45:49.462711+00:00",
    "site_neutral": false,
-   "neutral_missed": false
+   "neutral_missed": false,
+   "close": -37.0,
+   "clv": 0.0
   },
   {
    "event_id": "9ca100f820a86c279af434d60235d4a4",
@@ -6227,7 +6860,7 @@
    "p": 3,
    "picks": 445,
    "avg_clv": 0.4,
-   "beat_close": 0.413
+   "beat_close": 0.412
   },
   "agrees": {
    "w": 50,
@@ -6243,7 +6876,7 @@
    "p": 1,
    "picks": 198,
    "avg_clv": 0.32,
-   "beat_close": 0.347
+   "beat_close": 0.345
   },
   "flat": {
    "w": 98,
@@ -10908,7 +11541,9 @@
    "neutral": false,
    "logged": "2026-12-03T15:45:49.462711+00:00",
    "site_neutral": false,
-   "neutral_missed": false
+   "neutral_missed": false,
+   "close": -37.0,
+   "clv": 0.0
   },
   {
    "event_id": "9ca100f820a86c279af434d60235d4a4",
@@ -11160,7 +11795,7 @@
     "p": 2,
     "picks": 180,
     "avg_clv": 0.3,
-    "beat_close": 0.335
+    "beat_close": 0.333
    },
    "flat": {
     "w": 89,
@@ -11177,8 +11812,8 @@
     "l": 75,
     "p": 0,
     "picks": 185,
-    "avg_clv": 0.6,
-    "beat_close": 0.459
+    "avg_clv": 0.59,
+    "beat_close": 0.457
    },
    "agrees": {
     "w": 28,
@@ -11193,8 +11828,8 @@
     "l": 39,
     "p": 0,
     "picks": 80,
-    "avg_clv": 0.63,
-    "beat_close": 0.456
+    "avg_clv": 0.62,
+    "beat_close": 0.45
    },
    "flat": {
     "w": 40,
