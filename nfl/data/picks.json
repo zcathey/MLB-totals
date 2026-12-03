@@ -276,8 +276,8 @@
    "px": -112,
    "book": "BetMGM"
   },
-  "close": 48.5,
-  "clv": 0.0,
+  "close": 47.5,
+  "clv": -1.0,
   "final": [
    13,
    21
@@ -305,8 +305,8 @@
    "px": -127,
    "book": "BetOnline"
   },
-  "close": -8.0,
-  "clv": 0.0,
+  "close": -7.5,
+  "clv": 0.5,
   "final": [
    30,
    51
