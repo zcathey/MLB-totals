@@ -392,8 +392,8 @@
    "px": -107,
    "book": "Pinnacle"
   },
-  "close": 6.5,
-  "clv": 0.0,
+  "close": 6.0,
+  "clv": 0.5,
   "final": [
    20,
    22
