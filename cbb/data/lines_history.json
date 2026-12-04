@@ -9612,5 +9612,41 @@
   "hardwood_live": 1.2,
   "torvik_total": 137.6,
   "hardwood_total_live": 143.0
+ },
+ "479a978794881ed9a166807143997ea7": {
+  "date": "2026-12-04",
+  "away": "Brown",
+  "home": "Bryant",
+  "neutral": false,
+  "close": -2.5,
+  "total": 138.5,
+  "torvik": -1.9,
+  "hardwood_live": -5.4,
+  "torvik_total": 130.8,
+  "hardwood_total_live": 135.3
+ },
+ "717863657a9295fdab358f1a1381eaef": {
+  "date": "2026-12-04",
+  "away": "Columbia",
+  "home": "New Haven",
+  "neutral": false,
+  "close": 9.0,
+  "total": 129.5,
+  "torvik": 5.6,
+  "hardwood_live": 6.4,
+  "torvik_total": 126.9,
+  "hardwood_total_live": 130.4
+ },
+ "0d7aff884b5fc337cc9638e570b4fa80": {
+  "date": "2026-12-04",
+  "away": "Tennessee St.",
+  "home": "Grambling St.",
+  "neutral": true,
+  "close": 8.0,
+  "total": 155.5,
+  "torvik": 5.8,
+  "hardwood_live": 2.2,
+  "torvik_total": 151.1,
+  "hardwood_total_live": 160.8
  }
 }

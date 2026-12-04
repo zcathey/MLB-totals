@@ -14241,7 +14241,9 @@
   "neutral": false,
   "logged": "2026-12-04T15:45:55.867524+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": 9.0,
+  "clv": 0.0
  },
  {
   "event_id": "7ffdaf144caf6d5958269a1c24a56d02",

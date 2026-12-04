@@ -16202,7 +16202,9 @@
   "neutral": true,
   "logged": "2026-12-04T15:45:55.867524+00:00",
   "site_neutral": true,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": 8.0,
+  "clv": 0.0
  },
  {
   "event_id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
