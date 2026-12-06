@@ -15,22 +15,51 @@ two games of average play) keeps teams with few games, or few connections to the
 rest of Division I, from getting extreme ratings in November.
 """
 import statistics
-from datetime import date
+from datetime import date, timedelta
 
 import numpy as np
 
 PRIOR_GAMES = 2.0       # ridge strength, in games of average play
 AVG_POSS = 69.0         # used to size the ridge and the home edge per 100 possessions
+# Recency weighting: a game's weight halves every N days (None = all games count equally).
+EFF_HALF_LIFE = None
+TEMPO_HALF_LIFE = None
+# League-level recentering: team ratings still use every game, but the league average
+# (pace and points per 100) is re-estimated from recent games, opponent-adjusted,
+# with this half-life in days (None = season average).
+TEMPO_LEVEL_HALF_LIFE = 7.0
+EFF_LEVEL_HALF_LIFE = None
 
 
-def rate(games, team_names, hfa_pts=3.0, before=None):
+def _decay(g, ref, half_life):
+    if not half_life:
+        return 1.0
+    age = (date.fromisoformat(ref) - date.fromisoformat(g['date'])).days
+    return 0.5 ** (max(age, 0) / half_life)
+
+
+def rate(games, team_names, hfa_pts=3.0, before=None, eff_half_life='default', tempo_half_life='default',
+         tempo_level_half_life='default', eff_level_half_life='default'):
     """games: ESPN game dicts (home, away, home_pts, away_pts, poss, neutral, date).
-    before: only use games with date < before (YYYY-MM-DD) for an as-of rating."""
+    before: only use games with date < before (YYYY-MM-DD) for an as-of rating.
+    eff_half_life / tempo_half_life: recency half-life in days (None = equal weights);
+    tempo_level_half_life / eff_level_half_life: recency half-life for the league averages only.
+    'default' uses the module settings above."""
+    if tempo_level_half_life == 'default':
+        tempo_level_half_life = TEMPO_LEVEL_HALF_LIFE
+    if eff_level_half_life == 'default':
+        eff_level_half_life = EFF_LEVEL_HALF_LIFE
+    if eff_half_life == 'default':
+        eff_half_life = EFF_HALF_LIFE
+    if tempo_half_life == 'default':
+        tempo_half_life = TEMPO_HALF_LIFE
     gs = [g for g in games if g['home'] in team_names and g['away'] in team_names
           and (before is None or g['date'] < before)]
     teams = sorted({g['home'] for g in gs} | {g['away'] for g in gs})
     if len(gs) < 50:
         return None
+    # weights are measured from the rating date (the day after the last game for a live rating)
+    ref = before or (date.fromisoformat(max(g['date'] for g in gs)) + timedelta(days=1)).isoformat()
     ix = {t: i for i, t in enumerate(teams)}
     n = len(teams)
     h = hfa_pts / 2 / AVG_POSS * 100  # home edge per side, points per 100 possessions
@@ -43,7 +72,7 @@ def rate(games, team_names, hfa_pts=3.0, before=None):
             r[0] = 1; r[1 + ix[off]] = 1; r[1 + n + ix[de]] = -1
             rows.append(r)
             y.append(100 * pts / g['poss'] - (0 if g['neutral'] else sgn * h))
-            w.append(g['poss'])
+            w.append(g['poss'] * _decay(g, ref, eff_half_life))
     lam = PRIOR_GAMES * AVG_POSS
     for k in range(1, 1 + 2 * n):
         r = np.zeros(1 + 2 * n); r[k] = 1
@@ -51,17 +80,29 @@ def rate(games, team_names, hfa_pts=3.0, before=None):
     A, Y, W = np.array(rows), np.array(y), np.sqrt(np.array(w))
     x = np.linalg.lstsq(A * W[:, None], Y * W, rcond=None)[0]
     mu, O, D = x[0], x[1:1 + n], x[1 + n:]
+    if eff_level_half_life:
+        num = den = 0.0
+        for g in gs:
+            wt = g['poss'] * _decay(g, ref, eff_level_half_life)
+            for off, de, pts, sgn in ((g['home'], g['away'], g['home_pts'], 1), (g['away'], g['home'], g['away_pts'], -1)):
+                yv = 100 * pts / g['poss'] - (0 if g['neutral'] else sgn * h)
+                num += wt * (yv - O[ix[off]] + D[ix[de]]); den += wt
+        mu = num / den
 
     # tempo: possessions = tmu + T_home + T_away
-    rows, y = [], []
+    rows, y, w = [], [], []
     for g in gs:
         r = np.zeros(1 + n); r[0] = 1; r[1 + ix[g['home']]] = 1; r[1 + ix[g['away']]] = 1
-        rows.append(r); y.append(g['poss'])
+        rows.append(r); y.append(g['poss']); w.append(_decay(g, ref, tempo_half_life))
     for k in range(1, 1 + n):
-        r = np.zeros(1 + n); r[k] = np.sqrt(PRIOR_GAMES)
-        rows.append(r); y.append(0.0)
-    xt = np.linalg.lstsq(np.array(rows), np.array(y), rcond=None)[0]
+        r = np.zeros(1 + n); r[k] = 1
+        rows.append(r); y.append(0.0); w.append(PRIOR_GAMES)
+    W = np.sqrt(np.array(w))
+    xt = np.linalg.lstsq(np.array(rows) * W[:, None], np.array(y) * W, rcond=None)[0]
     tmu, T = xt[0], xt[1:]
+    if tempo_level_half_life:
+        wts = [_decay(g, ref, tempo_level_half_life) for g in gs]
+        tmu = sum(wt * (g['poss'] - T[ix[g['home']]] - T[ix[g['away']]]) for wt, g in zip(wts, gs)) / sum(wts)
 
     out = {}
     opps = {t: [] for t in teams}
