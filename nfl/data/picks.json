@@ -563,7 +563,9 @@
    "pt": 3.0,
    "px": -101,
    "book": "DraftKings"
-  }
+  },
+  "close": -3.0,
+  "clv": 0.0
  },
  {
   "game_id": "2026_13_JAX_CHI",
@@ -584,7 +586,9 @@
    "pt": 42.5,
    "px": -105,
    "book": "ESPN BET"
-  }
+  },
+  "close": 43.0,
+  "clv": 0.0
  },
  {
   "game_id": "2026_13_LAC_TB",
@@ -606,7 +610,14 @@
    "pt": 6.0,
    "px": -109,
    "book": "Pinnacle"
-  }
+  },
+  "close": -6.0,
+  "clv": 0.0,
+  "final": [
+   12,
+   20
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_13_WAS_TEN",
@@ -627,6 +638,13 @@
    "pt": 41.5,
    "px": -110,
    "book": "BetOnline"
-  }
+  },
+  "close": 41.5,
+  "clv": 0.0,
+  "final": [
+   20,
+   27
+  ],
+  "result": "W"
  }
 ]
