@@ -542,5 +542,91 @@
    10
   ],
   "result": "L"
+ },
+ {
+  "game_id": "2026_13_JAX_CHI",
+  "week": 13,
+  "date": "2026-12-06",
+  "kickoff": "2026-12-06T18:00:00+00:00",
+  "away": "JAX",
+  "home": "CHI",
+  "model_spread": 0.9,
+  "model_total": 56.4,
+  "logged": "2026-12-06T13:42:47.354673+00:00",
+  "type": "spread",
+  "side": "away",
+  "pick": "Jacksonville +3",
+  "line": -3.0,
+  "edge": 3.9,
+  "market": "agrees",
+  "best": {
+   "pt": 3.0,
+   "px": -101,
+   "book": "DraftKings"
+  }
+ },
+ {
+  "game_id": "2026_13_JAX_CHI",
+  "week": 13,
+  "date": "2026-12-06",
+  "kickoff": "2026-12-06T18:00:00+00:00",
+  "away": "JAX",
+  "home": "CHI",
+  "model_spread": 0.9,
+  "model_total": 56.4,
+  "logged": "2026-12-06T13:42:47.354673+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 43",
+  "line": 43.0,
+  "edge": 13.4,
+  "best": {
+   "pt": 42.5,
+   "px": -105,
+   "book": "ESPN BET"
+  }
+ },
+ {
+  "game_id": "2026_13_LAC_TB",
+  "week": 13,
+  "date": "2026-12-06",
+  "kickoff": "2026-12-06T18:00:00+00:00",
+  "away": "LAC",
+  "home": "TB",
+  "model_spread": -2.4,
+  "model_total": 41.8,
+  "logged": "2026-12-06T13:42:47.354673+00:00",
+  "type": "spread",
+  "side": "away",
+  "pick": "LA Chargers +6",
+  "line": -6.0,
+  "edge": 3.6,
+  "market": "agrees",
+  "best": {
+   "pt": 6.0,
+   "px": -109,
+   "book": "Pinnacle"
+  }
+ },
+ {
+  "game_id": "2026_13_WAS_TEN",
+  "week": 13,
+  "date": "2026-12-06",
+  "kickoff": "2026-12-06T18:00:00+00:00",
+  "away": "WAS",
+  "home": "TEN",
+  "model_spread": 4.7,
+  "model_total": 48.1,
+  "logged": "2026-12-06T13:42:47.354673+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 41.5",
+  "line": 41.5,
+  "edge": 6.6,
+  "best": {
+   "pt": 41.5,
+   "px": -110,
+   "book": "BetOnline"
+  }
  }
 ]
