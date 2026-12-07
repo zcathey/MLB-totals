@@ -11508,5 +11508,41 @@
   "hardwood_live": 2.8,
   "torvik_total": 153.9,
   "hardwood_total_live": 156.5
+ },
+ "060dd02666d2ef4023093aa2774d6529": {
+  "date": "2026-12-06",
+  "away": "Tulsa",
+  "home": "Missouri St.",
+  "neutral": false,
+  "close": 11.0,
+  "total": 141.5,
+  "torvik": 9.5,
+  "hardwood_live": 5.8,
+  "torvik_total": 138.4,
+  "hardwood_total_live": 134.8
+ },
+ "5397f77906b07dc8d4f9f6ff01330db8": {
+  "date": "2026-12-06",
+  "away": "N.C. State",
+  "home": "Tennessee",
+  "neutral": true,
+  "close": -5.0,
+  "total": 147.0,
+  "torvik": -3.2,
+  "hardwood_live": -0.7,
+  "torvik_total": 145.5,
+  "hardwood_total_live": 143.7
+ },
+ "4b623e9b4f63cef0f5a8d05d8656e5ef": {
+  "date": "2026-12-06",
+  "away": "Vanderbilt",
+  "home": "California",
+  "neutral": false,
+  "close": 9.0,
+  "total": 151.0,
+  "torvik": 7.5,
+  "hardwood_live": 8.4,
+  "torvik_total": 146.8,
+  "hardwood_total_live": 146.9
  }
 }
