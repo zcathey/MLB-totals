@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:29:37.590001+00:00",
+ "generated_at": "2026-12-07T04:39:53.923796+00:00",
  "mode": "late",
  "season": 2026,
  "week": 13,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 17,
-  "credits_remaining": "414"
+  "events": 16,
+  "credits_remaining": "412"
  },
  "settings": {
   "points_base": 23.0,
@@ -518,30 +518,14 @@
    "started": true,
    "away_qb": "C.J. Stroud",
    "home_qb": "Mason Rudolph",
-   "books": 8,
+   "books": 0,
    "mkt_spread": 2.5,
    "mkt_total": 36.5,
-   "spread_src": "Pinnacle",
-   "best_home": {
-    "pt": 2.5,
-    "px": 104,
-    "book": "DraftKings"
-   },
-   "best_away": {
-    "pt": -1.5,
-    "px": -117,
-    "book": "Bovada"
-   },
-   "best_over": {
-    "pt": 33.5,
-    "px": -125,
-    "book": "FanDuel"
-   },
-   "best_under": {
-    "pt": 36.5,
-    "px": -108,
-    "book": "Bovada"
-   },
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": 3.0,
    "open_total": 41.0,
    "flags": [
@@ -588,8 +572,8 @@
    },
    "best_away": {
     "pt": 7.0,
-    "px": -111,
-    "book": "Pinnacle"
+    "px": -115,
+    "book": "ESPN BET"
    },
    "best_over": {
     "pt": 51.5,
@@ -2913,16 +2897,16 @@
     13
    ],
    "all_ats": {
-    "w": 70,
+    "w": 71,
     "l": 68,
     "p": 4,
-    "pct": 0.507
+    "pct": 0.511
    },
    "edge_ats": {
-    "w": 43,
+    "w": 44,
     "l": 39,
     "p": 3,
-    "pct": 0.524
+    "pct": 0.53
    },
    "edge_ats_clean": {
     "w": 24,
@@ -2931,28 +2915,28 @@
     "pct": 0.545
    },
    "edge_ats_flagged": {
-    "w": 19,
+    "w": 20,
     "l": 19,
     "p": 0,
-    "pct": 0.5
+    "pct": 0.513
    },
    "su": {
-    "w": 90,
+    "w": 91,
     "l": 51,
     "p": 0,
-    "pct": 0.638
+    "pct": 0.641
    },
    "all_ou": {
     "w": 69,
-    "l": 73,
+    "l": 74,
     "p": 0,
-    "pct": 0.486
+    "pct": 0.483
    },
    "edge_ou": {
     "w": 34,
-    "l": 28,
+    "l": 29,
     "p": 0,
-    "pct": 0.548
+    "pct": 0.54
    },
    "edge_ou_clean": {
     "w": 23,
@@ -3165,10 +3149,10 @@
       "pct": 0.333
      },
      "all": {
-      "w": 6,
+      "w": 7,
       "l": 6,
       "p": 0,
-      "pct": 0.5
+      "pct": 0.538
      }
     }
    ]
@@ -5890,6 +5874,25 @@
     "total_line": 44.5,
     "total_edge": 6.5,
     "ou": "W"
+   },
+   {
+    "week": 13,
+    "away": "HOU",
+    "home": "PIT",
+    "model": -0.5,
+    "line": 2.5,
+    "edge": -3.0,
+    "final": [
+     10,
+     13
+    ],
+    "qb_flag": true,
+    "ats": "W",
+    "su": "W",
+    "model_total": 41.5,
+    "total_line": 36.5,
+    "total_edge": 5.0,
+    "ou": "L"
    }
   ]
  }
