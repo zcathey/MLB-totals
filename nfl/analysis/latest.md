@@ -1,133 +1,81 @@
-# Week 13 — Sunday, Dec 6
+# Week 13 — Monday, Dec 7
 
-**Play: Jaguars +3 (−101, DraftKings). Lean: Chargers +6 (−109, Pinnacle), but only if Herbert is active.** Both are model edges that the market has moved toward. Both overs the model logged (Jaguars–Bears, Commanders–Titans) are passes: the totals dropped 4 and 7 points on rain and storm forecasts.
+**No play tonight.** Cowboys at Seahawks has the biggest model edges on the board: Seattle by 8.2 points and the under by 6.7. But the game is QB-flagged, because Darnold started only 5 of the 11 games behind Seattle's rating. Flagged games are never plays. The market is also flat since the page's open (SEA −6.5, 51.5), so there's no confirmation either way.
 
-Data: the 8 AM run hadn't fired by 8:42 AM ET (the last NFL data was Saturday's "late" run at 8:53 PM ET), so I started a picks run at 8:42. It finished in under a minute. Lines OK (27 events, 8 books per game, 426 credits left). Written about 9 AM ET, before inactives (11:30 AM ET for the 1 PM games).
+Data: the 8 AM run never fired. The last NFL data was a "late" run at 11:39 PM ET Sunday, so I started a picks run at 5:17 PM ET. It finished in under a minute. Lines OK (16 events, 8 books on this game, 402 credits left). Written about 5:30 PM ET, before inactives (6:45 PM).
 
 ---
 
-## Results since Thursday's write-up
+## Results since Sunday's write-up
 
-| Pick | Market | Result | CLV* |
-|---|---|---|---|
-| Over 43, KC–LA | against | L (KC 17, LA 10) | +0.5 |
+| Pick | Call | Market | Result | CLV* |
+|---|---|---|---|---|
+| Jaguars +3 | play | agrees | L (CHI 27, JAX 9) | 0.0 |
+| Chargers +6 | lean | agrees | L (TB 20, LAC 12) | 0.0 |
+| Over 43, JAX–CHI | pass | against | L (36) | +0.5 |
+| Over 41.5, WAS–TEN | pass | against | W (47) | 0.0 |
 
-*Against nflverse's close (43.5). The page's own close is 43, so it shows 0.0.
+*Against nflverse's close. The page shows 0.0 for all four, because Sunday's 11:30 AM and 2:45 PM late runs didn't fire and its "close" is the 8:42 AM line.
 
-It was a pass, and it lost. 27 points, well short of 43, so the market's drop and the two defenses were right. The model also leaned KC on the spread (2.3 points, under the threshold), and KC won outright.
+A bad day for the card. The one full play lost by 18, and the lean lost by 8. I didn't find a recap, so I can't confirm whether Herbert started. Both spreads closed exactly where they were logged, so there's no CLV evidence for or against them. The rain under in Chicago held, and the market's drop was right. In Nashville, the storm-driven drop went too far, and the over the model wanted won.
 
 ## Running record (logged picks)
 
 | | W-L | CLV (nflverse close) |
 |---|---|---|
-| Spreads | 8-4 | −0.08 |
-| Totals | 4-3 | +0.07 |
-| Agrees | 1-1 (0-1 spreads, 1-0 totals) | — |
-| Against | 5-3 (3-1 spreads, 2-2 totals) | — |
+| Spreads | 8-6 | −0.07 |
+| Totals | 5-4 | +0.11 |
+| Agrees | 1-3 (0-3 spreads, 1-0 totals) | — |
+| Against | 6-4 (3-1 spreads, 3-3 totals) | — |
 | Flat | 6-3 (5-2 spreads, 1-1 totals) | — |
 
-The page shows −0.04 (spreads) and −0.07 (totals) from its own snapshots. Its counts (14 spreads, 9 totals) include today's four pending picks. Nineteen graded picks, 12-7, and CLV is still about zero. That's no evidence of an edge yet. The "agrees" bucket, the one the framework says to bet, has only two graded picks.
+The page shows −0.07 (spreads) and 0.00 (totals) from its own snapshots. Twenty-three graded picks, 13-10, and CLV is still about zero. The "agrees" bucket, the one the framework says to bet, is now 0-3 on spreads. That's four picks, too few to mean much, but it isn't the start anyone wanted.
 
 ## Backtest (Weeks 4–13, closing lines)
 
 | | ATS | O/U |
 |---|---|---|
-| All edges | 39-35-3 (53%) | 32-25 (56%) |
-| Clean (no QB flag) | 24-18-3 (57%) | 22-18 (55%) |
-| QB-flagged | 15-17 (47%) | 10-7 |
+| All edges | 44-39-3 (53%) | 34-29 (54%) |
+| Clean (no QB flag) | 24-20-3 (55%) | 23-19 (55%) |
+| QB-flagged | 20-19 (51%) | 11-10 |
 
-Thursday added a clean ATS win (KC) and a clean O/U loss. The KC win is graded against nflverse's close of LA −1.5 (see data notes). The flag is still doing its job on spreads.
-
----
-
-## The card
-
-### Jaguars +3 at Bears, 1:00 PM ET (Soldier Field, outdoors) — play
-
-| | Model | Market (page open) | Edge | Move |
-|---|---|---|---|---|
-| Spread | CHI −0.9 | CHI −3 (−4) | 3.9 toward JAX | 1 toward JAX |
-| Total | 56.4 | 43 (47) | 13.4 over | 4 down |
-
-The model makes this close to a pick'em, and the line has come down to 3 at all ten books Sharpfish tracks. They show CHI −2.5 on the Nov 24 lookahead, −3.5 by Nov 29, and −3 everywhere this morning. That came while DraftKings had 79% of the spread money on Chicago ([Sharpfish](https://sharpfishanalytics.com/nfl/2026/week-13/jaguars-at-bears)). Rotowire lists the open as CHI −3 and says the spread hasn't moved more than half a point all week ([Rotowire, Dec 5](https://www.rotowire.com/football/article/chicago-bears-vs-jacksonville-jaguars-betting-odds-picks-and-predictions-for-week-13-150156)). So the move is small, but it's toward Jacksonville and against the public money.
-
-**The big caveat is Jacksonville's offensive line.** LT Walker Little is out for the season, the other starting tackle Anton Harrison is on IR, and the line is down to backups ([TSN/AP, Nov 30](https://www.tsn.ca/nfl/article/mounting-injuries-leave-jaguars-turning-to-backups-as-they-try-to-close-out-afc-south/)). The model's rating was built mostly with that line healthy. The market has known about Little since Monday and still moved toward JAX.
-
-**Only at +3.** Best: JAX +3 (−101, DraftKings). Rotowire saw CHI −2.5 at Bet365, so a few books are at 2.5. Don't take +2.5. In rain and wind a low-scoring game is more likely, and that makes the 3 worth more.
-
-**Injuries** (final reports, [Jaguars.com](https://www.jaguars.com/team/injury-report/week/REG-13)):
-- **Jaguars out:** OL Walker Little (knee), OL Wyatt Milum (concussion), TE Brenton Strange (concussion), WR Parker Washington (shoulder), RB Bhayshul Tuten (ankle/foot), CB Jarrian Jones (knee). Questionable: OL Patrick Mekari (back), S Kaevon Merriweather, S Caleb Ransaw. Trevor Lawrence isn't on the report.
-- **Bears out:** TE Colston Loveland (knee). Questionable: RT Darnell Wright (calf), CB Kyler Gordon (shoulder), TE Hayden Large. Caleb Williams (finger) was full Friday with no designation ([ChicagoBears.com, Dec 4](https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game)).
-
-**Weather:** rain is near certain (99%, half an inch to three-quarters), 52°F, wind 9 mph gusting 17 at kickoff, with gusts up to 30 in the day's forecast ([NFLWeather](https://www.nflweather.com/games/2026/week-13/jaguars-at-bears)).
-
-### Chargers +6 at Buccaneers, 1:00 PM ET (Raymond James, outdoors) — lean, Herbert active only
-
-| | Model | Market (page open) | Edge | Move |
-|---|---|---|---|---|
-| Spread | TB −2.4 | TB −6 (−6.5) | 3.6 toward LAC | 0.5 toward LAC |
-| Total | 41.8 | 41.5 (40.5) | 0.3 | 1 up |
-
-By the rule, this qualifies: model edge, market move toward it. I'm calling it a lean, not a full play, for two reasons:
-- **The market move is the Herbert news, not separate support.** The Chargers opened +6.5 at DraftKings, and SI read that opener as already assuming Herbert would play ([SI, Nov 30](https://www.si.com/betting/chargers-vs-buccaneers-odds-suggest-justin-herbert-will-return-from-injury-in-nfl-week-13)). He has since cleared the concussion protocol and is expected to start ([Yahoo/USA Today, Dec 6](https://sports.yahoo.com/nfl/articles/justin-herbert-playing-today-chargers-110521655.html)). The half point is that confirmation.
-- **The Chargers are 1-10.** Herbert's 2026 passer rating is 75.2 and they allow the most sacks per pass play ([Buccaneers.com](https://www.buccaneers.com/news/chargers-buccaneers-top-storylines-key-matchups-week-13-2026)). Tampa is 3-8 and has lost three straight.
-
-He is still officially questionable. **If Herbert is inactive at 11:30, this is off.** DJ Uiagalelei started last week's 35-10 loss to New England. Best: LAC +6 (−109, Pinnacle). ESPN BET is at 5.5, so shop for 6.
-
-**Injuries** (Friday report, [Buccaneers.com, Dec 4](https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-4-antoine-winfield-jr-and-josh-hayes-ruled-out)):
-- **Chargers out:** G Logan Taylor (concussion), WR Derius Davis, WR Brenen Thompson, RB Kimani Vidal, LB Daiyan Henley. Questionable: QB Justin Herbert (concussion), T Travis Burke (shoulder), TE David Njoku, WR Tre' Harris, OLB Bud Dupree (illness), CB Tarheeb Still.
-- **Buccaneers out:** S Antoine Winfield Jr. (ankle), CB Josh Hayes (knee). Questionable: WR Jalen McMillan (knee/calf). Mayfield isn't on the report.
-
-More offensive line trouble for a line that already gives up the most sacks. That cuts against the lean.
-
-**Weather:** not a factor. 82°F, clear, 1% rain, 7 mph wind ([Fantasy Info Central](https://www.fantasyinfocentral.com/nfl/weather/buccaneers)).
+Sunday was 0-2 ATS on clean edges (JAX, LAC) and 1-1 O/U. Flagged edges went 5-2 ATS and 1-3 O/U. The gap that justifies the flag has narrowed. Clean ATS has dropped from 57% to 55%, and flagged ATS has risen from 47% to 51%. It still points the right way, but it's thin.
 
 ---
 
-## Edges that are passes
-
-### Over 43, Jaguars–Bears — logged, not endorsed (market against)
-
-The model has 56.4, but the total is down 4 from the page's open (47), and Rotowire has it from 49.5. They put the drop on the rain forecast ([Rotowire](https://www.rotowire.com/football/article/chicago-bears-vs-jacksonville-jaguars-betting-odds-picks-and-predictions-for-week-13-150156)). The model doesn't know about the weather or about Jacksonville's missing tight end, receiver and back. Best: over 42.5 (−105, ESPN BET), under 43 (−114, Pinnacle).
-
-### Over 41.5, Commanders–Titans, 1:00 PM ET (Nissan Stadium, outdoors) — logged, not endorsed (market against)
+## Cowboys at Seahawks, 8:15 PM ET (Lumen Field, outdoors) — QB-flagged, no play
 
 | | Model | Market (page open) | Edge | Move |
 |---|---|---|---|---|
-| Spread | TEN +4.7 | TEN +3.5 (+5.5) | 1.2 | 2 toward TEN |
-| Total | 48.1 | 41.5 (48.5) | 6.6 over | 7 down |
+| Spread | SEA −14.7 | SEA −6.5 (−6.5) | 8.2 toward SEA | 0 |
+| Total | 44.8 | 51.5 (51.5) | 6.7 under | 0 |
 
-The biggest total move on the board, and the news is weather. Severe storms are forecast for Nashville, with 1 to 2 inches of rain, a 95% chance at kickoff, wind around 17 mph gusting near 28, and possible 30–40 mph gusts. There's a flood watch, and officials say lightning could delay the game ([SI, Dec 5](https://www.si.com/nfl/commanders/onsi/commanders-titans-weather-forecast-week-13); [Capital Weather](https://www.capitalweather.com/strong-to-severe-storms-threaten-sundays-commanders-titans-game-in-nashville/)). A pass.
+**Why it's flagged.** Darnold started 5 of Seattle's 11 games. He missed time with injuries, and Drew Lock started in his place, including Weeks 9 and 10, both wins ([TSN, Dec 4](https://www.tsn.ca/nfl/article/report-seahawks-qb-lock-to-have-elbow-surgery-out-for-rest-of-2026-n1-50686168/)). Seattle's rating is built partly on Lock's games, and they've gone better than Darnold's. KOMO counts Seattle at 2-5 when Darnold plays more than one series, with 11 turnovers in those games. Lock was 4-0 when he played most of a game ([KOMO, Nov 30](https://komonews.com/sports/nikos-sports-zone/seahawks-stick-with-sam-darnold-as-starting-qb-after-dismal-second-half-in-loss-to-49ers)). That's the exact case the flag exists for. The model's 14.7 is probably rating a team that isn't taking the field tonight.
 
-Jayden Daniels (left elbow/hand) practiced fully all week and has no designation. Washington is out LB Ale Kaho, WR Luke McCaffrey, CB Amik Robertson and WR Antonio Williams. C Lucas Patrick and WR Dyami Brown are questionable ([Commanders.com, Dec 4](https://www.commanders.com/news/game-status-commanders-titans-week-13)). I couldn't get Tennessee's final report.
+**QB news.** Macdonald kept Darnold as the starter after two second-half interceptions in the loss to San Francisco ([Bleacher Report, Nov 30](https://bleacherreport.com/articles/25539765-sam-darnolds-role-cowboys-vs-seahawks-revealed-hc-mike-macdonald-amid-benching-buzz)). There's no quick-hook option now. Lock is on IR and will have season-ending elbow surgery, so Jalen Milroe is the backup and Nick Mullens is QB3 ([TSN](https://www.tsn.ca/nfl/article/report-seahawks-qb-lock-to-have-elbow-surgery-out-for-rest-of-2026-n1-50686168/)). Darnold has completed 61.3% for 211 yards a game, with 12 TDs and 11 INTs ([SI, Dec 2](https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026)). Prescott isn't on Dallas's injury report.
 
-The spread moved 2 points toward Tennessee (from +5.5 to +3.5). There's no model edge, and I couldn't find a source that explains the move.
+**Line movement.** The feed has been at −6.5 and 51.5 since it first saw the game on Dec 1. Off the feed, the reports disagree. VSiN had Circa moving from +6 to +7 by Sunday, against public money on Dallas, and read that as sharp money on Seattle ([VSiN, Dec 6](https://vsin.com/nfl/cowboys-vs-seahawks-predictions-week-13-monday-night-football-odds-picks-and-player-props/)). SBD says the spread drifted slightly toward Dallas and the total "basically stayed put" ([SBD, Dec 7](https://sportsbettingdime.com/news/nfl/last-minute-picks-closing-odds-weather-forecast-for-cowboys-vs-seahawks)). It's back to 6.5 now. There's no 2-point move, so there's no news I'd be missing.
 
----
+**Best numbers** (feed): SEA −6 (−110, BetOnline), DAL +6.5 (−108, Pinnacle), over 51 (−110, BetOnline), under 51.5 (−110, BetRivers). If you want Seattle anyway, −6 at BetOnline is half a point better than everywhere else. Don't lay 7.
 
-## QB-flagged games (never plays)
+### Injuries
 
-| Game | Flag | Model edge |
-|---|---|---|
-| CIN @ CLE, 1:00 | Sanders, 1 of 11 starts | CLE +7.5 (6.2), Over 40.5 (9.8) |
-| GB @ NO, 1:00 | Rattler, no starts | Under 44.5 (5.3) |
-| SF @ NYG, 1:00 | McCarthy, 5 of 11 | SF −7.5 (4.8) |
-| PHI @ ARI, 4:05 | Milton 3 of 11; Slovis, no starts | ARI +4 (9.7) |
-| MIA @ DEN, 4:05 | McCord, 3 of 11 | MIA +17 (14.2) |
-| CAR @ MIN, 4:25 | Cousins, 3 of 11 | CAR +7 (5.5) |
-| BUF @ NE, 4:25 | DeVito, no starts | NE +8.5 (6.3), Over 44.5 (6.6) |
-| HOU @ PIT, 8:20 | Rudolph, 1 of 11 | PIT +2.5 (3.0), Over 36.5 (4.9) |
+Final reports ([Seahawks.com, Dec 5](https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys); [Dallas Sports Journal](https://dallassportsjournal.com/tyler-booker-kavontae-turpin-cowboys-seahawks-injuries/)):
+- **Seahawks out:** T Abraham Lucas (ankle, 2nd straight), G Anthony Bradford (knee, season-ending surgery expected), RB Jadarian Price (knee, torn ACL), DT Jarran Reed (toe, 2nd straight). G Quenton Nelson (knee) is back. WR Cooper Kupp (hip) has no designation.
+- **Cowboys out:** G T.J. Bass (knee), TE Jake Ferguson (knee/ankle), WR Jonathan Mingo (ankle), DT L.T. Overton (shoulder), WR/returner KaVontae Turpin (toe). Questionable: G Tyler Booker (ankle, limited all week, "trending in a very positive way"), OLB Malachi Lawrence (ankle; on IR, needs activation).
 
-Why each starter (per [SI's starter tracker, Dec 3](https://www.si.com/nfl/every-starting-nfl-quarterback-2026-season-updated-weekly)): Watson is out for the season (knee). Shough has an AC joint sprain. McCarthy has started since a Week 7 trade. Hurts has a calf blood clot. Carson Beck has a back injury. Willis is on IR. Cousins came in a deadline trade. Maye fractured his fibula. Rodgers was released.
+Both offensive lines are short. Seattle is missing two starters on the right side, and Dallas may be missing both guards. Dallas is also missing its top tight end. That leans toward fewer points, which is the model's direction on the total, but the total is flagged too.
 
-Two flagged totals also have weather in them. Bengals–Browns has rain and wind ([The Sportscast](https://thesportscast.net/2026/12/06/nfl-weather-today-december-6-2026)). Texans–Steelers has rain and 15 mph wind ([Deadspin](https://deadspin.com/prediction-markets/trending/nfl/houston-texans-v-pittsburgh-steelers-predictions-12-6-2026/)), and that total is down 4.5 from open. The Denver game may have snow at 33°F.
+### Weather
+
+Mid-to-upper 40s at kickoff, wind 7–12 mph, with intermittent light rain and drizzle ([SBD, Dec 7](https://sportsbettingdime.com/news/nfl/last-minute-picks-closing-odds-weather-forecast-for-cowboys-vs-seahawks)). That's the only game-day forecast I found. BetMGM's weather page didn't load its numbers. Light rain with that wind usually doesn't move a total much.
 
 ---
 
 ## Data notes
 
-- **The 8 AM run hadn't fired by 8:42 AM ET**, so I started it. Last Sunday's didn't fire on time either.
-- **Thursday's 7 PM late run didn't fire.** KC–LA's "close" is my 5:17 PM snapshot (LA +1, 43). nflverse closed it at **LA −1.5** (Rams −118 moneyline) and 43.5. That's a 2.5-point swing toward LA in the last three hours, and I couldn't find a source for it. The page's KC–LA row now uses nflverse's line, so it shows "KC +1.5, against, move −4.0". That's an artifact for a finished game. The backtest grades KC's clean ATS win at that number.
-- **The JAX–CHI opener is late.** The page's open (CHI −4) was first seen Tuesday morning, Dec 1. Measured from the lookahead (−2.5) or Rotowire's open (−3), the move toward JAX is smaller than the page shows.
-- **Totals still have no market tag** in `picks.json`. Today's two overs would go in "against."
-- **Inactives weren't out** when this was written. Check Herbert, Mekari (JAX OL) and Darnell Wright (CHI RT) at 11:30.
+- **The 8 AM run missed again.** No scheduled run fired between 11:39 PM ET Sunday and my dispatch. I started the picks run at 5:17 PM. The Monday 6:45 PM "late" run still needs to fire for tonight's closing line. If it doesn't, the game "closes" at the 5:18 PM line. No pick is logged here, so that only affects the page's display.
+- **Sunday's 11:30 AM and 2:45 PM late runs didn't fire.** A "picks" run landed at 4:11 PM ET, which was probably the 8 AM schedule running eight hours late. The 1 PM games' closers are the 8:42 AM lines. nflverse's close matched every Sunday spread I logged, but the JAX–CHI total closed at 42.5, not 43.
+- **Odds API credits are at 402.** The key looks like it reset since last week's 36.
+- **Totals still have no market tag** in `picks.json`, and `record` in data.json has no "flat" bucket. The bucket splits above are tagged by hand.
+- **The page's Sunday picks** for finished games now show the re-run model (for example, "Cleveland +7, agrees"). That's display only. The logged picks in `picks.json` are what's graded.
