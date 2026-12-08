@@ -1,82 +1,102 @@
-# CBB — Monday, Dec 7, 2026
+# CBB — Tuesday, Dec 8, 2026
 
-**Card (paper trades): Alabama St. +24, Alabama A&M +26, North Carolina Central +30**
+**Card (paper trades): Mercer +19.5, Bryant +24, Northwestern St. +24, Alabama St. +31, Bethune Cookman +32, Jackson St. +38.5, Wagner +39.5, Hampton +24, LIU +23.5**
 
-**Best bet: Alabama St. +24.5 at Oklahoma** (FanDuel −102; 9:00 PM ET). It has the biggest edge on the card from both models (Torvik −15.2, Hardwood −12.4 vs −24), the line has come 1.5 its way with no new injury news, and it's the smallest spread of the three plays. Best-bet record: 11-8-1 ([ledger](best_bets.md)).
+**Best bet: Mercer +20 at Arizona St.** (BetOnline −113; 10:00 PM ET). Both models have Arizona St. by much less than the market (Torvik −15.9, Hardwood −12.5 vs −19.5), the line has moved a point Mercer's way with no new injury news, and it's the smallest spread on the card. Best-bet record: 11-9-1 ([ledger](best_bets.md)).
 
-Every pick is a paper trade until about mid-December, when Torvik's preseason priors wash out. All three plays today are 24+ point road dogs, the model's weakest spot. Size expectations accordingly.
+Every pick is a paper trade until about mid-December, when Torvik's preseason priors wash out. All nine plays today are road dogs of 19.5 or more, the model's weakest spot. Nine plays is a lot of exposure to one pattern. Treat it as one correlated bet, not nine independent ones.
 
-Data: another trigger had already started today's picks run at 10:45 AM ET, so I didn't start a second one. It finished OK ([success](https://github.com/zcathey/MLB-totals/actions/runs/47857990387)). Lines OK (406 Odds API credits left, 18 used since yesterday). Ratings are fresh: Zach's upload at 8:13 AM ET today. No unmatched team names.
+Data: a picks run had already been started at 10:45 AM ET when this task checked, so I didn't start a second. It finished OK ([success](https://github.com/zcathey/MLB-totals/actions/runs/48097468554)). Lines OK (390 Odds API credits left). Ratings are fresh: Zach's upload at 7:46 AM ET today. One unmatched team name (see Notes).
 
 ---
 
-## Yesterday (Dec 6)
+## Yesterday (Dec 7)
 
-**Card: 0-3.** Pacific, American and Vermont all failed to cover. Florida beat Vermont 87-47 and UCF beat American 86-58.
+**Card: 0-2-1.** Alabama A&M (57-89 at Mississippi St.) and Alabama St. didn't cover. NC Central lost by exactly 30 at VCU, a push at the logged +30 (a cover at the +30.5 best price).
 
-**Best bet: Pacific +11.5 — L** (49-62, Stanford by 13; closed Stanford −11). The ledger is now **11-8-1**. Best bets at 19.5+ points are 6-5-1. Under that they're 5-3.
+**Best bet: Alabama St. +24.5 — L** (45-86, Oklahoma by 41; closed Oklahoma −25). The ledger is now **11-9-1**. Best bets at 19.5+ points are 6-6-1. Under that they're 5-3.
 
-All 8 logged picks went **1-7**. Le Moyne +26 was the only cover. Avg CLV was **0.00** and none beat the close, but that's structural: all 8 tipped between noon and 4 PM ET, before the 6:15 PM snapshot, so the "close" is the same 10:45 AM line they were logged at.
+All 4 logged picks went **1-2-1**. Fairleigh Dickinson +17 (a market-against pass) covered, losing 89-88 at Fordham. Avg CLV was **−0.38** and none beat the close. Alabama St. closed a point worse (−25) and NC Central half a point worse.
 
 | Bucket | Yesterday | Avg CLV |
 |---|---|---|
-| Agrees | 0-3 | 0.00 |
-| Against | 1-4 | 0.00 |
+| Agrees | 0-2-1 | −0.50 |
+| Against | 1-0 | 0.00 |
 | Flat | — | — |
 
-Hardwood's own log went 6-9.
+Hardwood's own log went 2-4-2.
 
 ### Season to date
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| Agrees | 53-44-2 | +0.17 | 28% |
-| Against | 107-114-2 | +0.28 | 31% |
+| Agrees | 53-46-3 | +0.15 | 28% |
+| Against | 108-114-2 | +0.28 | 31% |
 | Flat | 101-64-1 | +0.58 | 53% |
-| **All** | **261-222-5** | **+0.36** | **38%** |
+| **All** | **262-224-6** | **+0.35** | **38%** |
 
-Nothing new here. Agrees still has the lowest CLV and beat-close rate of the three buckets, and flat is still clearly best. The framework only plays agrees, and that bucket hasn't shown it beats the market yet.
+Agrees, the only bucket the framework plays, is still the weakest of the three on CLV and beat-close rate. Flat is still clearly the best.
 
 ---
 
 ## Today's card
 
-A light Monday: 14 games, 4 logged picks, 3 of them agrees. Both models are on the same side in all three. Every game tips at 7 PM ET or later, so tonight's 6:15 PM snapshot should give a real closing line.
+43 games, 15 logged picks, 9 of them agrees. Every play is a big road dog at a home floor, and none moved more than 2 points. Seven of the nine have both models on the same side.
 
 | Play | Best price | Tip (ET) | Torvik / HW / Mkt (home) |
 |---|---|---|---|
-| **Alabama St. +24** | +24.5 FanDuel −102 | 9:00 PM | −15.2 / −12.4 / −24 |
-| Alabama A&M +26 | +26.5 BetRivers −108 | 7:00 PM | −17.9 / −16.8 / −26 |
-| NC Central +30 | +30.5 BetOnline −112 | 7:00 PM | −24.4 / −19.6 / −30 |
+| **Mercer +19.5** | +20 BetOnline −113 | 10:00 PM | −15.9 / −12.5 / −19.5 |
+| Bryant +24 | +25.5 BetRivers −117 | 7:30 PM | −20.8 / −16.0 / −24 |
+| NW St. +24 | +24.5 BetOnline −110 | 9:00 PM | −18.5 / −17.0 / −24 |
+| Alabama St. +31 | +31.5 FanDuel −104 | 8:00 PM | −22.6 / −26.7 / −31 |
+| Bethune Cookman +32 | +32.5 DraftKings −112 | 7:00 PM | −23.7 / −22.2 / −32 |
+| Jackson St. +38.5 | +38.5 FanDuel −106 | 8:00 PM | −28.7 / −33.3 / −38.5 |
+| Wagner +39.5 | +40.5 BetRivers −118 | 6:30 PM | −33.0 / −32.6 / −39.5 |
+| Hampton +24 | +24.5 BetRivers −114 | 7:00 PM | −19.4 / −22.8 / −24 |
+| LIU +23.5 | +24.5 BetMGM −115 | 7:00 PM | −20.5 / −22.0 / −23.5 |
 
-**Alabama St. +24 at Oklahoma (best bet, low-moderate confidence).**
-- **For:** an 8.8-point edge from Torvik and 11.6 from Hardwood, the biggest on the card. The line opened −25.5. FanDuel's +24.5 at −102 is the best number and price.
-- **Injuries:** Oklahoma has been without center Duke Brennan (broken ankle, Nov 15; maybe back mid-to-late February) ([SI](https://www.si.com/college/oklahoma/men-s-basketball/how-will-oklahoma-s-latest-injury-affect-sooners-rotation-01m7kqfnv4a8)). Tae Davis hasn't played yet (foot) and is targeting about Dec 22 ([Sooner Sports](https://soonersports.com/news/2026/12/4/mens-basketball-when-the-path-changes-tae-davis-embraces-his-next-chapter)). Both are old news. The market has priced them for weeks, so they don't explain the 1.5-point move. Covers lists no Alabama St. injuries ([Covers](https://www.covers.com/sport/basketball/ncaab/injuries)).
-- **Against:** Alabama St. is 3-5, with only 5 D1 games in Hardwood's sample. The last time it was a big road dog on this ledger, it lost 96-54 at California (Nov 23). Oklahoma is a middling 5-4, but 4-2 at home.
-- **Venue:** Lloyd Noble Center, Oklahoma's home floor. Not neutral.
+**Mercer +19.5 at Arizona St. (best bet, low-moderate confidence).**
+- **For:** a 3.6-point edge from Torvik and 7.0 from Hardwood. The line opened −20.5 and is now −19.5. BetOnline's +20 is the best number. Mercer is 6-5 and has won three straight ([Pick Dawgz](https://pickdawgz.com/college-basketball-picks/mercer-vs-arizona-state-prediction-12-8-2026-todays-college-basketball-picks/)).
+- **Injuries:** Boyd's lists F Marcus Vaughns as questionable (lower body), an entry dated Nov 1 ([Boyd's Bets](https://www.boydsbets.com/ncaa-basketball-injuries/)). [Lines.com](https://www.lines.com/ncaab/teams/arizona-state/injuries) lists no Arizona St. injuries. Nothing is listed for Mercer. Nothing new explains the move.
+- **Against:** Arizona St. is 7-2 and 6-0 at home. Mercer is 2-5 on the road. Torvik's edge is small (3.6), so most of the conviction comes from Hardwood.
+- **Venue:** Desert Financial Arena, Arizona St.'s home floor. Not neutral ([SportBusy](https://www.sportbusy.com/games/ncaam/14478689-mercer-bears-at-arizona-state-sun-devils-2026-12-08/)).
 
-**Alabama A&M +26 at Mississippi St.** Torvik −17.9 and Hardwood −16.8, an 8.1-point edge. Confirmation is thin: the line moved only half a point (−26.5 → −26). Alabama A&M is 5-3. Mississippi St. is 6-3 and 4-0 at home. One open question: King Grace, Mississippi St.'s No. 2 scorer, missed the Penn State game. Jans said the injury is "not long-term" but gave no return date ([Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/chris-jans-gives-king-grace-173251217.html)). Covers lists no Mississippi St. injuries today. If he sits, that leans toward A&M, not against it. At Humphrey Coliseum.
+**Bryant +24 at Kentucky.** Torvik −20.8 and Hardwood −16.0. Malachi Moreno is back for Kentucky after missing the Wichita St. loss in concussion protocol. Bryant's leading scorer, Eric Chatfield Jr., is back from a lower-body injury ([The Score 1260](https://www.thescore1260.com/2026/12/07/malachi-moreno-kentucky-eye-third-straight-win-against-bryant/)). Trent Noah (hamstring) is a long-term out. Kentucky is 6-3 and Bryant is 5-6. The line has moved only half a point. At Rupp Arena.
 
-**NC Central +30 at VCU.** Torvik −24.4 and Hardwood −19.6, a 5.6-point edge, and the line is down from −31.5. Covers lists no injuries for either team. But NC Central is 3-7 and 0-6 on the road, and the last 30+ dog at VCU on this ledger (Coppin St. +31.5, Dec 3) lost by 38. Lowest confidence on the card. At the Siegel Center.
+**Northwestern St. +24 at Grand Canyon.** Torvik −18.5 and Hardwood −17.0. Northwestern St. (4-5) had its full roster for the first time in Saturday's win at Lamar. Grand Canyon is 8-1 and 6-0 at home by an average of 21.8 points ([Natchitoches Parish Journal](https://natchitochesparishjournal.com/2026/12/08/demons-resume-road-trip-tonight-at-grand-canyon/)). That home margin is close to the number. No injuries are listed for either team. At Global Credit Union Arena.
+
+**Alabama St. +31 at TCU.** Torvik −22.6 and Hardwood −26.7, an 8.4-point edge. Last night Alabama St. lost by 41 at Oklahoma as our best bet. Tonight is the second night of a back-to-back on the road, which the model doesn't account for. TCU's Luke Bamgboye is a long-term out ([Boyd's Bets](https://www.boydsbets.com/ncaa-basketball-injuries/)). Low confidence.
+
+**Bethune Cookman +32 at Virginia.** An 8.3-point Torvik edge and 9.8 from Hardwood. No. 11 Virginia (9-1) is coming off a home loss to Kentucky. Bethune Cookman is 1-8, 0-7 on the road, and has lost four straight ([Field Level Media](https://fieldlevelmedia.com/ncaab/no-11-virginia-vies-for-bounce-back-effort-vs-bethune-cookman/)). Low confidence.
+
+**Jackson St. +38.5 at Texas.** The biggest Torvik edge on the board (9.8). No. 3 Texas is 9-0 and Jackson St. is 2-6 ([Texas Athletics](https://texaslonghorns.com/news/2026/12/7/no-3-3-mens-basketball-preview-jackson-state)). Texas's John Clark and Mikey Lewis (foot) are long-term outs. At the Moody Center. Low confidence: 38-point spreads are where the model has been worst.
+
+**Wagner +39.5 at St. John's.** Torvik −33.0 and Hardwood −32.6. St. John's is without Donnie Freeman (Achilles) and Zsombor Maronka (foot, listed Dec 1) ([Boyd's Bets](https://www.boydsbets.com/ncaa-basketball-injuries/)). The line is down a point from −40.5. Low confidence.
+
+**Hampton +24 at Wake Forest and LIU +23.5 at Notre Dame:** Torvik-only. Hardwood is within 1.5 of the market on both, and Torvik's LIU edge is the bare minimum (3.0). LIU's line came 2 points its way (−25.5 → −23.5), but I found no news to explain it. Notre Dame's Tommy Ahneman (wrist) is a long-term out. Weakest plays on the card.
 
 ---
 
 ## Logged but passing
 
-**Market against (1):**
-- **Fairleigh Dickinson +17 at Fordham** (edge 3.1; Hardwood 3.7). The line moved from −15.5 to −17, toward Fordham. Covers lists no injuries for either team. Fordham is 9-2 and 6-0 at Rose Hill, so the move looks like the market catching up on Fordham, not news. Pass.
+**Market against (4):**
+- **Evansville +3.5 at Ball St.** (edge 4.1; Hardwood 5.3). Line moved −2.5 → −3.5, toward Ball St. Pass.
+- **Belmont +6.5 at UAB** (edge 3.7; Hardwood 3.8). Line moved −4.5 → −6.5, toward UAB. Pass.
+- **Fairfield +23.5 at Providence** (edge 6.8). Line moved −22.5 → −23.5. Pass.
+- **Maine +30 at DePaul** (edge 7.8). Line moved −29.5 → −30. Pass.
 
-**Flat:** none from Torvik today.
+**Flat (2):** Morgan St. +27.5 at George Mason (3.8; Hardwood 2.9) and Nebraska Omaha +32.5 at Texas Tech (6.8; Hardwood 8.2). Flat has been the best bucket by CLV all season, but the framework doesn't play it.
 
-**Hardwood-only edges (not picks):** Lafayette +4 vs Penn (agrees, 3.3; Torvik actually leans Penn by 2.1), Florida Gulf Coast +7.5 at Loyola Marymount (flat, 4.4), Houston Christian −1.5 at SE Louisiana (against, 3.7), Coppin St. +2 vs Mercyhurst (against, 3.6). Hardwood edges without Torvik have negative CLV this season, so these are informational only.
+**Hardwood-only edges (not picks):** IU Indy +14.5 at Kansas St. (Hardwood 7.3), Columbia −4.5 vs Hofstra (6.9, but the line moved 2 toward Hofstra), Penn St. +8 vs Nebraska (5.1), Houston −11 vs Alabama at MSG (5.0), Cornell −10.5 vs Albany (5.0), Texas St. −12.5 vs UTRGV (4.5). Hardwood edges without Torvik have run negative on CLV, so these are informational only.
 
 ---
 
 ## Notes
 
-- **Neutral sites:** ESPN flagged none today. All four logged games are on the home team's floor (venue listings from [SportBusy](https://www.sportbusy.com/games/ncaam/14464169-alabama-state-hornets-at-oklahoma-sooners-2026-12-07/)). No changes to `neutral.json`.
-- **Line moves:** none hit 3 points. The biggest is William & Mary at Ole Miss (−24 → −21.5). No pick there: Torvik's −19.9 is only 1.6 off. I didn't look for news.
-- **Hardwood gap:** Texas A&M-Corpus Christi at New Orleans has no Hardwood projection because New Orleans isn't in the Hardwood ratings (probably too few D1 games). Torvik has no pick there.
+- **Unmatched team:** "Miss Valley St Delta Devils" (at Connecticut, UConn −43.5) didn't match. Suggested alias for `ALIASES` in `generate_cbb.py`: `'miss valley st delta devils': 'Mississippi Valley St.'` (and maybe `'miss valley st': 'Mississippi Valley St.'`). It doesn't matter today: a 43-point spread won't produce a usable pick.
+- **Neutral sites:** ESPN flagged the two Jimmy V Classic games at Madison Square Garden (Alabama–Houston, Georgia–Duke), and the model already treats both as neutral. Every logged pick I checked is on the home team's floor. No changes to `neutral.json`.
+- **Line moves:** none hit 3 points. The biggest are 2 points: LIU–Notre Dame, Belmont–UAB, Hofstra–Columbia and Oakland–Arkansas.
 - **Tempo flags:** none.
-- **Totals (tracking only):** nothing stands out. Torvik's biggest gap is 3.6 points (Houston Christian–SE Louisiana, 144.1 vs 140.5).
+- **Totals (tracking only):** Long Beach St. at San Jose St. stands out. Torvik has 151.0 and Hardwood 152.4, against a market total of 143. Both models are 8+ over, with no tempo flag. Worth watching, not a pick.
+- **Back-to-back:** Alabama St. played at Oklahoma last night. The model has no rest adjustment.
 - **Stale pending pick:** `picks.json` still shows LSU at Texas Tech from Nov 18 as ungraded.
