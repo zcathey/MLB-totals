@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:18:13.365445+00:00",
+ "generated_at": "2026-12-08T02:53:14.852614+00:00",
  "mode": "picks",
  "season": 2026,
  "week": 13,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 16,
-  "credits_remaining": "402"
+  "events": 15,
+  "credits_remaining": "398"
  },
  "settings": {
   "points_base": 23.0,
@@ -558,32 +558,32 @@
    "away_rank": 28,
    "home_rank": 3,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Dak Prescott",
    "home_qb": "Sam Darnold",
-   "books": 8,
-   "mkt_spread": -6.5,
-   "mkt_total": 51.5,
+   "books": 7,
+   "mkt_spread": -22.5,
+   "mkt_total": 65.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -6.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -22.5,
+    "px": -114,
+    "book": "FanDuel"
    },
    "best_away": {
-    "pt": 6.5,
-    "px": -108,
-    "book": "Pinnacle"
+    "pt": 23.0,
+    "px": -120,
+    "book": "Bovada"
    },
    "best_over": {
-    "pt": 51.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": 64.5,
+    "px": -112,
+    "book": "BetMGM"
    },
    "best_under": {
-    "pt": 51.5,
+    "pt": 65.5,
     "px": -110,
-    "book": "BetRivers"
+    "book": "Pinnacle"
    },
    "open_spread": -6.5,
    "open_total": 51.5,
@@ -596,14 +596,14 @@
     "home_spread": -14.7,
     "total": 44.8
    },
-   "edge": -8.2,
-   "move": 0.0,
-   "pick": "Seattle -6.5",
-   "pick_side": "home",
-   "market": "flat",
-   "total_edge": -6.7,
-   "total_move": 0.0,
-   "total_pick": "Under 51.5",
+   "edge": 7.8,
+   "move": -16.0,
+   "pick": "Dallas +22.5",
+   "pick_side": "away",
+   "market": "against",
+   "total_edge": -20.7,
+   "total_move": 14.0,
+   "total_pick": "Under 65.5",
    "total_side": "under",
    "blocked": true
   }
