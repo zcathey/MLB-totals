@@ -1192,5 +1192,179 @@
   "total": 144.5,
   "seen": "2026-12-08T12:46:15.687127+00:00",
   "home": "Grand Canyon"
+ },
+ "c51ebd3b179f8da292ad92cd8d29249a": {
+  "home_spread": 7.5,
+  "total": 159.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Weber St."
+ },
+ "b03165875e9a8b34a96ea39f947b2548": {
+  "home_spread": -7.5,
+  "total": 148.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Sam Houston St."
+ },
+ "d0469012685709b4e021762fe1cdaddd": {
+  "home_spread": -6.25,
+  "total": 164.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Wofford"
+ },
+ "499bd3db45602bb13785b2bcefc51deb": {
+  "home_spread": 1.5,
+  "total": 136.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Pittsburgh"
+ },
+ "4a26b7aa77bd9fd89d94ab2610ce12be": {
+  "home_spread": -10.5,
+  "total": 143.25,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "UMKC"
+ },
+ "18458a06f3e2f6edb60db3aeaa9ab4a3": {
+  "home_spread": -28.0,
+  "total": 147.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Georgetown"
+ },
+ "770647aaf5cd5efcb743fd41ac85c6e6": {
+  "home_spread": 4.5,
+  "total": 161.75,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Rutgers"
+ },
+ "53192743c37c8cde82e14e1a2d30b6f5": {
+  "home_spread": 3.5,
+  "total": 152.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Central Michigan"
+ },
+ "b30fbd5a87d6cc0c007927f6b2aec1cf": {
+  "home_spread": -6.5,
+  "total": 146.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "East Carolina"
+ },
+ "eccff575ba6741eefe349b423545c81a": {
+  "home_spread": -2.75,
+  "total": 143.25,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Toledo"
+ },
+ "017f3a921e90f07143f930cf0f510d28": {
+  "home_spread": -26.5,
+  "total": 156.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Xavier"
+ },
+ "dc98a3f56fbfa6b1bf7d8a8cd1706c5f": {
+  "home_spread": 1.5,
+  "total": 152.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Georgia St."
+ },
+ "0cbecebad5b3d3f17058200edc8f2e37": {
+  "home_spread": -14.5,
+  "total": 156.25,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Georgia Tech"
+ },
+ "e2ee5480de54e5a0fb5e757f5e791d99": {
+  "home_spread": 4.5,
+  "total": 144.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "North Carolina A&T"
+ },
+ "dab9c2017c9ac9142d97ef212eb3c33c": {
+  "home_spread": -1.5,
+  "total": 144.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Massachusetts"
+ },
+ "d7e124c5aff63023589d661f766389d3": {
+  "home_spread": -3.5,
+  "total": 141.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "SIU Edwardsville"
+ },
+ "6ac1223f99210d60339e41e1cc5e7f54": {
+  "home_spread": 1.75,
+  "total": 161.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Siena"
+ },
+ "ca778b6c6660978323a776a226c9a0f5": {
+  "home_spread": -3.5,
+  "total": 131.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "New Haven"
+ },
+ "0a9fb63874032b43f8881d343760ab56": {
+  "home_spread": -11.5,
+  "total": 141.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Davidson"
+ },
+ "a2473c47268e434b02bda5c4e2cdc558": {
+  "home_spread": 4.5,
+  "total": 146.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "North Alabama"
+ },
+ "0ee5fb45c0bf640d7b747d645dfa92d5": {
+  "home_spread": -11.5,
+  "total": 156.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Southern Illinois"
+ },
+ "c1295e19a97b7faaf394c5b00fd8061d": {
+  "home_spread": -10.5,
+  "total": 133.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Duquesne"
+ },
+ "1d1a86f17f311d84f066a3e209ac4ad0": {
+  "home_spread": 3.5,
+  "total": 145.0,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Maryland"
+ },
+ "bb4365aaaada972a58a50e3cb2e35ee1": {
+  "home_spread": -14.5,
+  "total": 142.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Boston College"
+ },
+ "f6b69b2c38c65c112f94bbc9119d23e9": {
+  "home_spread": -2.5,
+  "total": 163.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Fresno St."
+ },
+ "d0f97149aa129bb329501094884a2372": {
+  "home_spread": -14.5,
+  "total": 134.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Utah"
+ },
+ "7bd87c399a6e5fbb7c356783ea526ca0": {
+  "home_spread": -5.25,
+  "total": 163.5,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "BYU"
+ },
+ "2fc127dcbfcf4166d38e3de79a27e540": {
+  "home_spread": -13.5,
+  "total": 147.0,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Nevada"
+ },
+ "c4ebb2782202add7687eefa0e6a3effb": {
+  "home_spread": -19.5,
+  "total": 143.75,
+  "seen": "2026-12-08T23:16:01.549920+00:00",
+  "home": "Saint Mary's"
  }
 }
