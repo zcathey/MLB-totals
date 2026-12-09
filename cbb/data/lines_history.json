@@ -12216,5 +12216,65 @@
   "hardwood_live": -17.0,
   "torvik_total": 144.8,
   "hardwood_total_live": 148.5
+ },
+ "c51ebd3b179f8da292ad92cd8d29249a": {
+  "date": "2026-12-09",
+  "away": "Washington St.",
+  "home": "Weber St.",
+  "neutral": false,
+  "close": 7.5,
+  "total": 160.0,
+  "torvik": 6.7,
+  "hardwood_live": 7.5,
+  "torvik_total": 153.9,
+  "hardwood_total_live": 159.8
+ },
+ "b03165875e9a8b34a96ea39f947b2548": {
+  "date": "2026-12-09",
+  "away": "Denver",
+  "home": "Sam Houston St.",
+  "neutral": true,
+  "close": -7.5,
+  "total": 147.0,
+  "torvik": -6.5,
+  "hardwood_live": -6.7,
+  "torvik_total": 144.6,
+  "hardwood_total_live": 140.7
+ },
+ "d0469012685709b4e021762fe1cdaddd": {
+  "date": "2026-12-09",
+  "away": "Georgia Southern",
+  "home": "Wofford",
+  "neutral": false,
+  "close": -5.5,
+  "total": 165.0,
+  "torvik": -6.0,
+  "hardwood_live": -2.9,
+  "torvik_total": 162.9,
+  "hardwood_total_live": 168.8
+ },
+ "499bd3db45602bb13785b2bcefc51deb": {
+  "date": "2026-12-09",
+  "away": "West Virginia",
+  "home": "Pittsburgh",
+  "neutral": true,
+  "close": 2.5,
+  "total": 136.5,
+  "torvik": 2.5,
+  "hardwood_live": 0.4,
+  "torvik_total": 139.6,
+  "hardwood_total_live": 138.0
+ },
+ "2e987172d5fe1b06b64ba89bdbb4cff2": {
+  "date": "2026-12-09",
+  "away": "UMass Lowell",
+  "home": "Sacred Heart",
+  "neutral": false,
+  "close": 4.5,
+  "total": 150.5,
+  "torvik": 2.4,
+  "hardwood_live": 5.3,
+  "torvik_total": 148.8,
+  "hardwood_total_live": 157.4
  }
 }
