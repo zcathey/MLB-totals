@@ -2,7 +2,7 @@
 
 The one play the daily write-up rates highest. Paper trades until about mid-December. The line is the number at write-up time. "Close" is the closing home spread from `data/closers.json`. Nov 12 and Nov 17 are backfilled from the write-ups that named a top play.
 
-**Record: 11-10-1**
+**Record: 12-10-1**
 
 | Date | Best bet | Line (book) | Final | Close | Result |
 |---|---|---|---|---|---|
@@ -28,4 +28,4 @@ The one play the daily write-up rates highest. Paper trades until about mid-Dece
 | 2026-12-06 | Pacific at Stanford | +11.5 (ESPN BET −115) | 49-62 | STAN −11 | L |
 | 2026-12-07 | Alabama St. at Oklahoma | +24.5 (FanDuel −102) | 45-86 | OKLA −25 | L |
 | 2026-12-08 | Mercer at Arizona St. | +20 (BetOnline −113) | 63-88 | ASU −19.5 | L |
-| 2026-12-09 | Queens at Baylor | +25.5 (BetRivers −107) |  |  | pending |
+| 2026-12-09 | Queens at Baylor | +25.5 (BetRivers −107) | 60-85 | BAY −24.5 | W |
