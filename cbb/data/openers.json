@@ -1,16 +1,4 @@
 {
- "193bbfbe065a4824565bc1c1bcce5450": {
-  "home_spread": -3.5,
-  "total": 139.5,
-  "seen": "2026-12-06T23:15:56.113319+00:00",
-  "home": "Iowa"
- },
- "f7ec0efcf5d69952991e0e2c88c604d5": {
-  "home_spread": -24.0,
-  "total": 158.5,
-  "seen": "2026-12-06T23:15:56.113319+00:00",
-  "home": "Mississippi"
- },
  "2f275c75414426ed5db5720c268f58fc": {
   "home_spread": -26.5,
   "total": 145.5,
@@ -658,5 +646,71 @@
   "total": 151.5,
   "seen": "2026-12-10T12:46:01.336242+00:00",
   "home": "St. Thomas"
+ },
+ "15f4c68ab0ac2904ba3b8ae784653f4f": {
+  "home_spread": -2.5,
+  "total": 146.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "UTSA"
+ },
+ "e1091f31d4ae8e1e43076ded5e7eba25": {
+  "home_spread": -12.5,
+  "total": 136.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "Columbia"
+ },
+ "d02196aaf65f15effe54aa59e1b9a38d": {
+  "home_spread": -24.5,
+  "total": 152.0,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "N.C. State"
+ },
+ "b7cefeac1ab4006e71d0204c1b0a43f7": {
+  "home_spread": 11.5,
+  "total": 144.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "Western Illinois"
+ },
+ "adf01c25c0ca7bdb5fbf0f78b54f5fe9": {
+  "home_spread": -1.5,
+  "total": 149.25,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "Colorado St."
+ },
+ "4bf35402a7af7ef573ee538a47451c0a": {
+  "home_spread": -1.5,
+  "total": 160.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "Memphis"
+ },
+ "8eb168de756f44b82d9c27855be6d213": {
+  "home_spread": 1.5,
+  "total": 136.0,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "Purdue"
+ },
+ "e93e8a035074c342ac4a658dfdc4688e": {
+  "home_spread": 7.5,
+  "total": 155.25,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "Kansas St."
+ },
+ "b6d59cdd50c7ad2922d41b3678c8af35": {
+  "home_spread": -16.5,
+  "total": 142.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "San Diego"
+ },
+ "58fc8471afe11898959b6534f15cb1c2": {
+  "home_spread": -13.5,
+  "total": 146.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "San Diego St."
+ },
+ "b464ae57f9535d0f7ebd67c98340d571": {
+  "home_spread": -11.5,
+  "total": 145.5,
+  "seen": "2026-12-10T23:19:14.505017+00:00",
+  "home": "UC Irvine"
  }
 }

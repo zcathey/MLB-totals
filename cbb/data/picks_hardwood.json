@@ -20096,7 +20096,15 @@
   "neutral": false,
   "logged": "2026-12-10T15:45:44.332433+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   79,
+   88
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": 1.5,
+  "clv": 0.0
  },
  {
   "event_id": "6cfc245aadc665d8bde91bb99f490f98",
