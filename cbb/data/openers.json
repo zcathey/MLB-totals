@@ -628,5 +628,35 @@
   "total": 143.5,
   "seen": "2026-12-09T23:16:00.483257+00:00",
   "home": "California"
+ },
+ "53f18257c0219e8f468a6aff140e1151": {
+  "home_spread": -12.5,
+  "total": 138.5,
+  "seen": "2026-12-10T12:46:01.336242+00:00",
+  "home": "Fordham"
+ },
+ "cc7d5fcf5c26cb9d3b694fbcca6e113d": {
+  "home_spread": 1.5,
+  "total": 134.5,
+  "seen": "2026-12-10T12:46:01.336242+00:00",
+  "home": "Coppin St."
+ },
+ "6538a93d10703a79b28ccf86563ba9e0": {
+  "home_spread": -36.5,
+  "total": 132.5,
+  "seen": "2026-12-10T12:46:01.336242+00:00",
+  "home": "Virginia Tech"
+ },
+ "c47ba9c9849d50bcec7c95d234f5556f": {
+  "home_spread": -4.5,
+  "total": 126.5,
+  "seen": "2026-12-10T12:46:01.336242+00:00",
+  "home": "Merrimack"
+ },
+ "fceb8757285326e90ddbfb5aa613efc9": {
+  "home_spread": -11.5,
+  "total": 151.5,
+  "seen": "2026-12-10T12:46:01.336242+00:00",
+  "home": "St. Thomas"
  }
 }
