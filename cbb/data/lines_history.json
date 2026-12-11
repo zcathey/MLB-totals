@@ -12840,5 +12840,17 @@
   "hardwood_live": -8.6,
   "torvik_total": 149.0,
   "hardwood_total_live": 151.0
+ },
+ "15f4c68ab0ac2904ba3b8ae784653f4f": {
+  "date": "2026-12-11",
+  "away": "Denver",
+  "home": "UTSA",
+  "neutral": false,
+  "close": -2.0,
+  "total": 145.5,
+  "torvik": -0.5,
+  "hardwood_live": 2.4,
+  "torvik_total": 143.3,
+  "hardwood_total_live": 139.2
  }
 }

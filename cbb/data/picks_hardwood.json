@@ -20261,7 +20261,15 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   81,
+   73
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -2.0,
+  "clv": 0.0
  },
  {
   "event_id": "d02196aaf65f15effe54aa59e1b9a38d",
