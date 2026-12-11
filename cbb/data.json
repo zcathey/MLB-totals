@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:46:18.325515+00:00",
+ "generated_at": "2026-12-11T15:47:10.059073+00:00",
  "mode": "picks",
  "ratings": {
   "status": "fresh",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 19,
-  "credits_remaining": "346"
+  "credits_remaining": "342"
  },
  "settings": {
   "hfa": 3.0,
@@ -192,13 +192,13 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -8.5,
-    "px": -107,
-    "book": "Pinnacle"
+    "px": -108,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 8.5,
-    "px": -109,
-    "book": "BetRivers"
+    "px": -106,
+    "book": "Pinnacle"
    },
    "open_spread": -8.5,
    "open_total": 147.5,
@@ -399,13 +399,13 @@
    "neutral": false,
    "neutral_src": null,
    "books": 8,
-   "mkt_spread": -1.5,
+   "mkt_spread": -2.0,
    "mkt_total": 161.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -1.5,
-    "px": -115,
-    "book": "Pinnacle"
+    "px": -118,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 2.5,
@@ -432,10 +432,10 @@
    },
    "hw_away_rank": 72,
    "hw_home_rank": 64,
-   "hw_edge": -2.2,
+   "hw_edge": -1.7,
    "flags": [],
-   "edge": -1.1,
-   "move": 0.0,
+   "edge": -0.6,
+   "move": -0.5,
    "total_edge": 3.0
   },
   {
@@ -557,7 +557,7 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -13.5,
-    "px": -105,
+    "px": -110,
     "book": "ESPN BET"
    },
    "best_away": {
@@ -607,8 +607,8 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -18.5,
-    "px": -110,
-    "book": "Pinnacle"
+    "px": -111,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 18.5,
@@ -715,12 +715,12 @@
    "best_home": {
     "pt": -11.5,
     "px": -115,
-    "book": "DraftKings"
+    "book": "ESPN BET"
    },
    "best_away": {
-    "pt": 12.5,
-    "px": -115,
-    "book": "ESPN BET"
+    "pt": 12.0,
+    "px": -107,
+    "book": "BetOnline"
    },
    "open_spread": -11.5,
    "open_total": 145.5,
