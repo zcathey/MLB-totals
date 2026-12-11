@@ -1,44 +1,44 @@
-# CBB — Thursday, Dec 10, 2026
+# CBB — Friday, Dec 11, 2026
 
-**No plays today.** It's a 15-game exam-week slate. Torvik has three 3+ point edges, and the line has moved away from the model on all three.
+**No plays today.** It's a light 14-game Friday slate. Torvik has one 3+ point edge (Prairie View +18.5 at San Diego), and the line has moved away from it.
 
 **Best bet:** none today, because the card has no plays (model and market must agree). Best-bet record: **12-10-1** ([ledger](best_bets.md)).
 
-*Every pick is a paper trade until about mid-December, when Torvik's preseason priors wash out. We're close to that point but not past it.*
+*Every pick is a paper trade until about mid-December, when Torvik's preseason priors wash out. We're right at that point now.*
 
 ---
 
-## Yesterday (Dec 9)
+## Yesterday (Dec 10)
 
-**Best bet:** Queens +25.5 at Baylor (BetRivers −107). Final 60-85, Baylor by 25. **W** (and +1 on the BAY −24.5 close).
+**Best bet:** none (no plays on Dec 10). The ledger had no pending rows to grade.
 
-**Logged picks: 5-6-1, avg CLV −0.17, 4 of 12 beat the close**
+**Logged picks: 2-1, avg CLV +0.83, 3 of 3 beat the close**
 
-| Bucket | W-L-P | Avg CLV | Beat close |
-|---|---|---|---|
-| Agrees | 0-1-1 | −0.25 | 1/2 |
-| Against | 5-5 | −0.15 | 3/10 |
+| Pick | Line | Final | Close | CLV | Result |
+|---|---|---|---|---|---|
+| Delaware +3 vs W&M | +3 | 84-69 DEL | DEL +2.5 | +0.5 | W |
+| Long Beach St. +14.5 at Illinois St. | +14.5 | 54-78 | ILST −14 | +0.5 | L |
+| SE Louisiana +20.5 at Cal | +20.5 | 62-77 | CAL −19 | +1.5 | W |
 
-- Agrees: New Hampshire +32.5 at Marquette lost by 51 (−1.0 CLV). Queens +25 pushed.
-- The biggest CLV loss was Arkansas Pine Bluff +44.5 (closed +46.5), and it still covered.
-- A third straight day of flat-to-negative CLV.
+- All three were "against" picks we passed on. Each still closed better than where it was logged, and that breaks a three-day run of flat-to-negative CLV.
+- Delaware is the interesting one. The line moved 4.5 points toward William & Mary with no news we could find, and Delaware won by 15. That was one game. We still pass on big unexplained moves against the model.
 
 **Running record (Torvik log)**
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| All | 273-239-7 | +0.33 | 37.3% |
+| All | 275-240-7 | +0.34 | 37.7% |
 | Agrees | 56-53-4 | +0.14 | 27.4% |
-| Against | 116-120-2 | +0.26 | 31.4% |
+| Against | 118-121-2 | +0.27 | 32.2% |
 | Flat | 101-66-1 | +0.56 | 52.4% |
 
-At this sample size CLV says more than W-L. The flat-line bucket still carries the CLV. "Agrees" picks, the only bucket we treat as plays, are close to break-even on both measures. Hardwood's log is 299-289-10 overall, +0.15 CLV. When both models had the edge it's 131-105-3, +0.45 CLV.
+At this sample size CLV says more than W-L. The flat-line bucket still carries the CLV. "Agrees", the only bucket we treat as plays, is close to break-even on both measures. Hardwood's log is 301-292-10, +0.15 CLV. When both models had the edge it's 132-106-3, +0.45 CLV.
 
 ---
 
 ## Today's card
 
-**No plays.** None of today's 3+ point Torvik edges has the market moving toward the model.
+**No plays.** The only 3+ point Torvik edge today has the market moving against it.
 
 ---
 
@@ -46,25 +46,26 @@ At this sample size CLV says more than W-L. The flat-line bucket still carries t
 
 | Pick | Line / best | Tip (ET) | Model | Move since open |
 |---|---|---|---|---|
-| Delaware +3 vs William & Mary | +3 Pinnacle −115 | 7:00 PM | DEL −1.3 (edge 4.3) | 4.5 toward W&M |
-| Long Beach St. +14.5 at Illinois St. | +14.5 BetOnline −113 | 7:00 PM | ILST −11.1 (edge 3.4) | 1 toward ILST |
-| SE Louisiana +20.5 at California | +20.5 BetOnline −110 | 10:00 PM | CAL −16.1 (edge 4.4) | 1 toward CAL |
+| Prairie View +18.5 at San Diego | +18.5 FanDuel −102 | 9:30 PM | USD −14.0 (edge 4.5) | 2 toward USD |
 
-- **W&M at Delaware.** This is the one to watch. Delaware opened −1.5 and is now a 3-point home dog, a 4.5-point swing in a small game. I found no injury or availability news to explain it. Previews ([Yahoo](https://sports.yahoo.com/mens-college-basketball/articles/delaware-faces-william-mary-looks-092418235.html), [BVM Sports](https://bvmsports.com/2026/12/09/william-mary-faces-delaware-thursday-in-caa-rivalry-rematch/)) list no absences and have Delaware 5-1 at home with four straight home wins. Torvik and Hardwood (DEL −3.7) both like Delaware. An unexplained move this big usually means information we don't have, so this is a pass, not a contrarian spot. True home game at the Bob Carpenter Center.
-- **LBSU at Illinois St.** Small drift toward the favorite. No injuries are listed on [ESPN's preview](https://www.espn.com/mens-college-basketball/preview/_/gameId/401924269) or [Covers](https://www.covers.com/sport/basketball/ncaab/teams/main/illinois-state-redbirds/injuries). Hardwood (ILST −7.9) is even further from the market. It's a home game in Normal. Pass.
-- **SE Louisiana at Cal.** A 20-point road dog, which has been the model's weak spot. Hardwood (CAL −18.8) is only 1.7 off the market. It's a home game at Haas ([Cal preview](https://calbears.com/news/2026/12/8/mens-basketball-cal-stays-home-for-two-more-tests), no availability notes). Pass.
+- **Prairie View at San Diego.** San Diego opened −16.5 and is now −18.5. Hardwood (USD −15.0) agrees with Torvik, so both models are on Prairie View. But the market has gone the other way, and it's an 18-point road dog, which has been the model's weak spot. I found no injury or availability news for either team. It's a true home game at Jenny Craig Pavilion ([ticket listing](https://www.rateyourseats.com/tickets/events/prairie-view-am-panthers-at-san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-december-11-2026-7647888)), and ESPN doesn't flag it as neutral. Prairie View has only 7 D1 games in Hardwood's data. Pass.
 
 **Hardwood-only leans (not plays, since picks use Torvik):**
-- Lamar −1.5 at Portland (agrees, a 3-point move toward Lamar). Torvik leans Portland, so the models split.
-- UMES +34 at Virginia Tech (agrees, 2.5-point move). Torvik's edge is 2.4, under the threshold, and it's a 34-point dog.
-- Iowa +1.5 vs Iowa St. (flat). Torvik has no edge.
+- **Wyoming −1.5 at Colorado St.** (agrees). This is the biggest move on the board: CSU opened −1.5 and is now a 1.5-point home dog. Hardwood has Wyoming by 6. Torvik is a coin flip (CSU −0.1, edge 1.4), so the models split. My searches found no injury news to explain the move. Not a play.
+- UNC Greensboro +23.5 at N.C. State (agrees, 1-point move). Torvik is right on the number. It's a 23-point dog.
+- Denver +2 at UTSA (agrees, 0.5 move). Torvik's edge is 1.5.
+- Western Illinois +11 vs Tennessee St. (agrees, 0.5 move). Torvik's edge is 2.4.
+- South Carolina St. +8.5 and NC Central +17.5 (both flat). Torvik is under the threshold on both.
+- Wichita St. −6 vs Kansas St. (against). Neutral site in Kansas City.
+
+**Tomorrow's preview (not logged yet):** Torvik has Miami FL +1.5 vs Texas (edge 3.4, flat line), at a neutral site in Houston (ESPN-flagged). It gets logged or dropped at tomorrow's picks run.
 
 ---
 
 ## Notes
 
-- **Data run:** the picks run completed successfully ([run](https://github.com/zcathey/MLB-totals/actions/runs/48584333343)). Lines status ok, 16 events, 362 Odds API credits left.
-- **Ratings:** fresh, Torvik CSV updated today at 12:46 UTC.
-- **Unmatched team:** "Mt. St. Mary's Mountaineers" (vs Coppin St.). Suggested alias for `ALIASES` in `generate_cbb.py`: `"Mt. St. Mary's Mountaineers": "Mount St. Mary's"`.
-- **Neutral sites:** all three logged games are true home games, and ESPN flags none today. No changes to `neutral.json`.
-- **Totals:** nothing unusual. The largest gap is Southern Miss at McNeese (Torvik 156.2 vs 150.5, Hardwood 162.6). That's notable but not extreme, and no tempo flag is set.
+- **Data run:** the picks run completed successfully ([run](https://github.com/zcathey/MLB-totals/actions/runs/48817289157)). Lines status ok, 19 events (14 today, 5 Saturday), 346 Odds API credits left.
+- **Ratings:** fresh. The Torvik CSV was uploaded today at 13:00 UTC.
+- **Unmatched teams:** none. The Mt. St. Mary's alias issue from yesterday didn't come up today.
+- **Neutral sites:** ESPN flags Wichita St.–Kansas St. (Kansas City) today, plus St. John's–Alabama (Birmingham) and Miami–Texas (Houston) tomorrow. The logged pick is a true home game. No changes to `neutral.json`.
+- **Totals:** Tennessee St. at Western Illinois has a big gap: Torvik 137.5 vs the market's 145.5 (−8.0), with Hardwood 141.0. No tempo flag is set, but Tennessee St. plays fast (Hardwood tempo 75.5 vs WIU's 64.8) and has only 6 D1 games in the data, so treat it with caution. Tracking only. Lamar at Oregon St. (+6.2) is mostly Lamar's pace.
