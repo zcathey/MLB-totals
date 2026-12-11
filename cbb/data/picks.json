@@ -16791,5 +16791,30 @@
   "final_src": "espn",
   "close": -19.0,
   "clv": 1.5
+ },
+ {
+  "event_id": "b6d59cdd50c7ad2922d41b3678c8af35",
+  "date": "2026-12-11",
+  "tip": "2026-12-12T02:30:00Z",
+  "away": "Prairie View A&M",
+  "home": "San Diego",
+  "side": "away",
+  "pick": "Prairie View A&M +18.5",
+  "line": -18.5,
+  "model_spread": -14.0,
+  "edge": 4.5,
+  "market": "against",
+  "move_at_pick": -2.0,
+  "best": {
+   "pt": 18.5,
+   "px": -102,
+   "book": "FanDuel"
+  },
+  "hardwood_spread": -15.0,
+  "both_models": true,
+  "neutral": false,
+  "logged": "2026-12-11T15:46:18.325515+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]
