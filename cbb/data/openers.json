@@ -712,5 +712,53 @@
   "total": 145.5,
   "seen": "2026-12-10T23:19:14.505017+00:00",
   "home": "UC Irvine"
+ },
+ "d5ac1b0d08861581572acb32e34e2068": {
+  "home_spread": -8.5,
+  "total": 147.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Northern Kentucky"
+ },
+ "e3e934e2463106124ce7782a613b0c3c": {
+  "home_spread": -17.5,
+  "total": 138.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Drake"
+ },
+ "e0f08ede4b58f9b29e8eb7f1be85089e": {
+  "home_spread": -13.5,
+  "total": 165.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Oregon St."
+ },
+ "92bd3e87cec47259df34707e23676d8a": {
+  "home_spread": 4.5,
+  "total": 172.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Alabama"
+ },
+ "704d4751e89e84f54e32b0b6f22eb0c0": {
+  "home_spread": 1.5,
+  "total": 154.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Kentucky"
+ },
+ "5003dfaaa4dec05db323d71ce53f2e69": {
+  "home_spread": -1.5,
+  "total": 153.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Texas"
+ },
+ "d64d91fa755cd70d0be7edd0c70a9376": {
+  "home_spread": 1.5,
+  "total": 149.5,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Connecticut"
+ },
+ "ce5ad83b9cb1e3b631468cb0fb00cae9": {
+  "home_spread": 1.5,
+  "total": 159.0,
+  "seen": "2026-12-11T12:45:47.382340+00:00",
+  "home": "Creighton"
  }
 }
