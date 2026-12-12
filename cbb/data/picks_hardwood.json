@@ -20294,7 +20294,15 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   49,
+   80
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -23.5,
+  "clv": 0.0
  },
  {
   "event_id": "d5ac1b0d08861581572acb32e34e2068",
@@ -20319,7 +20327,15 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   76,
+   82
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -8.5,
+  "clv": 0.0
  },
  {
   "event_id": "b7cefeac1ab4006e71d0204c1b0a43f7",
@@ -20344,7 +20360,15 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   70,
+   56
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": 11.0,
+  "clv": 0.0
  },
  {
   "event_id": "e3e934e2463106124ce7782a613b0c3c",
@@ -20369,7 +20393,15 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   67,
+   85
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -17.0,
+  "clv": 0.5
  },
  {
   "event_id": "adf01c25c0ca7bdb5fbf0f78b54f5fe9",
@@ -20394,7 +20426,15 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   84,
+   88
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": 1.5,
+  "clv": 0.0
  },
  {
   "event_id": "e93e8a035074c342ac4a658dfdc4688e",
@@ -20419,7 +20459,15 @@
   "neutral": true,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": true,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   69,
+   75
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": 6.5,
+  "clv": 0.5
  },
  {
   "event_id": "b6d59cdd50c7ad2922d41b3678c8af35",
@@ -20444,6 +20492,14 @@
   "neutral": false,
   "logged": "2026-12-11T15:46:18.325515+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   66,
+   87
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -18.5,
+  "clv": 0.0
  }
 ]
