@@ -38,6 +38,10 @@ SETTINGS = {
     'edge_threshold': 3.0,   # model vs market gap needed to log a pick
     'tempo_outlier': 8.0,    # flag teams this far from league-average tempo (small samples)
     'total_threshold': 4.0,  # model vs market total gap that counts as a totals lean (tracking only, no picks)
+    # Shadow log (tracking only): Torvik with the gap between the teams scaled up, home court unchanged.
+    # Torvik's spreads run about 20% tighter than both the closing line and actual margins (Nov 15-Dec 11 fit:
+    # 1.19 vs the close, 1.22 vs finals), which is why nearly all its picks are underdogs.
+    'torvik_scale': 1.2,
 }
 
 ET = timezone(timedelta(hours=-5))  # display only; DST handled loosely (season is Nov-Apr)
@@ -286,6 +290,8 @@ def main():
     # Hardwood's own pick log: same rules as the Torvik log (3+ edge vs market, no flags, today's slate), tracked
     # separately so the two models can be compared by market bucket. The page's picks and write-ups still use Torvik.
     picks_hw = load_json(os.path.join(DATA, 'picks_hardwood.json'), [])
+    # Torvik x torvik_scale shadow log: same rules again, for testing the scaled spread before it touches the real picks.
+    picks_sc = load_json(os.path.join(DATA, 'picks_scaled.json'), [])
     neutral = load_json(os.path.join(HERE, 'neutral.json'), {})
     neutral_pairs = {(p[0], p[1]) for k, v in neutral.items() if not k.startswith('_') for p in v}
     # ESPN's schedule flags neutral-site games before they're played; neutral.json stays as a manual override.
@@ -303,6 +309,7 @@ def main():
         return None
     logged = {p['event_id'] for p in picks}
     logged_hw = {p['event_id'] for p in picks_hw}
+    logged_sc = {p['event_id'] for p in picks_sc}
     # Only log games on today's slate (ET): GitHub often runs the 10:45 AM job hours late, and a night run
     # would otherwise freeze tomorrow's picks with yesterday's ratings and lines. The slate day runs to
     # 6 AM ET, so a West Coast tip after midnight ET still counts as the evening it belongs to.
@@ -402,6 +409,29 @@ def main():
                                   'both_models': g['both_models'], 'neutral': g['neutral'],
                                   'logged': t0.isoformat()})
                     logged.add(eid)
+            # Scaled Torvik: k x (gap between the teams) minus the same home court. The model's home spread already
+            # includes home court, so add it back, scale, and take it off again.
+            hfa = 0 if g['neutral'] else SETTINGS['hfa']
+            sc_spread = round(SETTINGS['torvik_scale'] * (g['model']['home_spread'] + hfa) - hfa, 1)
+            se = round(sc_spread - g['mkt_spread'], 1)
+            g['sc_spread'], g['sc_edge'] = sc_spread, se
+            if abs(se) >= SETTINGS['edge_threshold'] and not flags:
+                side = 'away' if se > 0 else 'home'
+                pt = -g['mkt_spread'] if side == 'away' else g['mkt_spread']
+                mv = g.get('move')
+                g['sc_pick'] = f"{g[side]} {fmt_pt(pt)}"
+                g['sc_pick_side'] = side
+                g['sc_market'] = 'flat' if not mv else ('agrees' if (se > 0) == (mv > 0) else 'against')
+                if mode == 'picks' and not started and slate_day(tip) == slate_day(t0) and eid not in logged_sc:
+                    picks_sc.append({'event_id': eid, 'date': tip.astimezone(ET).strftime('%Y-%m-%d'), 'tip': ev['commence_time'],
+                                     'away': g['away'], 'home': g['home'], 'side': side, 'pick': g['sc_pick'],
+                                     'line': g['mkt_spread'], 'model_spread': sc_spread, 'edge': se,
+                                     'market': g['sc_market'], 'move_at_pick': mv, 'best': g[f'best_{side}'],
+                                     'torvik_spread': g['model']['home_spread'], 'scale': SETTINGS['torvik_scale'],
+                                     'torvik_pick': abs(edge) >= SETTINGS['edge_threshold'] and (edge > 0) == (se > 0),
+                                     'dog': (side == 'home') == (g['mkt_spread'] > 0) if g['mkt_spread'] else False,
+                                     'neutral': g['neutral'], 'logged': t0.isoformat()})
+                    logged_sc.add(eid)
         he = g.get('hw_edge')
         if he is not None and abs(he) >= SETTINGS['edge_threshold'] and not flags:
             side = 'away' if he > 0 else 'home'
@@ -486,6 +516,7 @@ def main():
 
     grade(picks)
     grade(picks_hw)
+    grade(picks_sc)
 
     def record(ps):
         w = sum(p.get('result') == 'W' for p in ps); l = sum(p.get('result') == 'L' for p in ps)
@@ -534,6 +565,7 @@ def main():
     save_json(os.path.join(DATA, 'closers.json'), closers)
     save_json(os.path.join(DATA, 'picks.json'), picks)
     save_json(os.path.join(DATA, 'picks_hardwood.json'), picks_hw)
+    save_json(os.path.join(DATA, 'picks_scaled.json'), picks_sc)
 
     games.sort(key=lambda g: (g['tip'], g['home']))
     out = {
@@ -556,6 +588,12 @@ def main():
                             for grp, ps in (('all', picks_hw),
                                             ('both', [p for p in picks_hw if p.get('both_models')]),
                                             ('hw_only', [p for p in picks_hw if not p.get('both_models')]))},
+        'picks_scaled': picks_sc[-150:],
+        # Torvik x torvik_scale shadow log by market bucket, plus favorites vs underdogs
+        'record_scaled': {**{b: record([p for p in picks_sc if b == 'all' or p.get('market') == b])
+                             for b in ('all', 'agrees', 'against', 'flat')},
+                          'dogs': record([p for p in picks_sc if p.get('dog')]),
+                          'favs': record([p for p in picks_sc if not p.get('dog')])},
         'teams': sorted(teams.values(), key=lambda t: t['rank']),
         'hardwood': {'status': espn_stats.get('status'), 'games': R['games'] if R else 0, 'new_games': espn_stats.get('new'),
                      'avg_eff': round(R['mu'], 2) if R else None, 'avg_tempo': round(R['tmu'], 2) if R else None,

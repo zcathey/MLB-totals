@@ -113,7 +113,7 @@ input[type=search]{width:100%;font-family:'VT323',monospace;font-size:22px;backg
 <section id="picks" class="hidden">
   <div class="rec" id="rec"></div>
   <div class="bt" id="bt"></div>
-  <div class="ptoggle"><button data-pv="spreads" class="on">TORVIK PICKS</button><button data-pv="hardwood">HARDWOOD PICKS</button><button data-pv="totals">TOTALS</button></div>
+  <div class="ptoggle"><button data-pv="spreads" class="on">TORVIK PICKS</button><button data-pv="hardwood">HARDWOOD PICKS</button><button data-pv="scaled">TORVIK ×1.2</button><button data-pv="totals">TOTALS</button></div>
   <div id="pv-spreads">
   <div style="overflow-x:auto"><table id="pickTable"></table></div>
   <div class="sub">N = neutral site. N* = neutral site the model didn't know about when the pick was logged, so its line included 3 points of home court.</div>
@@ -126,6 +126,11 @@ input[type=search]{width:100%;font-family:'VT323',monospace;font-size:22px;backg
   <div class="sub">BOTH = Torvik also had a 3+ edge on the same side. HW ONLY = it didn't. Each cell: W-L, then average CLV · % of picks that beat the close.</div></div>
   <div style="overflow-x:auto;margin-top:12px"><table id="hwTable"></table></div>
   <div class="note">Hardwood's own pick log, kept on the same rules as the Torvik log: a 3+ point edge against the market, no data flags, logged at the picks run on game day, graded from ESPN finals with CLV against the last line before tip. It's for comparing the models; the write-ups and best bets still use Torvik. Nov 15 to Nov 26 were rebuilt from the saved data snapshots (Hardwood first appears on Nov 15); live logging started Nov 27.</div>
+  </div>
+  <div id="pv-scaled" class="hidden">
+  <div class="rec" id="scRec"></div>
+  <div style="overflow-x:auto;margin-top:12px"><table id="scTable"></table></div>
+  <div class="note">Shadow log, tracking only. Torvik's spreads run about 20% tighter than the closing line and actual margins, which is why nearly all its picks are underdogs. This log scales the gap between the two teams by 1.2 and keeps 3 points of home court, then applies the same rules as the Torvik log: a 3+ point edge, no data flags, logged at the picks run on game day, graded from ESPN finals with CLV against the last line before tip. TORVIK ✓ = the unscaled model had the same pick. Live logging started Dec 12; the write-ups and best bets still use plain Torvik.</div>
   </div>
   <div id="pv-totals" class="hidden">
   <div class="rec" id="totRec"></div>
@@ -162,11 +167,11 @@ $('#q').oninput=renderRatings;
 let RSRC='hardwood';
 document.querySelectorAll('.ptoggle button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.ptoggle button').forEach(x=>x.classList.toggle('on',x===b));
-  ['spreads','hardwood','totals'].forEach(v=>$('#pv-'+v).classList.toggle('hidden',b.dataset.pv!==v));
+  ['spreads','hardwood','scaled','totals'].forEach(v=>$('#pv-'+v).classList.toggle('hidden',b.dataset.pv!==v));
 });
 document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{RSRC=b.dataset.src;document.querySelectorAll('.toggle button').forEach(x=>x.classList.toggle('on',x===b));renderRatings();});
 
-fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;renderStatus();renderGames();renderPicks();renderHardwoodPicks();renderBacktest();renderRatings();renderTotalsLog();})
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;renderStatus();renderGames();renderPicks();renderHardwoodPicks();renderScaledPicks();renderBacktest();renderRatings();renderTotalsLog();})
   .catch(e=>{$('#status').innerHTML='<span class="warn">Could not load data.json — the first automatic update may not have run yet.</span>';});
 fetch('analysis/latest.md?'+Date.now()).then(r=>r.ok?r.text():Promise.reject()).then(t=>{$('#md').innerHTML=md(t);})
   .catch(()=>{$('#md').innerHTML='No analysis posted yet. It runs daily at 11:30 AM ET.';});
@@ -277,6 +282,16 @@ function renderHardwoodPicks(){
   const ps=[...(D.picks_hardwood||[])].reverse();
   $('#hwTable').innerHTML='<tr><th>DATE</th><th>PICK</th><th>MATCHUP</th><th>EDGE</th><th>MKT</th><th>BOTH</th><th>CLOSE</th><th>CLV</th><th>FINAL</th><th>RES</th></tr>'+
     (ps.length?ps.map(p=>`<tr><td>${esc(p.date.slice(5))}</td><td>${esc(p.pick)}</td><td>${esc(p.away)} ${p.site_neutral?'vs':'@'} ${esc(p.home)}${p.site_neutral?` <span class="badge b-n">N</span>`:''}</td><td>${sg(p.edge)}</td><td>${esc(p.market)}</td><td>${p.both_models?'✓':''}</td><td>${pt(p.close)}</td><td class="${p.clv>0?'pos':p.clv<0?'neg':''}">${p.clv==null?'—':sg(p.clv)}</td><td>${p.final?p.final.join('-'):'—'}</td><td class="${p.result==='W'?'pos':p.result==='L'?'neg':''}">${p.result||'—'}</td></tr>`).join(''):'<tr><td colspan="10">No Hardwood picks logged yet.</td></tr>');
+}
+
+function renderScaledPicks(){
+  const S=D.record_scaled;
+  if(!S){$('#scRec').innerHTML='<div class="sub">No scaled picks logged yet.</div>';return;}
+  const box=(t,r)=>`<div><h3>${t}</h3><div class="big">${r.w}-${r.l}${r.p?'-'+r.p:''}</div><div class="sub">${r.picks} logged · CLV ${r.avg_clv==null?'—':sg(r.avg_clv)} · beat close ${r.beat_close==null?'—':Math.round(r.beat_close*100)+'%'}</div></div>`;
+  $('#scRec').innerHTML=box('TORVIK ×1.2: ALL',S.all)+box('MODEL + MARKET',S.agrees)+box('MARKET AGAINST',S.against)+box('NO MOVE',S.flat)+box('UNDERDOGS',S.dogs)+box('FAVORITES',S.favs);
+  const ps=[...(D.picks_scaled||[])].reverse();
+  $('#scTable').innerHTML='<tr><th>DATE</th><th>PICK</th><th>MATCHUP</th><th>EDGE</th><th>MKT</th><th>TORVIK</th><th>CLOSE</th><th>CLV</th><th>FINAL</th><th>RES</th></tr>'+
+    (ps.length?ps.map(p=>`<tr><td>${esc(p.date.slice(5))}</td><td>${esc(p.pick)}</td><td>${esc(p.away)} ${p.site_neutral?'vs':'@'} ${esc(p.home)}${p.site_neutral?` <span class="badge b-n">N</span>`:''}</td><td>${sg(p.edge)}</td><td>${esc(p.market)}</td><td>${p.torvik_pick?'✓':''}</td><td>${pt(p.close)}</td><td class="${p.clv>0?'pos':p.clv<0?'neg':''}">${p.clv==null?'—':sg(p.clv)}</td><td>${p.final?p.final.join('-'):'—'}</td><td class="${p.result==='W'?'pos':p.result==='L'?'neg':''}">${p.result||'—'}</td></tr>`).join(''):'<tr><td colspan="10">No scaled picks logged yet. They are logged at the 10:45 AM update.</td></tr>');
 }
 
 function renderRatings(){
