@@ -1,60 +1,4 @@
 {
- "c51ebd3b179f8da292ad92cd8d29249a": {
-  "home_spread": 7.5,
-  "total": 160.0,
-  "seen": "2026-12-09T15:45:49.181323+00:00",
-  "tip": "2026-12-09T19:00:00Z",
-  "away": "Washington St.",
-  "home": "Weber St.",
-  "neutral": false,
-  "oriented": true,
-  "torvik": 6.7,
-  "hardwood": 7.5,
-  "torvik_total": 153.9,
-  "hardwood_total": 159.8
- },
- "b03165875e9a8b34a96ea39f947b2548": {
-  "home_spread": -7.5,
-  "total": 147.0,
-  "seen": "2026-12-09T15:45:49.181323+00:00",
-  "tip": "2026-12-09T21:00:00Z",
-  "away": "Denver",
-  "home": "Sam Houston St.",
-  "neutral": true,
-  "oriented": true,
-  "torvik": -6.5,
-  "hardwood": -6.7,
-  "torvik_total": 144.6,
-  "hardwood_total": 140.7
- },
- "d0469012685709b4e021762fe1cdaddd": {
-  "home_spread": -5.5,
-  "total": 165.0,
-  "seen": "2026-12-09T15:45:49.181323+00:00",
-  "tip": "2026-12-09T23:00:00Z",
-  "away": "Georgia Southern",
-  "home": "Wofford",
-  "neutral": false,
-  "oriented": true,
-  "torvik": -6.0,
-  "hardwood": -2.9,
-  "torvik_total": 162.9,
-  "hardwood_total": 168.8
- },
- "499bd3db45602bb13785b2bcefc51deb": {
-  "home_spread": 2.5,
-  "total": 136.5,
-  "seen": "2026-12-09T15:45:49.181323+00:00",
-  "tip": "2026-12-09T23:00:00Z",
-  "away": "West Virginia",
-  "home": "Pittsburgh",
-  "neutral": true,
-  "oriented": true,
-  "torvik": 2.5,
-  "hardwood": 0.4,
-  "torvik_total": 139.6,
-  "hardwood_total": 138.0
- },
  "4a26b7aa77bd9fd89d94ab2610ce12be": {
   "home_spread": -10.5,
   "total": 138.5,
@@ -404,20 +348,6 @@
   "hardwood": -14.1,
   "torvik_total": 144.8,
   "hardwood_total": 153.7
- },
- "2e987172d5fe1b06b64ba89bdbb4cff2": {
-  "home_spread": 4.5,
-  "total": 150.5,
-  "seen": "2026-12-09T15:45:49.181323+00:00",
-  "tip": "2026-12-09T16:00:00Z",
-  "away": "UMass Lowell",
-  "home": "Sacred Heart",
-  "neutral": false,
-  "oriented": true,
-  "torvik": 2.4,
-  "hardwood": 5.3,
-  "torvik_total": 148.8,
-  "hardwood_total": 157.4
  },
  "a327f3257b5122e877916cf942a0d5c6": {
   "home_spread": -14.0,
@@ -2203,9 +2133,9 @@
   "hardwood_total": 138.8
  },
  "ddc3ef044186595d77a5f09f7080fc9e": {
-  "home_spread": -28.0,
+  "home_spread": -27.5,
   "total": 149.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T17:00:00Z",
   "away": "Western Carolina",
   "home": "Virginia",
@@ -2217,9 +2147,9 @@
   "hardwood_total": 148.6
  },
  "c1da7ec6e6b7ab9d1cbd3102c0aff280": {
-  "home_spread": -5.5,
-  "total": 139.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -4.5,
+  "total": 140.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T18:00:00Z",
   "away": "East Carolina",
   "home": "Appalachian St.",
@@ -2233,7 +2163,7 @@
  "1e8c008a6115d10dbfca82e3a4733e62": {
   "home_spread": 1.0,
   "total": 137.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T19:00:00Z",
   "away": "Monmouth",
   "home": "Robert Morris",
@@ -2246,8 +2176,8 @@
  },
  "260ba126937dd0eb9a71fc2292b4abd8": {
   "home_spread": -5.5,
-  "total": 145.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "total": 144.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T19:00:00Z",
   "away": "USC",
   "home": "Texas Tech",
@@ -2259,9 +2189,9 @@
   "hardwood_total": 132.9
  },
  "09437bdc010c1a9fc30b43c4529ecfa3": {
-  "home_spread": -12.0,
+  "home_spread": -11.5,
   "total": 140.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T20:00:00Z",
   "away": "Abilene Christian",
   "home": "Utah",
@@ -2273,9 +2203,9 @@
   "hardwood_total": 140.0
  },
  "7c444ddb55ce2a52c0e99c09da3fc6e5": {
-  "home_spread": -11.0,
-  "total": 145.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -10.5,
+  "total": 143.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T20:30:00Z",
   "away": "LSU",
   "home": "Houston",
@@ -2287,9 +2217,9 @@
   "hardwood_total": 149.9
  },
  "e75338601a918ba4633434bd6e9ae83d": {
-  "home_spread": -4.0,
-  "total": 155.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -3.5,
+  "total": 157.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T21:00:00Z",
   "away": "Eastern Washington",
   "home": "Portland",
@@ -2301,9 +2231,9 @@
   "hardwood_total": 154.0
  },
  "98d518d606817598ce75af13190099bb": {
-  "home_spread": 4.0,
+  "home_spread": 3.5,
   "total": 134.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T21:30:00Z",
   "away": "Texas St.",
   "home": "North Texas",
@@ -2315,9 +2245,9 @@
   "hardwood_total": 132.9
  },
  "c5977464cc1eb141d7571e1e3c0e8662": {
-  "home_spread": -23.5,
+  "home_spread": -24.5,
   "total": 156.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T22:00:00Z",
   "away": "UT Arlington",
   "home": "Arkansas",
@@ -2329,9 +2259,9 @@
   "hardwood_total": 155.3
  },
  "84c5fff1fe1f30de29fd0b8762ffead9": {
-  "home_spread": -12.0,
-  "total": 147.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -14.0,
+  "total": 146.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T22:00:00Z",
   "away": "North Dakota St.",
   "home": "Illinois St.",
@@ -2343,9 +2273,9 @@
   "hardwood_total": 156.1
  },
  "b06ff280e727f7dceae029e4d2de49bf": {
-  "home_spread": 4.5,
+  "home_spread": 3.5,
   "total": 153.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T22:00:00Z",
   "away": "Pepperdine",
   "home": "Sacramento St.",
@@ -2359,7 +2289,7 @@
  "2be79ffe9ff5299a05fbf1a768403fa3": {
   "home_spread": -33.0,
   "total": 132.0,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T23:00:00Z",
   "away": "Western Illinois",
   "home": "Iowa",
@@ -2372,8 +2302,8 @@
  },
  "bf05b6dee25a2f3a8e3d2894010908e2": {
   "home_spread": 3.5,
-  "total": 145.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "total": 145.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-14T00:00:06Z",
   "away": "McNeese St.",
   "home": "Loyola Marymount",
@@ -2385,9 +2315,9 @@
   "hardwood_total": 146.6
  },
  "63764874b246f2d7c0df673107e793da": {
-  "home_spread": 9.5,
+  "home_spread": 9.0,
   "total": 145.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-14T01:00:00Z",
   "away": "UCLA",
   "home": "Washington",
@@ -2399,9 +2329,9 @@
   "hardwood_total": 147.3
  },
  "71786088551ce7025bf20b4c6316254e": {
-  "home_spread": -20.5,
-  "total": 152.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -19.5,
+  "total": 154.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T17:00:00Z",
   "away": "Alcorn St.",
   "home": "Florida Gulf Coast",
@@ -2413,9 +2343,9 @@
   "hardwood_total": 155.9
  },
  "8d6d7dd08decb2aa6a9c523ff507c94a": {
-  "home_spread": -4.5,
-  "total": 134.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -5.0,
+  "total": 133.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T18:00:00Z",
   "away": "Navy",
   "home": "West Florida",
@@ -2428,8 +2358,8 @@
  },
  "cd17ac08509c22ab63529732cd716677": {
   "home_spread": -19.5,
-  "total": 144.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "total": 142.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T18:00:00Z",
   "away": "Radford",
   "home": "Virginia Tech",
@@ -2441,9 +2371,9 @@
   "hardwood_total": 146.7
  },
  "da7ae31152cbc6d9a88325ad0448a070": {
-  "home_spread": -29.5,
-  "total": 151.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -30.0,
+  "total": 151.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T19:00:00Z",
   "away": "Alabama A&M",
   "home": "Georgia",
@@ -2455,9 +2385,9 @@
   "hardwood_total": 152.2
  },
  "c9ecf427e55fea31c4aebf4fbe6d9c81": {
-  "home_spread": 13.5,
-  "total": 130.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": 13.0,
+  "total": 131.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T19:00:00Z",
   "away": "American",
   "home": "Maryland Eastern Shore",
@@ -2469,9 +2399,9 @@
   "hardwood_total": 129.9
  },
  "ca17eab887577e9a72fef49efa359014": {
-  "home_spread": -39.5,
-  "total": 135.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -38.5,
+  "total": 132.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T20:00:00Z",
   "away": "Coppin St.",
   "home": "West Virginia",
@@ -2484,8 +2414,8 @@
  },
  "86d214305dd2ba949fea2c91f52e8455": {
   "home_spread": -4.5,
-  "total": 146.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "total": 147.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T20:00:00Z",
   "away": "New Orleans",
   "home": "Grambling St.",
@@ -2497,9 +2427,9 @@
   "hardwood_total": null
  },
  "79c8ce953235b2ba32ba0901d2cf0c05": {
-  "home_spread": -36.5,
-  "total": 144.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -36.0,
+  "total": 143.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T21:00:00Z",
   "away": "Alabama St.",
   "home": "Auburn",
@@ -2511,9 +2441,9 @@
   "hardwood_total": 141.7
  },
  "e6721eb732d48645506a2d9132bb94c0": {
-  "home_spread": 4.5,
+  "home_spread": 4.0,
   "total": 133.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T21:00:00Z",
   "away": "Drexel",
   "home": "NJIT",
@@ -2525,9 +2455,9 @@
   "hardwood_total": 136.5
  },
  "d6afa96f745b0b81c02f6f0f3e84c546": {
-  "home_spread": -1.5,
-  "total": 156.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": 1.0,
+  "total": 158.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T21:00:00Z",
   "away": "Lipscomb",
   "home": "Eastern Kentucky",
@@ -2540,8 +2470,8 @@
  },
  "47e5a1c5b9671ed88a2ed93380a2c7ef": {
   "home_spread": -3.5,
-  "total": 148.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "total": 146.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T21:00:00Z",
   "away": "Northeastern",
   "home": "Vermont",
@@ -2554,8 +2484,8 @@
  },
  "7ed9960d13f86d3abc7f5c57995cc9b6": {
   "home_spread": 1.5,
-  "total": 129.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "total": 130.5,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T22:00:00Z",
   "away": "Central Connecticut",
   "home": "Loyola MD",
@@ -2567,9 +2497,9 @@
   "hardwood_total": 127.1
  },
  "29b707676a87baf783a3a381df5b203e": {
-  "home_spread": -6.5,
+  "home_spread": -7.0,
   "total": 140.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T22:00:00Z",
   "away": "Le Moyne",
   "home": "Fairfield",
@@ -2581,9 +2511,9 @@
   "hardwood_total": 137.6
  },
  "3e3a3dab5ec81475b824a5695d5c49af": {
-  "home_spread": -40.5,
-  "total": 136.5,
-  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home_spread": -40.0,
+  "total": 137.0,
+  "seen": "2026-12-13T15:46:12.706420+00:00",
   "tip": "2026-12-13T23:00:00Z",
   "away": "North Carolina Central",
   "home": "Iowa St.",
