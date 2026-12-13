@@ -656,5 +656,199 @@
    27
   ],
   "result": "W"
+ },
+ {
+  "game_id": "2026_14_KC_CIN",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "away": "KC",
+  "home": "CIN",
+  "model_spread": 7.3,
+  "model_total": 56.2,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "spread",
+  "side": "away",
+  "pick": "Kansas City -2.5",
+  "line": 2.5,
+  "edge": 4.8,
+  "market": "flat",
+  "best": {
+   "pt": -2.5,
+   "px": -105,
+   "book": "Bovada"
+  }
+ },
+ {
+  "game_id": "2026_14_KC_CIN",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "away": "KC",
+  "home": "CIN",
+  "model_spread": 7.3,
+  "model_total": 56.2,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 48.5",
+  "line": 48.5,
+  "edge": 7.7,
+  "best": {
+   "pt": 48.5,
+   "px": -104,
+   "book": "FanDuel"
+  }
+ },
+ {
+  "game_id": "2026_14_TEN_DET",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "away": "TEN",
+  "home": "DET",
+  "model_spread": -15.9,
+  "model_total": 52.5,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "Detroit -10",
+  "line": -10.0,
+  "edge": -5.9,
+  "market": "agrees",
+  "best": {
+   "pt": -9.5,
+   "px": -109,
+   "book": "DraftKings"
+  }
+ },
+ {
+  "game_id": "2026_14_DEN_NYJ",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "away": "DEN",
+  "home": "NYJ",
+  "model_spread": -3.6,
+  "model_total": 39.0,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "NY Jets +3",
+  "line": 3.0,
+  "edge": -6.6,
+  "market": "flat",
+  "best": {
+   "pt": 3.0,
+   "px": -108,
+   "book": "Pinnacle"
+  }
+ },
+ {
+  "game_id": "2026_14_DEN_NYJ",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "away": "DEN",
+  "home": "NYJ",
+  "model_spread": -3.6,
+  "model_total": 39.0,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "total",
+  "side": "under",
+  "pick": "Under 43",
+  "line": 43.0,
+  "edge": -4.0,
+  "best": {
+   "pt": 43.5,
+   "px": -115,
+   "book": "FanDuel"
+  }
+ },
+ {
+  "game_id": "2026_14_HOU_WAS",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "away": "HOU",
+  "home": "WAS",
+  "model_spread": -1.4,
+  "model_total": 46.3,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "Washington +3",
+  "line": 3.0,
+  "edge": -4.4,
+  "market": "flat",
+  "best": {
+   "pt": 3.0,
+   "px": -104,
+   "book": "Pinnacle"
+  }
+ },
+ {
+  "game_id": "2026_14_LA_SF",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-13T21:25:00+00:00",
+  "away": "LA",
+  "home": "SF",
+  "model_spread": -8.3,
+  "model_total": 52.4,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 46.5",
+  "line": 46.5,
+  "edge": 5.9,
+  "best": {
+   "pt": 46.5,
+   "px": -108,
+   "book": "BetMGM"
+  }
+ },
+ {
+  "game_id": "2026_14_BUF_GB",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-14T01:20:00+00:00",
+  "away": "BUF",
+  "home": "GB",
+  "model_spread": -1.1,
+  "model_total": 46.1,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "Green Bay +2.5",
+  "line": 2.5,
+  "edge": -3.6,
+  "market": "flat",
+  "best": {
+   "pt": 2.5,
+   "px": -101,
+   "book": "Pinnacle"
+  }
+ },
+ {
+  "game_id": "2026_14_BUF_GB",
+  "week": 14,
+  "date": "2026-12-13",
+  "kickoff": "2026-12-14T01:20:00+00:00",
+  "away": "BUF",
+  "home": "GB",
+  "model_spread": -1.1,
+  "model_total": 46.1,
+  "logged": "2026-12-13T05:08:42.772934+00:00",
+  "type": "total",
+  "side": "under",
+  "pick": "Under 50.5",
+  "line": 50.5,
+  "edge": -4.4,
+  "best": {
+   "pt": 51.5,
+   "px": -120,
+   "book": "ESPN BET"
+  }
  }
 ]
