@@ -856,5 +856,89 @@
   "total": 145.5,
   "seen": "2026-12-12T23:16:08.780286+00:00",
   "home": "Washington"
+ },
+ "71786088551ce7025bf20b4c6316254e": {
+  "home_spread": -20.5,
+  "total": 152.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Florida Gulf Coast"
+ },
+ "8d6d7dd08decb2aa6a9c523ff507c94a": {
+  "home_spread": -4.5,
+  "total": 134.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "West Florida"
+ },
+ "cd17ac08509c22ab63529732cd716677": {
+  "home_spread": -19.5,
+  "total": 144.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Virginia Tech"
+ },
+ "da7ae31152cbc6d9a88325ad0448a070": {
+  "home_spread": -29.5,
+  "total": 151.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Georgia"
+ },
+ "c9ecf427e55fea31c4aebf4fbe6d9c81": {
+  "home_spread": 13.5,
+  "total": 130.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Maryland Eastern Shore"
+ },
+ "ca17eab887577e9a72fef49efa359014": {
+  "home_spread": -39.5,
+  "total": 135.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "West Virginia"
+ },
+ "86d214305dd2ba949fea2c91f52e8455": {
+  "home_spread": -4.5,
+  "total": 146.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Grambling St."
+ },
+ "79c8ce953235b2ba32ba0901d2cf0c05": {
+  "home_spread": -36.5,
+  "total": 144.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Auburn"
+ },
+ "e6721eb732d48645506a2d9132bb94c0": {
+  "home_spread": 4.5,
+  "total": 133.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "NJIT"
+ },
+ "d6afa96f745b0b81c02f6f0f3e84c546": {
+  "home_spread": -1.5,
+  "total": 156.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Eastern Kentucky"
+ },
+ "47e5a1c5b9671ed88a2ed93380a2c7ef": {
+  "home_spread": -3.5,
+  "total": 148.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Vermont"
+ },
+ "7ed9960d13f86d3abc7f5c57995cc9b6": {
+  "home_spread": 1.5,
+  "total": 129.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Loyola MD"
+ },
+ "29b707676a87baf783a3a381df5b203e": {
+  "home_spread": -6.5,
+  "total": 140.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Fairfield"
+ },
+ "3e3a3dab5ec81475b824a5695d5c49af": {
+  "home_spread": -40.5,
+  "total": 136.5,
+  "seen": "2026-12-13T12:45:52.450481+00:00",
+  "home": "Iowa St."
  }
 }

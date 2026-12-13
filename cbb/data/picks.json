@@ -16850,7 +16850,13 @@
   "site_neutral": true,
   "neutral_missed": false,
   "close": -23.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   77,
+   92
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "1c1e59c34772786fa60707775e235b1a",
@@ -17273,7 +17279,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -17.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   74,
+   90
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "892b73db9934539495db461d7914071e",
@@ -17300,7 +17312,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": 1.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   72,
+   75
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "89539d4f8230b49a0d09c259401435ca",
@@ -17327,7 +17345,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": 6.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   78,
+   68
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "b98e1a89faf9646f3572fe64df64b76c",
@@ -17354,7 +17378,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -23.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   73,
+   92
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "ec290374912bbb9306c5d574e24f61ef",
@@ -17379,7 +17409,15 @@
   "neutral": false,
   "logged": "2026-12-12T15:46:11.507364+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   91,
+   92
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -6.5,
+  "clv": -0.5
  },
  {
   "event_id": "d64d91fa755cd70d0be7edd0c70a9376",
@@ -17404,7 +17442,15 @@
   "neutral": false,
   "logged": "2026-12-12T15:46:11.507364+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   77,
+   84
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -5.0,
+  "clv": -0.5
  },
  {
   "event_id": "7e0630a3b05132a2364e8edd91b1180f",
@@ -17429,7 +17475,15 @@
   "neutral": false,
   "logged": "2026-12-12T15:46:11.507364+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   72,
+   82
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -10.5,
+  "clv": 0.0
  },
  {
   "event_id": "ce5ad83b9cb1e3b631468cb0fb00cae9",
@@ -17454,7 +17508,15 @@
   "neutral": false,
   "logged": "2026-12-12T15:46:11.507364+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   69,
+   73
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -1.5,
+  "clv": -0.5
  },
  {
   "event_id": "ec9793201fc719ca4297f49877367274",
@@ -17479,7 +17541,15 @@
   "neutral": false,
   "logged": "2026-12-12T15:46:11.507364+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   64,
+   79
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -15.0,
+  "clv": -1.0
  },
  {
   "event_id": "7fce330ade66a75af6103765d28b8432",
@@ -17504,6 +17574,14 @@
   "neutral": false,
   "logged": "2026-12-12T15:46:11.507364+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   55,
+   81
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -11.5,
+  "clv": 0.0
  }
 ]
