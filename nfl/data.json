@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T05:08:42.772934+00:00",
- "mode": "picks",
+ "generated_at": "2026-12-13T08:53:50.443240+00:00",
+ "mode": "late",
  "season": 2026,
  "week": 14,
  "through_week": 14,
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 30,
-  "credits_remaining": "320"
+  "credits_remaining": "318"
  },
  "settings": {
   "points_base": 23.0,
@@ -84,9 +84,9 @@
    "mkt_total": 43.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -1.5,
-    "px": -117,
-    "book": "BetRivers"
+    "pt": -2.0,
+    "px": -112,
+    "book": "Bovada"
    },
    "best_away": {
     "pt": 2.5,
@@ -144,7 +144,7 @@
    },
    "best_away": {
     "pt": 6.0,
-    "px": -112,
+    "px": -111,
     "book": "Pinnacle"
    },
    "best_over": {
@@ -370,7 +370,7 @@
    },
    "best_away": {
     "pt": -16.5,
-    "px": -114,
+    "px": -113,
     "book": "BetRivers"
    },
    "best_over": {
@@ -423,9 +423,9 @@
    "mkt_total": 43.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 3.0,
-    "px": -108,
-    "book": "Pinnacle"
+    "pt": 3.5,
+    "px": -122,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": -2.5,
@@ -481,23 +481,23 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -2.5,
-    "px": -116,
-    "book": "FanDuel"
+    "px": -115,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 3.0,
-    "px": -117,
+    "px": -115,
     "book": "BetOnline"
    },
    "best_over": {
     "pt": 42.0,
-    "px": -111,
-    "book": "Pinnacle"
+    "px": -110,
+    "book": "BetMGM"
    },
    "best_under": {
     "pt": 42.5,
-    "px": -109,
-    "book": "BetOnline"
+    "px": -107,
+    "book": "BetRivers"
    },
    "open_spread": -3.0,
    "open_total": 41.0,
@@ -541,18 +541,18 @@
    },
    "best_away": {
     "pt": -3.0,
-    "px": -107,
-    "book": "BetRivers"
+    "px": -108,
+    "book": "FanDuel"
    },
    "best_over": {
     "pt": 44.5,
-    "px": -120,
+    "px": -115,
     "book": "BetRivers"
    },
    "best_under": {
     "pt": 45.5,
-    "px": -115,
-    "book": "DraftKings"
+    "px": -112,
+    "book": "Bovada"
    },
    "open_spread": 3.0,
    "open_total": 45.0,
@@ -592,7 +592,7 @@
    "best_home": {
     "pt": -3.0,
     "px": -108,
-    "book": "BetMGM"
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 3.0,
@@ -830,7 +830,7 @@
    },
    "best_under": {
     "pt": 38.0,
-    "px": -109,
+    "px": -111,
     "book": "Pinnacle"
    },
    "open_spread": -6.5,
