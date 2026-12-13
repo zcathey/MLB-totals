@@ -239,7 +239,7 @@ function renderTotalsBt(T){
   const M=T.market, wl=a=>a?`${a[0]}-${a[1]}`:'—';
   const row=(n,r)=>`<tr><td>${n}</td><td>${r.games}</td><td>${r.mae??'—'}</td><td>${r.close_mae_same_games??'—'}</td><td style="white-space:nowrap">${r.games?wl(r.o):'—'}</td><td style="white-space:nowrap">${r.games?wl(r.u):'—'}</td></tr>`;
   return `<h3 style="margin-top:18px">TOTALS (TRACKING ONLY)</h3><div style="overflow-x:auto"><table><tr><th>MODEL</th><th>GAMES</th><th>AVG MISS</th><th>CLOSE MISS</th><th>OVERS</th><th>UNDERS</th></tr>${row('Hardwood',T.hardwood)}${row('Torvik',T.torvik)}</table></div>
-  <div class="sub">Closing total vs final: ${M.overs} overs, ${M.unders} unders in ${M.games} games (average close ${M.avg_close}, average final ${M.avg_final}). OVERS and UNDERS are each model's record when its total is ${T.threshold}+ points above or below the close. Hardwood uses only games played before each date. Torvik totals are the ones shown on the slate, saved before tip from Nov 23 on, so that row starts empty.</div>`;
+  <div class="sub">Closing total vs final: ${M.overs} overs, ${M.unders} unders in ${M.games} games (average close ${M.avg_close}, average final ${M.avg_final}). OVERS and UNDERS are each model's record when its total is ${T.threshold}+ points above or below the close${T.max_spread!=null?`, leaving out games with a closing spread of ${T.max_spread}+ (${T.skipped_big_spread} games)`:''}. Hardwood uses only games played before each date. Torvik totals are the ones shown on the slate, saved before tip from Nov 23 on, so that row starts empty.</div>`;
 }
 
 function renderTotalsLog(){
@@ -250,7 +250,8 @@ function renderTotalsLog(){
   $('#totRec').innerHTML=box('TORVIK TOTALS',T.torvik)+box('HARDWOOD TOTALS',T.hardwood);
   // pending: games not yet started where either model is th+ from the market total
   const lean=(m,mk)=>m==null||mk==null||Math.abs(m-mk)<th?'':(m>mk?' O':' U');
-  const pend=D.games.filter(g=>!g.started&&g.mkt_total!=null&&((g.model&&lean(g.model.total,g.mkt_total))||(g.hardwood&&lean(g.hardwood.total,g.mkt_total))))
+  const maxSp=(D.settings||{}).total_max_spread;
+  const pend=D.games.filter(g=>!g.started&&g.mkt_total!=null&&!(maxSp!=null&&g.mkt_spread!=null&&Math.abs(g.mkt_spread)>=maxSp)&&((g.model&&lean(g.model.total,g.mkt_total))||(g.hardwood&&lean(g.hardwood.total,g.mkt_total))))
     .map(g=>({date:g.tip?new Date(g.tip).toLocaleDateString('en-CA',{timeZone:'America/New_York'}):'',away:g.away,home:g.home,neutral:g.neutral,close_total:g.mkt_total,
       tv_total:g.model?g.model.total:null,hw_total:g.hardwood?g.hardwood.total:null,pending:true}));
   const done=[...(D.totals_log||[])].reverse();
@@ -259,7 +260,7 @@ function renderTotalsLog(){
   const row=r=>`<tr><td>${esc((r.date||'').slice(5))}</td><td>${esc(r.away)} ${r.neutral?'vs':'@'} ${esc(r.home)}</td><td>${r.close_total}</td>${cell(r.tv_total,r.torvik_tres,r.close_total)}${cell(r.hw_total,r.hardwood_tres,r.close_total)}<td>${r.pending?'—':r.final_total}</td></tr>`;
   $('#totTable').innerHTML='<tr><th>DATE</th><th>MATCHUP</th><th>TOTAL</th><th>TORVIK</th><th>HARDWOOD</th><th>FINAL</th></tr>'+
     ((pend.length||done.length)?pend.map(row).join('')+done.map(row).join(''):'<tr><td colspan="6">No totals leans yet.</td></tr>');
-  $('#totNote').innerHTML=`Tracking only, no totals picks. A model leans O (over) or U (under) when its total is ${th}+ points from the market total. Green = the lean won, red = it lost. Upcoming games are at the top with the current market total; graded games use the closing total. Hardwood is rebuilt from games before each date; Torvik totals are saved before tip from Nov 23 on.`;
+  $('#totNote').innerHTML=`Tracking only, no totals picks. A model leans O (over) or U (under) when its total is ${th}+ points from the market total${maxSp!=null?` and the spread is under ${maxSp} (20+ point games run under the total, and model leans there went 2-15 through Dec 12)`:''}. Green = the lean won, red = it lost. Upcoming games are at the top with the current market total; graded games use the closing total. Hardwood is rebuilt from games before each date; Torvik totals are saved before tip from Nov 23 on.`;
 }
 
 function renderPicks(){

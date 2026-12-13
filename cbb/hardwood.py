@@ -133,10 +133,11 @@ def project(R, away, home, neutral):
             'home_spread': round(pa - ph, 1), 'total': round(pa + ph, 1)}
 
 
-def backtest(rows, games, team_names, hfa_pts, threshold, total_threshold=4.0):
+def backtest(rows, games, team_names, hfa_pts, threshold, total_threshold=4.0, total_max_spread=None):
     """rows: dicts with date (ET), away, home, neutral, close (home spread), final [away, home],
     and optionally torvik (Torvik model home spread), total (closing total) and torvik_total
-    (Torvik model total saved before tip). Each game is projected with ratings built only from
+    (Torvik model total saved before tip). total_max_spread: no totals lean when the closing spread is
+    this big or bigger (the game still counts toward average miss). Each game is projected with ratings built only from
     games before its date. Returns a summary and per-game results."""
     cache, per = {}, []
     for r in rows:
@@ -165,6 +166,9 @@ def backtest(rows, games, team_names, hfa_pts, threshold, total_threshold=4.0):
         if ct is not None:
             ft = fa + fh
             item.update({'close_total': ct, 'final_total': ft, 'hw_total': p['total'], 'tv_total': r.get('torvik_total')})
+            big = total_max_spread is not None and abs(r['close']) >= total_max_spread
+            if big:
+                item['big_spread'] = True
             for model, key in (('hardwood', 'hw_total'), ('torvik', 'tv_total')):
                 mt = item[key]
                 if mt is None:
@@ -172,7 +176,7 @@ def backtest(rows, games, team_names, hfa_pts, threshold, total_threshold=4.0):
                 gap = mt - ct
                 item[f'{model}_tgap'] = round(gap, 1)
                 item[f'{model}_terr'] = abs(mt - ft)
-                if abs(gap) >= total_threshold:
+                if abs(gap) >= total_threshold and not big:
                     m = (ft - ct) * (1 if gap > 0 else -1)
                     item[f'{model}_tres'] = ('O' if gap > 0 else 'U') + ('W' if m > 0 else ('P' if m == 0 else 'L'))
         per.append(item)
@@ -205,5 +209,6 @@ def backtest(rows, games, team_names, hfa_pts, threshold, total_threshold=4.0):
               'unders': sum(x['final_total'] < x['close_total'] for x in tg),
               'avg_close': round(statistics.mean(x['close_total'] for x in tg), 1) if tg else None,
               'avg_final': round(statistics.mean(x['final_total'] for x in tg), 1) if tg else None}
-    totals = {'threshold': total_threshold, 'hardwood': tsumm('hardwood'), 'torvik': tsumm('torvik'), 'market': market}
+    totals = {'threshold': total_threshold, 'max_spread': total_max_spread,
+              'skipped_big_spread': sum(1 for x in tg if x.get('big_spread')), 'hardwood': tsumm('hardwood'), 'torvik': tsumm('torvik'), 'market': market}
     return {'hardwood': summ('hardwood'), 'torvik': summ('torvik'), 'both_agree': agree, 'totals': totals}, per
