@@ -38,6 +38,9 @@ SETTINGS = {
     'edge_threshold': 3.0,   # model vs market gap needed to log a pick
     'tempo_outlier': 8.0,    # flag teams this far from league-average tempo (small samples)
     'total_threshold': 4.0,  # model vs market total gap that counts as a totals lean (tracking only, no picks)
+    # No totals lean when the spread is this big or bigger. Nov 23-Dec 12: 20+ point games finished 2.3 under the
+    # closing total, and leans with both models 4+ off the close went 2-15 there (overs about 1-13, unders 1-4).
+    'total_max_spread': 20.0,
     # Shadow log (tracking only): Torvik with the gap between the teams scaled up, home court unchanged.
     # Torvik's spreads run about 20% tighter than both the closing line and actual margins (Nov 15-Dec 11 fit:
     # 1.19 vs the close, 1.22 vs finals), which is why nearly all its picks are underdogs.
@@ -552,7 +555,7 @@ def main():
                         'close': p['close'], 'torvik': p['model_spread'], 'final': p['final']})
     bt_rows.sort(key=lambda r: r['date'])
     bt_summary, bt_games = hardwood.backtest(bt_rows, espn_games, set(teams), SETTINGS['hfa'], SETTINGS['edge_threshold'],
-                                             SETTINGS['total_threshold']) \
+                                             SETTINGS['total_threshold'], SETTINGS['total_max_spread']) \
         if R else ({}, [])
     print(f'  Backtest: {len(bt_games)} games with closing lines; {bt_summary}')
 
