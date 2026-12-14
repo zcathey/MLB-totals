@@ -14412,5 +14412,29 @@
   "hardwood_live": -26.1,
   "torvik_total": 133.9,
   "hardwood_total_live": 128.3
+ },
+ "bf05b6dee25a2f3a8e3d2894010908e2": {
+  "date": "2026-12-13",
+  "away": "McNeese St.",
+  "home": "Loyola Marymount",
+  "neutral": true,
+  "close": 4.0,
+  "total": 145.0,
+  "torvik": 3.3,
+  "hardwood_live": 2.9,
+  "torvik_total": 144.7,
+  "hardwood_total_live": 146.5
+ },
+ "63764874b246f2d7c0df673107e793da": {
+  "date": "2026-12-13",
+  "away": "UCLA",
+  "home": "Washington",
+  "neutral": false,
+  "close": 9.0,
+  "total": 145.5,
+  "torvik": 7.2,
+  "hardwood_live": 11.4,
+  "torvik_total": 146.8,
+  "hardwood_total_live": 146.8
  }
 }

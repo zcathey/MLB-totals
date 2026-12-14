@@ -22144,7 +22144,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": 1.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   103,
+   105
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "e75338601a918ba4633434bd6e9ae83d",
@@ -22237,7 +22243,13 @@
   "site_neutral": true,
   "neutral_missed": false,
   "close": 3.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   83,
+   73
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "c5977464cc1eb141d7571e1e3c0e8662",
@@ -22264,7 +22276,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -24.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   71,
+   101
+  ],
+  "result": "L",
+  "final_src": "espn"
  },
  {
   "event_id": "2be79ffe9ff5299a05fbf1a768403fa3",
@@ -22291,7 +22309,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -33.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   49,
+   76
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "3e3a3dab5ec81475b824a5695d5c49af",
@@ -22318,6 +22342,12 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -40.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   42,
+   93
+  ],
+  "result": "L",
+  "final_src": "espn"
  }
 ]

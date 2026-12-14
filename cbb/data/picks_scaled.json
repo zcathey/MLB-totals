@@ -901,7 +901,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -33.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   49,
+   76
+  ],
+  "result": "W",
+  "final_src": "espn"
  },
  {
   "event_id": "3e3a3dab5ec81475b824a5695d5c49af",
@@ -930,6 +936,12 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -40.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   42,
+   93
+  ],
+  "result": "L",
+  "final_src": "espn"
  }
 ]

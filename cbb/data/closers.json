@@ -2063,23 +2063,23 @@
   "hardwood_total": 128.3
  },
  "ade0901d6061c1bd87c96db1f08147af": {
-  "home_spread": 4.5,
+  "home_spread": 5.5,
   "total": 166.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-14T16:00:00Z",
   "away": "Queens",
   "home": "Sacred Heart",
   "neutral": false,
   "oriented": true,
   "torvik": 5.0,
-  "hardwood": 1.6,
+  "hardwood": 1.7,
   "torvik_total": 168.2,
-  "hardwood_total": 176.3
+  "hardwood_total": 176.6
  },
  "d31ae923e22244bddf001a7903c090ea": {
   "home_spread": -30.5,
-  "total": 148.25,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "total": 147.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T00:00:00Z",
   "away": "Stetson",
   "home": "Cincinnati",
@@ -2088,12 +2088,12 @@
   "torvik": -24.2,
   "hardwood": -26.6,
   "torvik_total": 148.2,
-  "hardwood_total": 149.0
+  "hardwood_total": 149.1
  },
  "88205a7c65a254c1bbb2729cd125dc05": {
-  "home_spread": -10.5,
-  "total": 129.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "home_spread": -9.5,
+  "total": 130.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T00:00:00Z",
   "away": "Northwestern St.",
   "home": "Tennessee Martin",
@@ -2102,26 +2102,26 @@
   "torvik": -7.2,
   "hardwood": -11.6,
   "torvik_total": 128.1,
-  "hardwood_total": 137.1
+  "hardwood_total": 136.5
  },
  "961eb66f4e44f40fb414036958624ee0": {
-  "home_spread": -0.75,
-  "total": 155.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "home_spread": 1.5,
+  "total": 154.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T00:30:00Z",
   "away": "Charleston",
   "home": "Belmont",
   "neutral": false,
   "oriented": true,
   "torvik": -4.3,
-  "hardwood": -3.3,
+  "hardwood": -3.4,
   "torvik_total": 152.9,
-  "hardwood_total": 151.9
+  "hardwood_total": 151.5
  },
  "c92f2f1a5173a24390d2cd240f45db5f": {
-  "home_spread": -20.75,
-  "total": 159.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "home_spread": -21.5,
+  "total": 160.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T01:30:00Z",
   "away": "Winthrop",
   "home": "Wyoming",
@@ -2130,12 +2130,12 @@
   "torvik": -19.0,
   "hardwood": -24.2,
   "torvik_total": 157.8,
-  "hardwood_total": 166.6
+  "hardwood_total": 166.7
  },
  "89593ae8eeeffb9c47ef5f8b672514f8": {
-  "home_spread": -2.5,
-  "total": 140.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "home_spread": -3.0,
+  "total": 142.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T02:00:00Z",
   "away": "Cal Baptist",
   "home": "UC Davis",
@@ -2144,40 +2144,40 @@
   "torvik": -4.0,
   "hardwood": -5.0,
   "torvik_total": 136.8,
-  "hardwood_total": 142.3
+  "hardwood_total": 142.6
  },
  "72ba8af4650cc37abe168217149f248b": {
-  "home_spread": -2.5,
-  "total": 146.25,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "home_spread": -2.0,
+  "total": 145.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T02:00:00Z",
   "away": "Denver",
   "home": "Utah Tech",
   "neutral": false,
   "oriented": true,
   "torvik": -0.3,
-  "hardwood": 1.3,
+  "hardwood": 1.4,
   "torvik_total": 137.8,
   "hardwood_total": 141.4
  },
  "8967de45fc89cfc8d5ee0ef7321f96b4": {
   "home_spread": -4.5,
   "total": 153.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T02:00:00Z",
   "away": "McNeese St.",
   "home": "Santa Clara",
   "neutral": true,
   "oriented": true,
   "torvik": -4.0,
-  "hardwood": -3.4,
+  "hardwood": -1.7,
   "torvik_total": 157.6,
-  "hardwood_total": 157.8
+  "hardwood_total": 155.6
  },
  "8fc026fa8e872d36f2492b3fd25d326c": {
-  "home_spread": 1.5,
-  "total": 153.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00",
+  "home_spread": -1.5,
+  "total": 154.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
   "tip": "2026-12-15T03:00:00Z",
   "away": "Arizona St.",
   "home": "Oregon St.",
@@ -2186,11 +2186,25 @@
   "torvik": -1.2,
   "hardwood": -5.7,
   "torvik_total": 152.8,
-  "hardwood_total": 159.5
+  "hardwood_total": 159.6
  },
  "3a614ea3edcbd2d15557dd51c88f13d1": {
-  "home_spread": -22.5,
-  "total": 139.5,
-  "seen": "2026-12-13T23:16:00.745484+00:00"
+  "home_spread": -21.5,
+  "total": 140.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00"
+ },
+ "552f77d3391bce3b40165e8ae40f8220": {
+  "home_spread": 1.5,
+  "total": 137.5,
+  "seen": "2026-12-14T12:45:43.999282+00:00",
+  "tip": "2026-12-15T00:00:00Z",
+  "away": "Towson",
+  "home": "Howard",
+  "neutral": false,
+  "oriented": true,
+  "torvik": -1.9,
+  "hardwood": 0.4,
+  "torvik_total": 133.2,
+  "hardwood_total": 132.4
  }
 }
