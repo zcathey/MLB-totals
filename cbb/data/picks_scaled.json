@@ -943,5 +943,59 @@
   ],
   "result": "L",
   "final_src": "espn"
+ },
+ {
+  "event_id": "552f77d3391bce3b40165e8ae40f8220",
+  "date": "2026-12-14",
+  "tip": "2026-12-15T00:00:00Z",
+  "away": "Towson",
+  "home": "Howard",
+  "side": "home",
+  "pick": "Howard +1.5",
+  "line": 1.5,
+  "model_spread": -1.7,
+  "edge": -3.2,
+  "market": "flat",
+  "move_at_pick": 0.0,
+  "best": {
+   "pt": 1.5,
+   "px": -115,
+   "book": "Bovada"
+  },
+  "torvik_spread": -1.9,
+  "scale": 1.2,
+  "torvik_pick": true,
+  "dog": true,
+  "neutral": false,
+  "logged": "2026-12-14T15:46:29.289555+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
+ },
+ {
+  "event_id": "961eb66f4e44f40fb414036958624ee0",
+  "date": "2026-12-14",
+  "tip": "2026-12-15T00:30:00Z",
+  "away": "Charleston",
+  "home": "Belmont",
+  "side": "home",
+  "pick": "Belmont +1.5",
+  "line": 1.5,
+  "model_spread": -4.6,
+  "edge": -6.1,
+  "market": "against",
+  "move_at_pick": 2.2,
+  "best": {
+   "pt": 1.5,
+   "px": -115,
+   "book": "FanDuel"
+  },
+  "torvik_spread": -4.3,
+  "scale": 1.2,
+  "torvik_pick": true,
+  "dog": true,
+  "neutral": false,
+  "logged": "2026-12-14T15:46:29.289555+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]
