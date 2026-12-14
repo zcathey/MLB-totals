@@ -77,7 +77,7 @@ CLV matters more than W-L at this sample size. "Agrees", the bucket we actually 
 
 ## Notes
 
-- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/49325981050) at 10:46 AM ET. Lines are OK (11 games, 288 Odds API credits left).
+- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/49325981050) at 10:46 AM ET. Lines are OK (11 games, 288 Odds API credits left). A second picks run [started a minute later](https://github.com/zcathey/MLB-totals/actions/runs/49326173406), but not from this task. It only refreshed closers: same four picks, same prices.
 - **Ratings are stale:** Torvik was last uploaded Dec 12 at 9:17 AM ET, so it's about 49 hours old. That's past the 30-hour mark, and Saturday's and Sunday's results aren't in it. Uploading a fresh CSV before tomorrow's picks run would help.
 - **Unmatched team:** `N Colorado Bears` (Northern Colorado at Stanford, so no projection). Suggested alias for `ALIASES` in `generate_cbb.py`: `'n colorado bears': 'Northern Colorado', 'n colorado': 'Northern Colorado'`. It wouldn't have been a pick worth worrying about: Stanford −21.5.
 - **Neutral sites:** the only neutral game is McNeese St.–Santa Clara at Lee's Family Forum in Henderson, NV, which ESPN already flags. That game isn't a pick. Stetson at Cincinnati is confirmed as a true home game. No changes to `neutral.json`.
