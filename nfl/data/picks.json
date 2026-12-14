@@ -677,7 +677,14 @@
    "pt": -2.5,
    "px": -105,
    "book": "Bovada"
-  }
+  },
+  "close": 2.5,
+  "clv": 0.0,
+  "final": [
+   20,
+   30
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_14_KC_CIN",
@@ -698,7 +705,14 @@
    "pt": 48.5,
    "px": -104,
    "book": "FanDuel"
-  }
+  },
+  "close": 48.5,
+  "clv": 0.0,
+  "final": [
+   20,
+   30
+  ],
+  "result": "W"
  },
  {
   "game_id": "2026_14_TEN_DET",
@@ -720,7 +734,14 @@
    "pt": -9.5,
    "px": -109,
    "book": "DraftKings"
-  }
+  },
+  "close": -10.0,
+  "clv": 0.0,
+  "final": [
+   24,
+   31
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_14_DEN_NYJ",
@@ -742,7 +763,14 @@
    "pt": 3.0,
    "px": -108,
    "book": "Pinnacle"
-  }
+  },
+  "close": 3.0,
+  "clv": 0.0,
+  "final": [
+   24,
+   22
+  ],
+  "result": "W"
  },
  {
   "game_id": "2026_14_DEN_NYJ",
@@ -763,7 +791,14 @@
    "pt": 43.5,
    "px": -115,
    "book": "FanDuel"
-  }
+  },
+  "close": 43.0,
+  "clv": 0.0,
+  "final": [
+   24,
+   22
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_14_HOU_WAS",
@@ -785,7 +820,14 @@
    "pt": 3.0,
    "px": -104,
    "book": "Pinnacle"
-  }
+  },
+  "close": 3.0,
+  "clv": 0.0,
+  "final": [
+   19,
+   22
+  ],
+  "result": "W"
  },
  {
   "game_id": "2026_14_LA_SF",
@@ -806,7 +848,14 @@
    "pt": 46.5,
    "px": -108,
    "book": "BetMGM"
-  }
+  },
+  "close": 46.5,
+  "clv": 0.0,
+  "final": [
+   12,
+   27
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_14_BUF_GB",
@@ -828,7 +877,9 @@
    "pt": 2.5,
    "px": -101,
    "book": "Pinnacle"
-  }
+  },
+  "close": 2.5,
+  "clv": 0.0
  },
  {
   "game_id": "2026_14_BUF_GB",
@@ -849,6 +900,8 @@
    "pt": 51.5,
    "px": -120,
    "book": "ESPN BET"
-  }
+  },
+  "close": 51.0,
+  "clv": -0.5
  }
 ]
