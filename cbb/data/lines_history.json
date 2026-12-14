@@ -14436,5 +14436,17 @@
   "hardwood_live": 11.4,
   "torvik_total": 146.8,
   "hardwood_total_live": 146.8
+ },
+ "ade0901d6061c1bd87c96db1f08147af": {
+  "date": "2026-12-14",
+  "away": "Queens",
+  "home": "Sacred Heart",
+  "neutral": false,
+  "close": 6.5,
+  "total": 164.5,
+  "torvik": 5.0,
+  "hardwood_live": 1.7,
+  "torvik_total": 168.2,
+  "hardwood_total_live": 176.6
  }
 }
