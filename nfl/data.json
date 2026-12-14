@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:46:11.091707+00:00",
+ "generated_at": "2026-12-14T11:00:14.512036+00:00",
  "mode": "late",
  "season": 2026,
  "week": 14,
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 17,
-  "credits_remaining": "296"
+  "credits_remaining": "294"
  },
  "settings": {
   "points_base": 23.0,
@@ -622,8 +622,8 @@
    },
    "best_over": {
     "pt": 37.0,
-    "px": -114,
-    "book": "Pinnacle"
+    "px": -116,
+    "book": "BetOnline"
    },
    "best_under": {
     "pt": 37.5,
