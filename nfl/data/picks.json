@@ -535,8 +535,8 @@
    "px": -116,
    "book": "FanDuel"
   },
-  "close": 43.0,
-  "clv": 0.0,
+  "close": 43.5,
+  "clv": 0.5,
   "final": [
    17,
    10
@@ -879,7 +879,12 @@
    "book": "Pinnacle"
   },
   "close": 2.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   40,
+   37
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_14_BUF_GB",
@@ -902,6 +907,11 @@
    "book": "ESPN BET"
   },
   "close": 51.0,
-  "clv": -0.5
+  "clv": -0.5,
+  "final": [
+   40,
+   37
+  ],
+  "result": "L"
  }
 ]
