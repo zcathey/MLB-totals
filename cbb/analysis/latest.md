@@ -1,61 +1,82 @@
-# CBB — Monday, Dec 14, 2026
+# CBB — Tuesday, Dec 15, 2026
 
-**Card (1):** Stetson +30.5 at Cincinnati
+**Card (10):** Stony Brook +19.5, Mercer +22, Campbell +31.5, NC Central +30.5, Incarnate Word +34.5, Weber St. +34, Drexel +20, Youngstown St. +27, Jackson St. +23.5, Gardner-Webb +28
 
-**Best bet: Stetson +30.5 at Cincinnati (BetRivers −110), 7:00 PM ET.** It's the only play today: both Torvik (UC −24.2) and Hardwood (UC −26.6) have it inside 27, and the line has ticked half a point toward Stetson with no injury news to explain it. It's also a 30-point road dog, our weakest spot, so treat it as a small paper play. Best-bet record: **12-12-1** ([ledger](best_bets.md)).
+**Best bet: Stony Brook +19.5 at Ohio St. (FanDuel −110), 6:00 PM ET.** Both models have Ohio State winning by less than the number (Torvik −16.3, Hardwood −11.4), the line has moved a point toward Stony Brook, and no injury news explains the move. It's also the smallest spread on the card. Best-bet record: **13-12-1** ([ledger](best_bets.md)).
 
-*Every pick is a paper trade until about mid-December, when Torvik's preseason priors wash out. That's about now. Fresh Torvik ratings came in at 11:00 AM ET, after the picks run. I re-projected the slate with them and the card doesn't change (see Notes). Monday's slate is small: 11 games and 4 logged picks.*
+*Every pick is still a paper trade. Mid-December is when Torvik's preseason priors should be washing out, so we're about there, but not yet. Today's ratings are fresh: Torvik downloaded directly at 7:46 AM ET. Today's card is big, with 10 plays, and 6 of them are road dogs of 27+. That's the model's weakest spot, so the card is sorted into tiers below.*
 
 ---
 
-## Yesterday (Dec 13)
+## Yesterday (Dec 14)
 
-**Best bet: Western Carolina +27.5 at Virginia, L** (54-92, closed UVA −27.5). Virginia won by 38. Best-bet record is now **12-12-1**.
+**Best bet: Stetson +30.5 at Cincinnati, W** (64-89, closed UC −29.5). Cincinnati won by 25. Best-bet record is now **13-12-1**.
 
-**Logged picks: 2-7, avg CLV 0.0, 0 of 9 beat the close**
+**Logged picks: 3-1, avg CLV +0.5, 4 of 4 beat the close**
 
-| Bucket | W-L-P |
-|---|---|
-| Agrees (plays) | 2-5 |
-| Against (passes) | 0-2 |
-| Flat | — |
+| Pick | Bucket | Final | CLV | Result |
+|---|---|---|---|---|
+| Stetson +30 | agrees | 64-89 | +0.5 | W |
+| Belmont +1.5 | against | 81-74 | +0.5 | W |
+| Winthrop +22.5 | against | 79-88 | +0.5 | W |
+| Howard +1.5 | flat | 49-78 | +0.5 | L |
 
-| Play | Final | Result |
-|---|---|---|
-| Western Carolina +27.5 | 54-92 | L |
-| Alcorn St. +19.5 | 76-87 | W |
-| Sacramento St. +3.5 | 63-76 | L |
-| Coppin St. +38.5 | 47-89 | L |
-| Alabama St. +36 | 44-88 | L |
-| Western Illinois +33 | 49-76 | W |
-| NC Central +40 | 42-93 | L |
-
-- This was a bad day for the big road dogs. Four of the five 27+ point dogs lost by more than the number, and so did both passes (Alabama A&M lost by 36, UT Arlington by 30).
-- Every Sunday game tipped before the 6:15 PM snapshot, so the 10:45 AM line was also the last one seen. That's why every CLV reads 0.0, and it means CLV says nothing about yesterday.
+- The only play (Stetson) covered. The two passes would have won too: Belmont beat Charleston even with Jack Smiley's status in doubt, and Winthrop lost by 9 at Wyoming.
+- Howard lost by 29 at home, a bad miss for a 1.5-point edge.
+- Every pick gained half a point to the close, but that's half a point on four games.
 
 **Running record (Torvik log)**
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| All | 287-260-8 | +0.31 | 35.4% |
-| Agrees | 61-60-5 | +0.13 | 24.6% |
-| Against | 123-133-2 | +0.24 | 30.1% |
-| Flat | 103-67-1 | +0.55 | 51.5% |
+| All | 290-261-8 | +0.31 | 35.9% |
+| Agrees | 62-60-5 | +0.13 | 25.2% |
+| Against | 125-133-2 | +0.25 | 30.7% |
+| Flat | 103-68-1 | +0.55 | 51.7% |
 
-CLV matters more than W-L at this sample size. "Agrees", the bucket we actually play, is break-even on W-L with barely positive CLV, and it beats the close only a quarter of the time. "Flat" is still the best bucket on both measures. In Hardwood's log, games where both models had the edge are 137-122-4 with +0.41 CLV. The Torvik ×1.2 shadow log is 10-16-1 (−0.04 CLV), which is still too small to read anything into.
+CLV matters more than W-L at this sample size. Nothing has changed here. "Agrees", the bucket we play, is still about break-even with thin CLV. "Flat" is still the best bucket on both measures. In Hardwood's log, picks where both models had the edge are 139-122-4 with +0.41 CLV, and the both-models **flat** subset is 43-16 with +0.78 CLV. That's the strongest number on the page, but it's only 59 picks. The Torvik ×1.2 shadow log is 11-17-1 (0.0 CLV).
 
 ---
 
 ## Today's card
 
+**Tier 1: both models, spread under 25**
+
+| Play | Best price | Tip (ET) | Torvik | Hardwood | Edge | Move |
+|---|---|---|---|---|---|---|
+| **Stony Brook +19.5** at Ohio St. | FanDuel −110 | 6:00 PM | OSU −16.3 | OSU −11.4 | 3.2 | −20.5 → −19.5 |
+| **Mercer +22** at New Mexico | BetRivers +22.5 −115 | 9:00 PM | UNM −16.6 | UNM −16.1 | 5.4 | −23.5 → −22 |
+
+- **Stony Brook +19.5.** Stony Brook is 9-2, has won 8 straight and leads the nation in scoring defense. Ohio State is 6-5, 1-5 against high-majors, and coming off a 3-point loss to Notre Dame in which it shot 2-for-20 from three ([CBS/FLM preview](https://www.cbssports.com/college-basketball/news/ohio-state-looks-to-rebound-against-surging-stony-brook/), [Yardbarker](https://www.yardbarker.com/college_basketball/articles/frustrated_ohio_state_takes_on_streaking_stony_brook/s1_17048_44712773)). The previews mention no injuries for either team. It's a true home game in Columbus. **Caveat:** Torvik's edge is only 3.2, so at +19 it drops under the line, and it's Hardwood that really likes this one. Take it only at +19.5.
+- **Mercer +22.** This is a true home game in the Pit (the "Route 66" night). New Mexico is coming off three close wins: Utah State by 6, New Mexico State by 8 and Saint Mary's in overtime ([Albuquerque Journal](https://www.abqjournal.com/sports/route-66-game-in-the-pit-isnt-time-for-lobos-to-hit-cruise-control-olen-says/3180954)). Covers lists no Lobos injuries ([Covers](https://www.covers.com/sport/basketball/ncaab/teams/main/new-mexico-lobos/injuries)). Mercer is 6-6. Both models make it about 16, so this is the largest two-model edge under 25. Mercer +20 at Arizona St. was our best bet on Dec 8 and lost by 25, so be realistic about how often these lose.
+
+**Tier 2: both models, 30-point road dogs (small or skip)**
+
+| Play | Best price | Tip (ET) | Torvik | Hardwood | Edge | Move |
+|---|---|---|---|---|---|---|
+| Campbell +31.5 at Duke | FanDuel −104 | 7:00 PM | DUKE −26.0 | DUKE −23.6 | 5.5 | −35.5 → −31.5 |
+| NC Central +30.5 at High Point | DraftKings +31.5 −115 | 7:00 PM | HP −26.6 | HP −25.6 | 3.9 | −31.5 → −30.5 |
+| Incarnate Word +34.5 at Texas Tech | FanDuel −102 | 7:30 PM | TTU −28.4 | TTU −28.4 | 6.1 | −35.5 → −34.5 |
+| Weber St. +34 at BYU | BetOnline +35 −112 | 9:00 PM | BYU −29.7 | BYU −30.0 | 4.3 | −34.5 → −34 |
+
+- **Campbell–Duke moved 4 points**, the biggest move on the card. I looked for news and didn't find any. Duke's game notes and the previews list no absences, Duke is 8-2 on a five-game win streak, and Campbell (5-6) won at Kansas State in November ([GoDuke notes](https://goduke.com/news/2026/12/14/mens-basketball-no-6-duke-opens-two-game-homestand-against-campbell), [FLM preview](https://fieldlevelmedia.com/ncaab/plan-coming-together-for-no-6-duke-with-campbell-up-next/), [ClutchPoints](https://clutchpoints.com/betting/campbell-vs-duke-prediction-odds-pick-2026-ncaa-basketball-dec-15)). It looks like the market correcting an inflated opener, but an unexplained 4-point move is still a yellow flag. Most of the value was at the opener.
+- **NC Central** lost 93-42 at Iowa State on Sunday as a +40 play (one of our losses that day). Now it's on the road again two days later.
+- **Incarnate Word** is 1-10 and 0-9 on the road ([Yahoo/FLM](https://sports.yahoo.com/mens-college-basketball/articles/incarnate-word-visits-no-17-092254793.html)). Texas Tech is 6-0 at home. No injuries are mentioned.
+- **Weber St.** has won two straight, including over Washington State. BYU is 9-2 and blew out Cal State Fullerton 98-57 on Saturday ([SportsNewsReport](https://sportsnewsreport.com/stories/byu-hosts-weber-state-in-final-home-game-before-big-12-play-mxoaf0o1-x3v9)).
+- These qualify by the rules, but 27+ point dogs have burned us repeatedly (1-4 on Dec 13). Use the smallest stakes, or pass.
+
+**Tier 3: Torvik only (Hardwood edge under 3)**
+
 | Play | Best price | Tip (ET) | Torvik | Hardwood | Edge |
 |---|---|---|---|---|---|
-| **Stetson +30.5** at Cincinnati | BetRivers −110 | 7:00 PM | UC −24.2 | UC −26.6 | 5.8 |
+| Drexel +20 at Pittsburgh | BetRivers +20.5 −107 | 7:00 PM | PITT −16.3 | PITT −18.0 | 3.7 |
+| Youngstown St. +27 at Ole Miss | FanDuel +27.5 −105 | 7:00 PM | MISS −23.6 | MISS −24.7 | 3.4 |
+| Jackson St. +23.5 at Tulsa | BetRivers +24.5 −120 | 8:00 PM | TLSA −16.8 | TLSA −20.6 | 6.7 |
+| Gardner-Webb +28 at Wake Forest | DraftKings +29.5 −106 | 9:00 PM | WAKE −24.6 | WAKE −25.2 | 3.4 |
 
-- **Stetson +30.5 at Cincinnati.** This is a true home game at Fifth Third Arena on ESPN+ ([UC preview](https://gobearcats.com/news/2026/12/11/cincinnati-looks-to-stay-hot-against-stetson-monday-night), [Stetson preview](https://gohatters.com/news/2026/12/12/mens-basketball-hatters-continue-road-swing-with-monday-night-matchup-at-cincinnati.aspx)), so the 3-point home edge stays in. The line opened UC −30.5 and is now −30 at the median.
-- **Case for it:** both models land in the mid-20s. Cincinnati (9-1) has gone under in 7 of 10 games and plays a modest pace, and the projected 66-67 possessions keep the game shorter. Covers' injury report lists nobody for either team ([Covers injuries](https://www.covers.com/sport/basketball/ncaab/injuries)). The Covers matchup preview says Cincinnati will be without Jayden Hastings (shoulder) and that Akai Fleming could return, but the injury table doesn't confirm either ([Covers matchup](https://www.covers.com/sport/basketball/ncaab/matchup/390573)).
-- **Case against:** Stetson (Torvik #283, Hardwood #329) is 0-7 against D1 teams, all on the road. It lost by 13, 26, 38, 13, 14, 33 and 41, and the last two (South Florida by 33, Miami by 41) were its worst. Its three wins came against non-D1 teams. Cincinnati has beaten its weak home opponents by 17 to 37. Hardwood (UC −26.6) gives this game less room than Torvik does. After yesterday's 27+ point dogs went 1-4, this is the kind of number that has burned us.
-- **Verdict:** it qualifies by the rules and it's the only play, but this is low confidence. If you play it, use the smallest stake, and only at +30.5. At +30 the edge is still there, but it's thin with Hardwood at −26.6.
+- **Youngstown St.:** the 1.5-point move toward the Penguins has some news behind it. Ole Miss forward Roman Siulepa (lower leg) has missed two straight games ([Predictem](https://www.predictem.com/college-basketball/youngstown-state-at-ole-miss-pick-college-basketball-best-bet/)), so part of the move is probably that and not the market agreeing with us.
+- **Drexel:** Covers lists no injuries for either team. Pitt is 10-1 and 9-2 against the spread ([Covers](https://www.covers.com/sport/basketball/ncaab/matchup/384349)).
+- **Jackson St.** and **Gardner-Webb:** I found no injury news. Hardwood is close to the market on both.
 
 ---
 
@@ -63,24 +84,31 @@ CLV matters more than W-L at this sample size. "Agrees", the bucket we actually 
 
 | Pick | Line | Torvik | Hardwood | Market | Why pass |
 |---|---|---|---|---|---|
-| Belmont +1.5 vs Charleston | +1.5 (FanDuel −115) | BEL −4.3 | BEL −3.4 | against (2.2 toward CofC) | Injury news |
-| Winthrop +22.5 at Wyoming | +22.5 (BetOnline −110) | WYO −19.0 | WYO −24.2 | against (1.8 toward WYO) | Market against; Hardwood on the other side |
-| Howard +1.5 vs Towson | +1.5 (Bovada −115) | HOW −1.9 | TOW −0.4 | flat | No market confirmation; Torvik only |
+| Middle Tennessee +22.5 vs Auburn (Huntsville) | BetRivers +23.5 −117 | AUB −15.3 | AUB −18.0 | flat | No confirmation |
+| Morgan St. +31.5 at Maryland | FanDuel −104 | MD −27.6 | MD −25.1 | flat | No confirmation |
+| Cal Poly +17 at Colorado | Bovada −110 | CU −13.1 | CU −14.4 | flat | Torvik only |
+| Austin Peay +14.5 at Seattle | BetMGM −115 | SEA −11.1 | SEA −15.2 | flat | Hardwood other side |
+| Delaware St. +42 at UConn | BetOnline +42.5 −105 | UC −28.5 | UC −27.7 | against | Market against |
+| Florida A&M +40 at Saint Louis | DraftKings +40.5 −115 | SLU −31.2 | SLU −35.1 | against | Market against |
+| Central Conn. +28.5 at VCU | DraftKings +29.5 −115 | VCU −22.3 | VCU −22.1 | against | Market against |
+| Evansville +4 vs Drake | Pinnacle −114 | EVAN +0.5 | EVAN −4.4 | against | Market against |
+| Milwaukee +4.5 at Little Rock | DraftKings −108 | LR −1.4 | LR −1.4 | against | Market against |
+| South Carolina −3 vs Clemson | BetRivers −2.5 −112 | SC −6.1 | SC −8.3 | against | Market against |
 
-- **Belmont–Charleston:** this is the move that has news behind it. The line opened Belmont −0.75 and flipped to Charleston −1.5 after Belmont's leading scorer Jack Smiley (about 18 ppg) was seen in a walking boot. He's questionable and has missed the last two games, which Belmont won anyway ([Predictem](https://www.predictem.com/college-basketball/charleston-at-belmont-picks-prediction-dec-14/)). Both models still like Belmont, but the ratings don't account for Smiley being out. Pass.
-- **Winthrop +22.5:** Torvik has the edge, but Hardwood has Wyoming −24.2 and the market is moving toward Wyoming. Covers lists no injuries for either team. Pass.
-- **Howard +1.5:** Torvik edge 3.4 on a flat line, and Hardwood has Towson by a hair. Covers lists no injuries. This is a flat-bucket pick, the log's best bucket over time, but it isn't a play under the rules.
+- **Middle Tennessee and Morgan St.** are both-models flat picks, the small bucket that has done best (43-16 in Hardwood's log). They aren't plays under the rules, but they're worth watching. Middle Tennessee–Auburn is at Propst Arena in Huntsville, and ESPN already flags it as neutral, so the model has no home edge in it.
+- **Delaware St. +42 and Florida A&M +40** have the biggest raw edges on the board (13.5 and 8.8). That's the model underrating gaps between top teams and the very bottom of D1, a known Torvik pattern. Pass.
 
-**Missed by the name match (not logged):** Northern Colorado +21.5 at Stanford, 10:00 PM ET. The unmatched name meant no projection and no pick. With the fresh ratings, Torvik has Stanford −14.7 (edge 6.8), and a hand calculation from Hardwood's ratings gives about Stanford −18 (edge about 3). The line has moved a point toward Northern Colorado since open (−22.5 → −21.5), and Covers lists no injuries for either team ([Covers injuries](https://www.covers.com/sport/basketball/ncaab/injuries)). With the name matched, this would have been an "agrees" play with both models on board, and a smaller spread than Stetson. Since it isn't logged, it doesn't count on the card or in the ledger; it's here for information only. Best available: +21.5 at FanDuel −105.
-
-**Other line moves:** Arizona St. at Oregon St. moved 3 points (OSU +1.5 → −1.5) toward 11-0 Oregon State ([OSU preview](https://osubeavers.com/news/2026/12/12/mens-basketball-beavers-to-host-sun-devils-in-monday-tilt)). Covers lists no injuries for either team, and Torvik makes it OSU −1.2, so there's no pick. Hardwood logged Oregon St. −1.5 (it has OSU −5.7).
+**Missed by the name match (not logged):** Mississippi Valley St. at Mississippi St. (7:30 PM). A hand projection from today's Torvik gives MSU −22.1 against a market of −32 (edge about 10), with a half-point move toward MVSU. That would have been an "agrees" pick, but it's a 32-point road dog at the bottom of D1, the exact profile above. It's here for information only. Mount St. Mary's at Creighton projects Creighton −28.6 against −31, which is under 3, so no pick.
 
 ---
 
 ## Notes
 
-- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/49325981050) at 10:46 AM ET. Lines are OK (11 games, 288 Odds API credits left). A second picks run [started a minute later](https://github.com/zcathey/MLB-totals/actions/runs/49326173406), but not from this task. It only refreshed closers: same four picks, same prices.
-- **Ratings refresh:** the picks run used Torvik from Dec 12 (about 49 hours old). Zach uploaded a fresh CSV at 11:00 AM ET, about 15 minutes after picks were logged, so the logged picks stand as they are. I re-projected every game locally with the new ratings and nothing moved more than 0.6 points except McNeese–Santa Clara (2.2, not a pick either way). Stetson is UC −24.3 (edge 5.7), Belmont edge 5.9, Howard 3.2. Winthrop drops to 2.9, under the 3-point line, but it was a pass anyway. The page will show the new projections after the 6:15 PM run.
-- **Unmatched team:** `N Colorado Bears` (Northern Colorado at Stanford, so no projection). Suggested alias for `ALIASES` in `generate_cbb.py`: `'n colorado bears': 'Northern Colorado', 'n colorado': 'Northern Colorado'`. This one matters today: see "Missed by the name match" above.
-- **Neutral sites:** the only neutral game is McNeese St.–Santa Clara at Lee's Family Forum in Henderson, NV, which ESPN already flags. That game isn't a pick. Stetson at Cincinnati is confirmed as a true home game. No changes to `neutral.json`.
-- **Totals (tracking only):** Denver at Utah Tech is the one big gap. The market is 145.5, Torvik is 137.8 and Hardwood is 141.4, and neither team has a tempo flag (both project about 65-66 possessions). Both models lean under, but it's not a pick.
+- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/49580250910) at 10:46 AM ET. Lines are OK (35 games, 270 Odds API credits left).
+- **Ratings:** Torvik was downloaded by the 7:45 AM open run (`torvik_meta`: fetched 12:46 UTC, via Actions), so it's about 3 hours old. No manual upload was needed today.
+- **Unmatched teams:** suggested additions to `ALIASES` in `generate_cbb.py`:
+  - `'miss valley st delta devils': 'Mississippi Valley St.'`, `'miss valley st': 'Mississippi Valley St.'`
+  - `"mt. st. mary's mountaineers": "Mount St. Mary's"`, `"mt. st. mary's": "Mount St. Mary's"`
+  - Yesterday's `N Colorado` alias suggestion doesn't appear to be in the script yet either.
+- **Neutral sites:** the only neutral game is Middle Tennessee–Auburn (Huntsville), which ESPN already flags. Duke, Ohio St., New Mexico, Pitt, Ole Miss, Texas Tech and BYU are confirmed true home games. Clemson–South Carolina is at South Carolina. No changes to `neutral.json`.
+- **Totals (tracking only):** Pacific at New Mexico St. has the biggest gap where the two models agree: the market is 137.5, Torvik is 130.8 and Hardwood is 132.8, with no tempo flag. Both lean under. The spread also flipped 2.5 points toward New Mexico St. (NMSU +1.5 → −1). It's not a pick. Siena–Monmouth has a tempo-outlier flag (Siena about 78 possessions), so ignore its totals.
