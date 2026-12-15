@@ -22538,7 +22538,9 @@
   "neutral": false,
   "logged": "2026-12-15T15:46:21.845692+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -19.5,
+  "clv": 0.0
  },
  {
   "event_id": "41a5a40dbc80656465c70ad23911616b",

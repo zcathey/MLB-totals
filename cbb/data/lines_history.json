@@ -14556,5 +14556,41 @@
   "hardwood_live": 0.4,
   "torvik_total": 133.9,
   "hardwood_total_live": 132.4
+ },
+ "abcca95d872c1534c7ab3c6b1812e3f3": {
+  "date": "2026-12-15",
+  "away": "Siena",
+  "home": "Monmouth",
+  "neutral": false,
+  "close": 6.5,
+  "total": 169.5,
+  "torvik": 4.5,
+  "hardwood_live": 6.9,
+  "torvik_total": 169.4,
+  "hardwood_total_live": 164.7
+ },
+ "bda83b012e7b6af545ec102ff85c127b": {
+  "date": "2026-12-15",
+  "away": "North Alabama",
+  "home": "Morehead St.",
+  "neutral": false,
+  "close": -1.0,
+  "total": 151.0,
+  "torvik": -1.2,
+  "hardwood_live": 1.5,
+  "torvik_total": 153.1,
+  "hardwood_total_live": 157.2
+ },
+ "8a40d0329e1294fd429bb8fb430c9979": {
+  "date": "2026-12-15",
+  "away": "Stony Brook",
+  "home": "Ohio St.",
+  "neutral": false,
+  "close": -19.5,
+  "total": 143.0,
+  "torvik": -16.3,
+  "hardwood_live": -11.4,
+  "torvik_total": 139.1,
+  "hardwood_total_live": 140.4
  }
 }
