@@ -209,6 +209,15 @@ def backtest(rows, games, team_names, hfa_pts, threshold, total_threshold=4.0, t
               'unders': sum(x['final_total'] < x['close_total'] for x in tg),
               'avg_close': round(statistics.mean(x['close_total'] for x in tg), 1) if tg else None,
               'avg_final': round(statistics.mean(x['final_total'] for x in tg), 1) if tg else None}
+    # both models lean the same way (each total_threshold+ from the close, same side). Leans are already left out
+    # when the closing spread is total_max_spread+, so this only covers smaller spreads.
+    tb = [x['torvik_tres'] for x in per if x.get('torvik_tres') and x.get('hardwood_tres')
+          and x['torvik_tres'][0] == x['hardwood_tres'][0]]
+    both_tot = {'picks': len(tb), 'w': sum(r[1] == 'W' for r in tb), 'l': sum(r[1] == 'L' for r in tb),
+                'p': sum(r[1] == 'P' for r in tb),
+                'o': [sum(r == 'OW' for r in tb), sum(r == 'OL' for r in tb)],
+                'u': [sum(r == 'UW' for r in tb), sum(r == 'UL' for r in tb)]}
     totals = {'threshold': total_threshold, 'max_spread': total_max_spread,
-              'skipped_big_spread': sum(1 for x in tg if x.get('big_spread')), 'hardwood': tsumm('hardwood'), 'torvik': tsumm('torvik'), 'market': market}
+              'skipped_big_spread': sum(1 for x in tg if x.get('big_spread')), 'hardwood': tsumm('hardwood'), 'torvik': tsumm('torvik'),
+              'both': both_tot, 'market': market}
     return {'hardwood': summ('hardwood'), 'torvik': summ('torvik'), 'both_agree': agree, 'totals': totals}, per

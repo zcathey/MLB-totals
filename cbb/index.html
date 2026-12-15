@@ -247,7 +247,10 @@ function renderTotalsLog(){
   const T=((D.backtest||{}).summary||{}).totals||{};
   const box=(t,r)=>{if(!r||!r.games)return `<div><h3>${t}</h3><div class="big">—</div><div class="sub">no graded leans yet</div></div>`;
     return `<div><h3>${t}</h3><div class="big">${r.w}-${r.l}${r.p?'-'+r.p:''}</div><div class="sub">overs ${r.o[0]}-${r.o[1]} · unders ${r.u[0]}-${r.u[1]} · avg miss ${r.mae} (close ${r.close_mae_same_games})</div></div>`;};
-  $('#totRec').innerHTML=box('TORVIK TOTALS',T.torvik)+box('HARDWOOD TOTALS',T.hardwood);
+  const B=T.both;
+  const bothBox=!B||!B.picks?`<div><h3>BOTH AGREE</h3><div class="big">—</div><div class="sub">no graded leans yet</div></div>`
+    :`<div><h3>BOTH AGREE</h3><div class="big">${B.w}-${B.l}${B.p?'-'+B.p:''}</div><div class="sub">overs ${B.o[0]}-${B.o[1]} · unders ${B.u[0]}-${B.u[1]} · Torvik and Hardwood both ${T.threshold}+ on the same side${T.max_spread!=null?`, spread under ${T.max_spread}`:''}</div></div>`;
+  $('#totRec').innerHTML=box('TORVIK TOTALS',T.torvik)+box('HARDWOOD TOTALS',T.hardwood)+bothBox;
   // pending: games not yet started where either model is th+ from the market total
   const lean=(m,mk)=>m==null||mk==null||Math.abs(m-mk)<th?'':(m>mk?' O':' U');
   const maxSp=(D.settings||{}).total_max_spread;
