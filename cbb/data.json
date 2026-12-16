@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:46:28.113350+00:00",
+ "generated_at": "2026-12-16T15:47:21.407617+00:00",
  "mode": "picks",
  "ratings": {
   "status": "fresh",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 44,
-  "credits_remaining": "252"
+  "credits_remaining": "248"
  },
  "settings": {
   "hfa": 3.0,
@@ -597,9 +597,9 @@
     "book": "BetRivers"
    },
    "best_away": {
-    "pt": 4.0,
-    "px": -109,
-    "book": "Pinnacle"
+    "pt": 4.5,
+    "px": -110,
+    "book": "ESPN BET"
    },
    "open_spread": -5.25,
    "open_total": 156.25,
@@ -2019,9 +2019,9 @@
    "mkt_total": 147.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -29.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -29.5,
+    "px": -105,
+    "book": "ESPN BET"
    },
    "best_away": {
     "pt": 30.5,
