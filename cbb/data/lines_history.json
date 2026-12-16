@@ -14952,5 +14952,29 @@
   "hardwood_live": -15.2,
   "torvik_total": 141.0,
   "hardwood_total_live": 142.3
+ },
+ "0d39c8a6c2d8f2be3fa8d9c036291135": {
+  "date": "2026-12-16",
+  "away": "Norfolk St.",
+  "home": "Columbia",
+  "neutral": false,
+  "close": -10.5,
+  "total": 143.5,
+  "torvik": -13.8,
+  "hardwood_live": -17.5,
+  "torvik_total": 143.4,
+  "hardwood_total_live": 143.5
+ },
+ "0b210170c11ad79abd878cc29b80a54c": {
+  "date": "2026-12-16",
+  "away": "West Georgia",
+  "home": "Georgia",
+  "neutral": false,
+  "close": -30.0,
+  "total": 161.5,
+  "torvik": -26.1,
+  "hardwood_live": -24.5,
+  "torvik_total": 158.4,
+  "hardwood_total_live": 156.5
  }
 }

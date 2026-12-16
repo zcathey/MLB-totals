@@ -18696,7 +18696,9 @@
   "neutral": false,
   "logged": "2026-12-16T15:46:28.113350+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -10.5,
+  "clv": 0.0
  },
  {
   "event_id": "0b210170c11ad79abd878cc29b80a54c",
@@ -18721,7 +18723,9 @@
   "neutral": false,
   "logged": "2026-12-16T15:46:28.113350+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": -30.0,
+  "clv": 0.0
  },
  {
   "event_id": "bd4a008c93901f59cd2d1bcd340a0548",
