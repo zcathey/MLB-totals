@@ -15480,5 +15480,17 @@
   "hardwood_live": -24.1,
   "torvik_total": 156.4,
   "hardwood_total_live": 158.6
+ },
+ "db43c8c03694fbf0c7db046dec911fd9": {
+  "date": "2026-12-17",
+  "away": "Illinois St.",
+  "home": "Murray St.",
+  "neutral": false,
+  "close": -9.0,
+  "total": 153.0,
+  "torvik": -8.0,
+  "hardwood_live": -10.3,
+  "torvik_total": 151.1,
+  "hardwood_total_live": 153.2
  }
 }
