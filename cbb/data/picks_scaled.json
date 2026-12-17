@@ -1678,5 +1678,59 @@
   "final_src": "espn",
   "close": -11.5,
   "clv": 0.0
+ },
+ {
+  "event_id": "c937745da5a3c509c6d75c6ce89e129f",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T02:00:00Z",
+  "away": "Bethune Cookman",
+  "home": "Iowa",
+  "side": "away",
+  "pick": "Bethune Cookman +25.5",
+  "line": -25.5,
+  "model_spread": -18.5,
+  "edge": 7.0,
+  "market": "agrees",
+  "move_at_pick": 1.5,
+  "best": {
+   "pt": 25.5,
+   "px": -114,
+   "book": "BetRivers"
+  },
+  "torvik_spread": -15.9,
+  "scale": 1.2,
+  "torvik_pick": true,
+  "dog": true,
+  "neutral": false,
+  "logged": "2026-12-17T15:46:20.566396+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
+ },
+ {
+  "event_id": "36a4c02c3755ecee271b6cafce6ec777",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T02:00:00Z",
+  "away": "Jackson St.",
+  "home": "Oklahoma",
+  "side": "away",
+  "pick": "Jackson St. +26.5",
+  "line": -26.5,
+  "model_spread": -21.1,
+  "edge": 5.4,
+  "market": "agrees",
+  "move_at_pick": 1.0,
+  "best": {
+   "pt": 26.5,
+   "px": -108,
+   "book": "Pinnacle"
+  },
+  "torvik_spread": -18.1,
+  "scale": 1.2,
+  "torvik_pick": true,
+  "dog": true,
+  "neutral": false,
+  "logged": "2026-12-17T15:46:20.566396+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]
