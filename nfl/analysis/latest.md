@@ -1,30 +1,18 @@
-# Week 14 — Monday, Dec 14
+# Week 15 — Thursday, Dec 17
 
-**No play tonight.** Steelers at Jaguars has model edges on Pittsburgh +6 (3.0) and the over 37.5 (6.1). But the game is QB-flagged, because Rudolph has started only 2 of the 12 games behind Pittsburgh's rating. Flagged games are never plays. Even without the flag, the over would be a pass. The total is down 3 from the open, and the reason is thunderstorms in the forecast.
+**No play tonight.** 49ers at Chargers has no model edge. The model makes it SF −11.6 and 50.4. The market is SF −10 and 51. That's 1.6 points on the spread and 0.6 on the total, both below the thresholds. The spread has also come down 1.5 since Tuesday, away from the model's side.
 
-Data: the last NFL data was a "late" run at 6:00 AM ET. I started a picks run at 5:17 PM ET, and it finished in under a minute. Lines OK (17 events, 8 books on this game, 280 credits left). Written about 5:45 PM ET, before inactives (about 6:45 PM).
+Data: today's 8 AM picks run fired at 1:17 PM ET, 5 hours late. It was 4 hours old when this run started, so I started a picks run at 5:17 PM ET. It finished in under a minute. Lines OK (32 events, 8 books on this game, 226 credits left). Written about 5:30 PM ET, before inactives (about 6:45 PM).
 
 ---
 
-## Results since Sunday's write-up
+## Results since Monday's write-up
 
-| Pick | Call | Market | Result | CLV* |
-|---|---|---|---|---|
-| Over 48.5, KC–CIN | play | agrees | W (50) | +1.0 |
-| Lions −10 | lean | agrees | L (DET 31, TEN 24) | −0.5 |
-| Chiefs −2.5 | pass | flat | L (CIN 30, KC 20) | 0.0 |
-| Jets +3 | pass | flat | W (DEN 24, NYJ 22) | 0.0 |
-| Commanders +3 | pass | flat | W (WAS 22, HOU 19, OT) | 0.0 |
-| Packers +2.5 | pass | flat | L (BUF 40, GB 37) | 0.0 |
-| Under 43, DEN–NYJ | pass | against | L (46) | −0.5 |
-| Over 46.5, LA–SF | pass | against | L (39) | 0.0 |
-| Under 50.5, BUF–GB | pass | against | L (77) | −1.0 |
+No logged picks. Monday's Steelers–Jaguars game was QB-flagged, so nothing was logged.
 
-*Against nflverse's close. The page shows 0.0 on all but BUF–GB, because none of Sunday's late runs fired before kickoff. Its "close" is my 8:42 AM line.
+For the record, the flag kept us off two losers. Jacksonville won 27-9 ([nflverse](https://github.com/nflverse/nfldata)). The model's Pittsburgh +6 lost, and so did its over 37.5 (36 points). The total fell 3 points before kickoff, and the market was right about the weather and Rudolph.
 
-Logged picks went 3-6. The card went 1-1. The over in Cincinnati won with a point to spare and beat the close by a full point (49.5). That's the best CLV of any logged pick so far. The rain didn't stop either offense. Detroit won by 7 and didn't cover, so the lean lost at 9.5 or 10. All three "against" totals lost, and the market was right on each. The flat spreads split 2-2.
-
-## Running record (logged picks)
+## Running record (logged picks, unchanged)
 
 | | W-L | CLV (nflverse close) |
 |---|---|---|
@@ -34,57 +22,51 @@ Logged picks went 3-6. The card went 1-1. The over in Cincinnati won with a poin
 | Against | 6-7 (3-1 spreads, 3-6 totals) | — |
 | Flat | 8-5 (7-4 spreads, 1-1 totals) | — |
 
-Thirty-two graded picks, 16-16, and CLV is still about zero. The page shows −0.05 (spreads) and 0.00 (totals) from its own snapshots.
-
-I recomputed CLV for every pick against nflverse's closes. Totals come out at −0.04, not the +0.11 in earlier write-ups. JAX–CHI over 43 closed at 42.5. That's −0.5 for the over, and I'd counted it as +0.5.
-
-The "agrees" totals are 2-0. The "agrees" spreads are 0-4. "Against" totals, the market fading the model, are 3-6. That's a small sample, but it's the pattern the framework assumes: don't fight the move.
+That's 16-16 across 32 picks, and CLV is still about zero. The page shows −0.05 (spreads) and −0.04 (totals) from its own snapshots.
 
 ## Backtest (Weeks 4–14, closing lines)
 
 | | ATS | O/U |
 |---|---|---|
-| All edges | 51-43-3 (54%) | 39-34 (53%) |
+| All edges | 51-43-3 (54%) | 39-35 (53%) |
 | Clean (no QB flag) | 27-23-3 (54%) | 24-22 (52%) |
-| QB-flagged | 24-20 (55%) | 15-12 (56%) |
+| QB-flagged | 24-20 (55%) | 15-13 (54%) |
 
-Sunday added 3-3 ATS and 1-3 O/U on clean edges, and 2-1 ATS and 3-1 O/U on flagged ones. Flagged edges are now slightly ahead of clean ones in both markets. The flag still isn't showing value in the backtest. It stays for the reason it was built: the rating describes a different team. Tonight is a clear example.
+Monday added one flagged O/U loss, the PIT–JAX over. The ATS side wasn't an edge at the 5.5 close. Flagged and clean edges are now level in O/U and about level in ATS. The flag still isn't costing or saving anything in the backtest.
 
 ---
 
-## Steelers at Jaguars, 8:15 PM ET (EverBank Stadium, outdoors) — QB-flagged, no play
+## 49ers at Chargers, 8:15 PM ET (SoFi Stadium, roofed) — no edge
 
 | | Model | Market (page open) | Edge | Move |
 |---|---|---|---|---|
-| Spread | JAX −3.0 | JAX −6 (−6.5) | 3.0 toward PIT | 0.5 toward PIT |
-| Total | 43.6 | 37.5 (40.5) | 6.1 over | 3 down |
+| Spread | SF −11.6 | SF −10 (−11.5) | 1.6 toward SF | 1.5 toward LAC |
+| Total | 50.4 | 51 (50.5) | 0.6 under | 0.5 up |
 
-**Why it's flagged.** The Steelers made Aaron Rodgers inactive for the Black Friday game against Denver and started Mason Rudolph ([NBC Chicago, Nov 25](https://www.nbcchicago.com/news/sports/nfl/steelers-bench-aaron-rodgers-mason-rudolph-broncos/)). Rudolph is first on this week's depth chart, ahead of Will Howard and Drew Allar ([Steelers Now, Dec 14](https://steelersnow.com/steelers-at-jacksonville-jaguars-gameday-injury-updates-depth-charts-tv-info-betting-lines-more/)). Pittsburgh's rating is built mostly on Rodgers's games.
+SF is 12-1 and first in the model, with the top offense by adjusted yards per play. LAC is 2-11 and 23rd. Purdy has started 12 of 13 for SF and Herbert 12 of 13 for LAC. Neither game is QB-flagged.
 
-**Spread.** The feed has Pittsburgh +6 now. FanDuel and nflverse have +5.5. TheSpread had it opening at −6.5 and touching −7 Wednesday, with 56–59% of spread bets on Jacksonville ([TheSpread, Dec 13](https://www.thespread.com/nfl-articles/nfl-week-14-line-movement-december-13-2026/)). The feed tags it "agrees," but it's a half point. At +5.5, the edge is 2.5, below the threshold.
+**Line movement.** The page first saw this game Tuesday morning at −11.5 and 50.5. Outside sources have the original open at SF −12.5 and 47.5 ([TheSpread, Dec 16](https://www.thespread.com/nfl-articles/49ers-vs-chargers-odds-preview-prediction-december-17-2026/); [SI, Dec 17](https://www.si.com/betting/49ers-vs-chargers-score-prediction-for-nfl-week-15-can-sf-cover-big-spread-2026)). So the spread is down about 2.5 overall, and the total is up about 3.5. I couldn't find injury news behind either move. Both sources tie them to the Chargers' 41-18 win over the Raiders. That was the first game with Shane Day calling plays ([TheSpread](https://www.thespread.com/nfl-articles/49ers-vs-chargers-odds-preview-prediction-december-17-2026/); [SI, Dec 15](https://www.si.com/betting/49ers-vs-chargers-odds-shift-towards-los-angeles-ahead-of-thursday-night-football-in-week-15)). TheSpread reports 83% of spread tickets on SF while the number fell, which looks like bigger money on LA. Sportsbettingdime has the over at 70% of bets and 81% of money ([SBD, Dec 17](https://www.sportsbettingdime.com/news/nfl/49ers-vs-chargers-public-betting-splits-sharp-money-trends/)).
 
-**Total.** The total fell from 40.5 to 37.5, and the news behind it is weather. TheSpread notes the NWS forecast of showers and thunderstorms at kickoff. DraftKings Network has a 100% chance of rain at kickoff and storms throughout, with lightning-delay risk, SW wind 9–10 mph and 66–68°F ([DK Network, Dec 14](https://dknetwork.draftkings.com/2026/12/14/steelers-vs-jaguars-weather-forecast-mnf/)). Yahoo also mentions heavier gusts in passing showers ([Yahoo, Dec 14](https://sports.yahoo.com/fantasy/articles/updated-monday-night-football-weather-110447193.html)). The model knows nothing about weather or Rudolph. The market moving 3 points against it is the reason to pass, flag aside. Two weeks ago, the storm-driven total drops split. Chicago's held, and Nashville's went too far.
+The model has the total at 50.4, right where the market moved to. The extra points have already come out of the spread. One good game against Las Vegas moves the model's LAC rating only a little. If you think the Day change is real, the market has priced it.
 
-**Injuries** (final reports):
-- **Steelers out:** CB Brandin Echols (quad), OLB Jack Sawyer (knee), CB Donte Kent (knee, PUP).
-- **Steelers questionable:** RB Rico Dowdle (concussion; he missed Saturday with an illness).
-- **Steelers, no designation:** T.J. Watt, Cam Heyward and Jalen Ramsey (rest), and TEs Darnell Washington and Robert Tonyan ([Yahoo/Still Curtain, Dec 12](https://sports.yahoo.com/nfl/articles/steelers-final-injury-report-3-204419217.html)).
-- **Jaguars out:** WR Parker Washington (shoulder).
-- **Jaguars questionable:** RB Bhayshul Tuten (foot/ankle).
-- **Jaguars, no designation:** WR Jakobi Meyers (ankle), LT Cole Van Lanen (knee) and LB Dennis Gardeck. TE Brenton Strange and OL Wyatt Milum cleared concussion protocol ([Jaguars.com, Dec 12](https://www.jaguars.com/news/jaguars-saturday-washington-ruled-out)).
-- Trevor Lawrence isn't on the report.
+**Injuries** (final reports, [49ersWebzone, Dec 16](https://www.49erswebzone.com/articles/206241-chargers-injury-report-deommodore-thursday/); [SBD, Dec 17](https://www.sportsbettingdime.com/news/nfl/final-49ers-vs-chargers-injury-reports-updates-on-deebo-evans-greenlaw-tre-harris-derwin-james/)):
+- **49ers out:** CB Deommodore Lenoir (knee).
+- **49ers questionable:** WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), LB Dre Greenlaw (neck), G Dominick Puni (knee). Rapoport expects Evans and Samuel to play ([49ersWebzone, Dec 17](https://www.49erswebzone.com/articles/206273-chargers-rapoport-shares-encouraging-samuel/)).
+- **Chargers out:** LB Daiyan Henley (knee), RB Kimani Vidal (knee).
+- **Chargers questionable:** T Travis Burke (shoulder; full practice), WR Tre' Harris (back; no practice), S Derwin James (hamstring).
+- Purdy and Herbert aren't on either report ([TheSpread](https://www.thespread.com/nfl-articles/49ers-vs-chargers-odds-preview-prediction-december-17-2026/)).
 
-Pittsburgh's secondary is down two corners. That's the main matchup note, and it doesn't change anything here.
+**Weather.** Not a factor. SoFi is roofed.
 
-**Best numbers** (feed): PIT +6 (−110, BetRivers), JAX −5.5 (−110, ESPN BET), over or under 37.5 (−106, Pinnacle). If you want Pittsburgh anyway, +6 at BetRivers is half a point better than FanDuel.
+**Best numbers** (feed): SF −10 (+101, Pinnacle), LAC +10.5 (−120, FanDuel), over 50.5 (−114, DraftKings), under 51.5 (−120, ESPN BET). BetMGM had −9.5 this afternoon ([SBD](https://www.sportsbettingdime.com/news/nfl/final-49ers-vs-chargers-injury-reports-updates-on-deebo-evans-greenlaw-tre-harris-derwin-james/)). If you lean SF anyway, shop for that.
 
 ---
 
 ## Data notes
 
-- **Sunday's late runs didn't fire before kickoff.** The scheduled runs fired at 11:19 PM ET Sunday and 1:40, 3:46 and 6:00 AM ET Monday. So every Sunday page close is my 8:42 AM line, and the page's CLV reads 0.0. The CLV above uses nflverse's closes.
-- **The 8 AM picks run didn't fire today.** The 6:00 AM run was a "late" run. My 5:17 PM dispatch refreshed the lines. Nothing was logged tonight, because the game is flagged.
-- **Tonight's 6:45 PM late run** still needs to fire for PIT–JAX's close.
+- **Monday's 6:45 PM late run never fired.** The next run was Tuesday at 5:42 AM ET. So PIT–JAX's page close is my 5:17 PM Monday line (JAX −6, 37.5), not the nflverse close (−5.5, 37.5). Nothing was logged, so no record is affected.
+- **Today's 8 AM picks run fired at 1:17 PM ET.** I started a second one at 5:17 PM. The spread hadn't moved between the two (10, 51).
+- **Tonight's 7:00 PM late run** still needs to fire for SF–LAC's close. Only the backtest uses it, since nothing was logged.
 - **Totals still have no market tag** in `picks.json`, and `record` has no "flat" bucket. The buckets above are by hand.
-- **Odds API credits are at 280**, down from 312 Sunday morning.
-- **Inactives weren't out** when this was written. Watch Dowdle (PIT) and Tuten (JAX), and the radar for a lightning delay.
+- **Odds API credits are at 226**, down from 280 Monday evening.
+- **Inactives weren't out** when this was written. Watch Evans and Samuel (SF), and Harris and James (LAC).
