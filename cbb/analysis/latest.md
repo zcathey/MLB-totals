@@ -1,52 +1,47 @@
-# CBB — Wednesday, Dec 16, 2026
+# CBB — Thursday, Dec 17, 2026
 
-**Card (5):** Maryland Eastern Shore +27.5, West Georgia +30.5, Texas Southern +30.5, Morehead St. +32.5, LIU +34.5. All five are 27+ point road dogs.
+**Card (3):** Bethune-Cookman +25.5, Coppin St. +21.5, Jackson St. +26.5. It's a light exam-week slate with 14 games, and all three plays are road dogs.
 
-**Best bet: Maryland Eastern Shore +27.5 at Saint Joseph's (FanDuel −110), 7:00 PM ET.** Both models have Saint Joseph's winning by less than the number (Torvik −23.4, Hardwood −21.7), the line has drifted 1.25 points toward UMES with no news behind it, and it's the smallest spread on a card that has nothing under 27. Best-bet record: **13-13-1** ([ledger](best_bets.md)).
+**Best bet: Bethune-Cookman +25.5 at Iowa (BetRivers −114), 9:00 PM ET.** Both models have Iowa winning by about 16-17 (Torvik −15.9, Hardwood −17.1). The line has moved 1.5 points toward B-CU with no injury news behind it, and Iowa plays the slowest pace on the slate (Torvik tempo 61), which limits how big a blowout can get. Best-bet record: **13-14-1** ([ledger](best_bets.md)).
 
-*Every pick is still a paper trade. We're at the mid-December point where Torvik's preseason priors should be mostly gone, but the evidence so far doesn't support betting real money on this card. Every play today is a huge road dog, which is the model's weakest spot. The "agrees" bucket is 23-37-5 in December with about zero CLV (details below). Ratings are fresh: Zach uploaded the Torvik CSV at 8:14 AM ET today.*
+*Every pick is still a paper trade. We're at the mid-December point where Torvik's preseason priors should mostly be gone, but the record doesn't support real money yet: the "agrees" bucket we play is 69-68-5 for the season and 26-39-5 in December, with about zero CLV. Ratings are fresh. The Torvik CSV was refreshed at 10:44 AM ET today.*
 
 ---
 
-## Yesterday (Dec 15)
+## Yesterday (Dec 16)
 
-**Best bet: Stony Brook +19.5 at Ohio St., L** (76-99, closed OSU −19.5). Ohio State won by 23. Best-bet record is now **13-13-1**.
+**Best bet: Maryland Eastern Shore +27.5 at Saint Joseph's, L** (41-77, closed SJU −26.5). Saint Joseph's won by 36. That's the bottom-of-D1 road dog profile losing again (UMES is #365 of 365). Best-bet record is now **13-14-1**.
 
-**Logged picks: 4-16, avg CLV +0.05, 7 of 20 beat the close**
+**Logged picks: 12-5-1, avg CLV +0.08, 4 of 18 beat the close**
 
-| Bucket | W-L | Avg CLV | Beat close |
+| Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| Agrees (played) | 4-6 | −0.10 | 2 of 10 |
-| Against | 0-6 | +0.25 | 4 of 6 |
-| Flat | 0-4 | +0.13 | 1 of 4 |
+| Agrees (played) | 3-2 | +0.40 | 2 of 5 |
+| Against | 6-2-1 | −0.06 | 1 of 9 |
+| Flat | 3-1 | 0.00 | 1 of 4 |
 
 | Play | Final | CLV | Result |
 |---|---|---|---|
-| Stony Brook +19.5 | 76-99 | 0.0 | L |
-| Mercer +22 | 77-92 | 0.0 | W |
-| Campbell +31.5 | 69-80 | 0.0 | W |
-| NC Central +30.5 | 58-86 | +0.5 | W |
-| Incarnate Word +34.5 | 35-79 | −0.5 | L |
-| Weber St. +34 | 57-106 | 0.0 | L |
-| Drexel +20 | 67-93 | −0.5 | L |
-| Youngstown St. +27 | 64-94 | 0.0 | L |
-| Jackson St. +23.5 | 66-86 | +1.0 | W |
-| Gardner-Webb +28 | 61-96 | −1.5 | L |
+| UMES +27.5 | 41-77 | +0.5 | L |
+| West Georgia +30.5 | 71-90 | 0.0 | W |
+| Texas Southern +30.5 | 55-72 | +1.5 | W |
+| Morehead St. +32.5 | 41-82 | 0.0 | L |
+| LIU +34.5 | 57-73 | 0.0 | W |
 
-- By tier: Tier 1 (both models, under 25) went 1-1, Tier 2 (both models, 30-point dogs) went 2-2, and Tier 3 (Torvik only) went 1-3.
-- The passes were worse than the plays: market-against went 0-6 and the flat picks went 0-4. That includes the two both-models flat picks I flagged as worth watching (Middle Tennessee and Morgan St.). It was a bad day for underdogs across the board.
-- CLV was close to zero. The lines barely moved and we lost on the results, which is variance more than a sign the numbers were stale. Still, 4-16 is a real hit.
+- A good night after Tuesday's 4-16. The two plays I flagged as weakest went opposite ways: Morehead (back-to-back) lost by 41, and LIU (Trimble absence) covered easily.
+- Oral Roberts +24.5, the only both-models flat pick, covered (lost 64-79).
+- Of the two two-model "against" edges I passed on, Portland covered and Utah Valley lost by 34.
 
 **Running record (Torvik log)**
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| All | 294-277-8 | +0.30 | 35.9% |
-| Agrees | 66-66-5 | +0.11 | 24.8% |
-| Against | 125-139-2 | +0.25 | 31.5% |
-| Flat | 103-72-1 | +0.54 | 51.1% |
+| All | 306-282-9 | +0.30 | 35.5% |
+| Agrees | 69-68-5 | +0.12 | 25.4% |
+| Against | 131-141-3 | +0.24 | 30.8% |
+| Flat | 106-73-1 | +0.53 | 50.6% |
 
-**Where the "agrees" bucket stands.** It's the bucket we play, and in December it's 23-37-5 with +0.02 CLV. At 25+ points it's 11-18-5. Over the season it's break-even, and its CLV is the worst of the three buckets. "Flat" is still best on both W-L and CLV. In Hardwood's log, the both-models flat subset is 43-18 with +0.76 CLV (61 picks). That's still the best number on the page, even after going 0-2 yesterday. It's worth asking whether the play rule should change, but that's for a larger sample, not a single bad night.
+Flat is still the best bucket on both W-L and CLV. Hardwood's both-models flat subset is 44-18 with +0.74 CLV (62 picks). The bucket we actually play, agrees, has the weakest CLV of the three. That's still the main open question about the play rule.
 
 ---
 
@@ -54,21 +49,17 @@
 
 | Play | Best price | Tip (ET) | Torvik | Hardwood | Edge | Move |
 |---|---|---|---|---|---|---|
-| **UMES +27.5** at Saint Joseph's | FanDuel −110 | 7:00 PM | SJU −23.4 | SJU −21.7 | 3.6 | −28.25 → −27 |
-| West Georgia +30.5 at Georgia | BetMGM −115 | 6:00 PM | UGA −26.1 | UGA −24.5 | 3.9 | −31.5 → −30 |
-| Texas Southern +30.5 at Minnesota | BetRivers −109 | 8:30 PM | MINN −24.3 | MINN −26.8 | 5.7 | −30.5 → −30 |
-| Morehead St. +32.5 at Tennessee | BetOnline −110 | 8:00 PM | TENN −23.8 | TENN −20.8 | 8.2 | −32.5 → −32 |
-| LIU +34.5 at Louisville | ESPN BET −115 | 9:00 PM | LOU −26.1 | LOU −24.5 | 7.9 | −34.5 → −34 |
+| **B-CU +25.5** at Iowa | BetRivers −114 | 9:00 PM | IOWA −15.9 | IOWA −17.1 | 9.6 | −27 → −25.5 |
+| Coppin St. +21.5 at Liberty | ESPN BET −115 | 7:00 PM | LIB −16.3 | LIB −17.5 | 4.7 | −21.5 → −21 |
+| Jackson St. +26.5 at Oklahoma | Pinnacle −108 | 9:00 PM | OU −18.1 | OU −20.3 | 8.4 | −27.5 → −26.5 |
 
-All five have both models past the threshold. All five are confirmed true home games: Hagan Arena, Stegeman Coliseum, Minneapolis, Food City Center and the KFC Yum! Center. None of the moves is bigger than 1.5 points.
+All three have both models past the threshold, and all three are true home games (Carver-Hawkeye, Liberty Arena, Lloyd Noble Center). None of the moves is bigger than 1.5 points.
 
-- **UMES +27.5 (best bet).** UMES is 2-12 and has lost 10 straight on the road ([FOX Philly Gambler](https://foxphlgambler.iheart.com/content/2026-12-16-maryland-eastern-shore-vs-saint-josephs-pa-predictions-dec-16/)). Saint Joseph's is 8-2. The sources mention no injuries for either team, and the game is at Hagan Arena ([SeatGeek](https://seatgeek.com/saint-joseph-s-hawks-mens-basketball-tickets/ncaa-basketball/2026-12-16-7-pm/18532251)). The 132 total is the lowest on the card, and fewer possessions help a big dog. **Caveat:** UMES is #364 of 365 in Torvik, right in the "bottom of D1" profile that has burned us. Torvik's edge is only 3.6, so the pick doesn't survive at +26.5.
-- **West Georgia +30.5.** Georgia is 8-3, beat Alabama A&M by 36 on Saturday and lost to Duke 74-63 on Dec 9. West Georgia is 4-7 and coming off a loss at Vanderbilt ([UGA Athletics](https://georgiadogs.com/news/2026/12/15/mens-basketball-bulldogs-back-in-action-against-west-georgia)). Neither team has listed injuries. Georgia plays fast (the total is 161.5), and more possessions give a blowout more room.
-- **Texas Southern +30.5.** Texas Southern is 1-9 and has lost seven straight. Minnesota is 7-4, has lost four in a row, and is dealing with an illness that has gone through the roster. KSTP says Cade Tyson missed Monday's practice with lingering symptoms ([KSTP](https://kstp.com/minnesota-sports/gophers-looking-to-regroup-after-four-game-skid-as-medved-sees-opportunity-for-growth/), [AP via The Ticket](https://www.theticket.com/2026/12/16/minnesota-seeks-strong-finish-to-2026-as-1-win-texas-southern-visits/)). If Minnesota is short-handed, that helps the dog, but it's not confirmed.
-- **Morehead St. +32.5.** This has the biggest edge on the card (8.2 Torvik, 11.2 Hardwood), but it's a bad spot. Morehead is on the second night of a back-to-back after beating North Alabama on Tuesday ([Predictem](https://www.predictem.com/college-basketball/morehead-state-vs-tennessee-prediction-ncaa-basketball-odds/)). Tennessee has lost three of four and Rick Barnes was publicly unhappy after the Purdue loss ([On3](https://www.on3.com/teams/tennessee-volunteers/news/tennessee-basketball-rick-barnes-struggles-purdue/)). Expect a motivated home team against a tired one. Tennessee has also won 50 straight nonconference home games.
-- **LIU +34.5.** Part of this edge is probably injury, not value. Louisville's Seth Trimble hasn't played since hurting his ankle on Dec 5 ([Big Red Louie](https://bigredlouie.com/pat-kelsey-give-a-honest-seth-trimble-injury-update-after-crushing-kentucky-loss-)), and an AP preview says a court ruling Tuesday went against his bid for eligibility ([AP via Sports Leader](https://www.thesportsleader.com/2026/12/16/louisville-faces-long-island-looks-to-recover-from-recent-setbacks/)). Torvik's season ratings still include him. Louisville has lost three straight, and LIU is 2-10 ([Covers](https://www.covers.com/sport/basketball/ncaab/matchup/391290)). This is the weakest of the five.
+- **Bethune-Cookman +25.5 (best bet).** B-CU is 1-9, but every game has been a road or neutral game against a tough schedule. Their losses at teams near Iowa's level (Torvik #43) were by 13 at San Diego St. (#42), 23 at Creighton (#41) and 18 at Grand Canyon (#63). Only the 28-point loss at Virginia (#7) beat this number. Iowa is 7-4 and getting healthier: 7-3 center Andrew McKeever returned in the 76-49 win over Western Illinois ([Particle](https://particle.news/story/iowa-hosts-bethunecookman-with-mckeever-back)). That favors Iowa and isn't fully in the season ratings, but the line still moved toward B-CU. **Caveat:** B-CU's leading scorer, Daniel Perez-Rouzan (12.1 ppg), has missed the last two games, with no reason given ([AP via WXSM](https://www.640wxsm.com/2026/12/17/iowa-turns-focus-to-offense-in-encounter-vs-bethune-cookman/)). If he's out again, some of the edge is gone. B-CU was also picked to win the SWAC, so some of Torvik's #182 ranking may still be preseason prior. Hardwood uses only this season's games and still has Iowa −17, which helps.
+- **Coppin St. +21.5.** This is the smallest spread on the card. Liberty is 7-4, only 4-4 against D1, and has won six straight at home. Coppin is 3-10, 0-8 on the road, and has lost its road and neutral D1 games by an average of 23.6 ([Predictem](https://www.predictem.com/college-basketball/coppin-state-at-liberty-prediction-odds-dec-17/), [AP via Yahoo](https://sports.yahoo.com/mens-college-basketball/articles/liberty-takes-coppin-state-seeks-092409510.html)). That's worse than this number. Neither preview lists an injury. Liberty's Claussen is out for the season, and that's already in the ratings. Coppin is #355 in Torvik, the bottom-of-D1 profile, and the move is only half a point.
+- **Jackson St. +26.5.** The edge is big (8.4 Torvik, 6.2 Hardwood), but the game log argues against it. Jackson St. has lost five straight by an average of 34.4 and played Tulsa on Tuesday, so this is the second game of an Oklahoma road swing ([AP via Sports Leader](https://www.thesportsleader.com/2026/12/17/xzayvier-brown-oklahoma-take-aim-at-jackson-state/)). Against teams near Oklahoma's level (Torvik #84), they lost by 26 at Memphis (#74), 41 at Mississippi St. (#59) and 20 at Tulsa (#96). Oklahoma's only listed injury, Brennan (out since Nov 15), is already in the ratings ([Covers](https://www.covers.com/sport/basketball/ncaab/injuries)). This is the weakest of the three.
 
-**Honest take:** If you play anything, UMES is the pick. West Georgia and Texas Southern are optional at small stakes. Morehead and LIU each have a specific reason the edge may not be real: the back-to-back and bounce-back spot for Morehead, the Trimble absence for LIU.
+**Honest take:** B-CU is the one I'd stand behind. Its spread is under 30 and its schedule-adjusted results back the model. Coppin and Jackson St. both fit the bottom-of-D1 road dog profile that has cost us all season, so if you play them at all, keep it small.
 
 ---
 
@@ -76,28 +67,20 @@ All five have both models past the threshold. All five are confirmed true home g
 
 | Pick | Line | Torvik | Hardwood | Market | Why pass |
 |---|---|---|---|---|---|
-| Oral Roberts +24.5 at Oklahoma St. | DraftKings −107 | OKST −21.2 | OKST −21.2 | flat | No confirmation (both models) |
-| Jacksonville +23.5 at Florida St. | FanDuel −110 | FSU −18.7 | FSU −21.3 | flat | Torvik only |
-| Memphis +15.5 at Texas | Pinnacle −104 | TEX −12.4 | TEX −14.0 | flat | Torvik only |
-| Alcorn St. +46.5 at Miami FL | BetRivers −109 | MIA −40.6 | MIA −45.1 | flat | Torvik only, 46-point spread |
-| Portland +11.5 at Utah | Bovada −110 | UTAH −6.7 | UTAH −6.0 | against | Market against |
-| Utah Valley +16.5 at Boise St. | BetOnline −107 | BSU −10.3 | BSU −12.9 | against | Market against |
-| Northern Arizona +29 at West Virginia | BetMGM +29.5 −110 | WVU −23.4 | WVU −22.4 | against | Market against |
-| Southern +29 at Oregon | FanDuel +29.5 −112 | ORE −23.2 | ORE −24.1 | against | Market against |
-| Columbia −10.5 vs Norfolk St. | ESPN BET −105 | COL −13.8 | COL −17.5 | against | Market against (moved 2 toward Norfolk St.) |
-| Canisius +32.5 at Syracuse | BetOnline +33 −110 | SYR −27.4 | SYR −30.1 | against | Market against |
-| Alabama St. +4.5 at West Florida | Pinnacle −108 | ALST −0.3 | UWF −7.0 | against | Market against, Hardwood other side |
-| Louisiana Monroe +9.5 at Louisiana | Pinnacle −104 | LA −6.1 | LA −6.8 | against | Market against |
-| Troy +3 vs Louisiana Tech | Pinnacle −104 | TROY −1.6 | LT −1.8 | against | Market against, Torvik only |
+| Grambling St. +35.5 at Duke | FanDuel −110 | DUKE −29.2 | DUKE −27.7 | against | Moved 1 toward Duke, 35-point spread |
 
-- **Oral Roberts +24.5** is today's only both-models flat pick, the bucket that has done best. It isn't a play under the rules, but it's worth watching.
-- **Portland +11.5** and **Utah Valley +16.5** are the two-model edges at reasonable spreads, but the market moved a point against both. Pass.
+**Not logged (flagged):**
+- **Holy Cross +44.5 at Texas A&M (7:00 PM).** Torvik's edge is 8.1, but there's a home tempo flag (A&M 77 possessions), and the line moved 3 points toward A&M (−41.5 → −44.5). I found no injury news to explain the move. It's a pass either way.
+- **Mount St. Mary's at Nebraska (7:00 PM).** Missed by the name match. A hand projection from today's Torvik gives NEB −30.9 against a market of −34.5 (edge 3.6, no line move). That would be a flat Torvik-only pick, so it's not a play. Nebraska has Lanier out and Leonhardt questionable with illness ([Covers](https://www.covers.com/sport/basketball/ncaab/injuries)).
+
+Duke center Patrick Ngongba II is listed questionable with a high ankle sprain ([Covers](https://www.covers.com/sport/basketball/ncaab/injuries)). That doesn't change the Grambling pass.
 
 ---
 
 ## Notes
 
-- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/49837034353) at 10:46 AM ET. Lines are OK (44 games, 252 Odds API credits left).
-- **Ratings:** Torvik CSV uploaded at 13:14 UTC today, so it's fresh. Every team matched, so no alias suggestions today. The Mississippi Valley St. and Mount St. Mary's names that went unmatched yesterday aren't on today's slate, so check the `ALIASES` suggestions from Dec 15 if they haven't been added yet.
-- **Neutral sites:** none today. All five plays are confirmed true home games. No changes to `neutral.json`.
-- **Totals (tracking only):** Akron at Buffalo has an unusually large gap. The market is 142.5, Torvik is 134.4 and Hardwood is 131.7, so both lean under by 8-11. There's no tempo flag and the spread is small. It's not a pick.
+- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/50092547659) at 10:46 AM ET. Lines are OK (14 games, 236 Odds API credits left).
+- **Ratings:** the Torvik CSV was refreshed at 15:44 UTC (10:44 AM ET) today, so it's fresh.
+- **Unmatched name:** `Mt. St. Mary's Mountaineers` is still not matching. Suggested addition to `ALIASES` in `generate_cbb.py`: `"mt st marys": "Mount St. Mary's"` (keys go through `norm()`, so this covers "Mt. St. Mary's"). It was also suggested on Dec 15.
+- **Neutral sites:** none today. All four logged games are true home games. No changes to `neutral.json`.
+- **Totals (tracking only):** NC A&T at Howard has the most notable gap. The market is 144.5, Torvik is 139.9 and Hardwood is 136.4, so both lean under (by 4.6 and 8.1). There's no tempo flag and the spread is 6.5. It's moderate, not a pick. Holy Cross at Texas A&M is skipped because of the tempo flag.
