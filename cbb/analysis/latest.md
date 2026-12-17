@@ -79,7 +79,7 @@ Duke center Patrick Ngongba II is listed questionable with a high ankle sprain (
 
 ## Notes
 
-- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/50092547659) at 10:46 AM ET. Lines are OK (14 games, 236 Odds API credits left).
+- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/50092547659) at 10:46 AM ET. Lines are OK (14 games). A second picks run ([50092737915](https://github.com/zcathey/MLB-totals/actions/runs/50092737915)) was dispatched a minute later from somewhere else. It changed no lines or picks but used 4 more Odds API credits (232 left), so check for a duplicate scheduled dispatch.
 - **Ratings:** the Torvik CSV was refreshed at 15:44 UTC (10:44 AM ET) today, so it's fresh.
 - **Unmatched name:** `Mt. St. Mary's Mountaineers` is still not matching. Suggested addition to `ALIASES` in `generate_cbb.py`: `"mt st marys": "Mount St. Mary's"` (keys go through `norm()`, so this covers "Mt. St. Mary's"). It was also suggested on Dec 15.
 - **Neutral sites:** none today. All four logged games are true home games. No changes to `neutral.json`.
