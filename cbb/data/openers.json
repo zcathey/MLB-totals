@@ -1,10 +1,4 @@
 {
- "552f77d3391bce3b40165e8ae40f8220": {
-  "home_spread": 1.5,
-  "total": 137.5,
-  "seen": "2026-12-14T12:45:43.999282+00:00",
-  "home": "Howard"
- },
  "abcca95d872c1534c7ab3c6b1812e3f3": {
   "home_spread": 6.5,
   "total": 167.5,
@@ -754,5 +748,17 @@
   "total": 145.5,
   "seen": "2026-12-18T12:45:40.515985+00:00",
   "home": "Pacific"
+ },
+ "0b71f7ec8e8fa620cf7a96de634537c1": {
+  "home_spread": -2.5,
+  "total": 150.5,
+  "seen": "2026-12-18T15:46:20.199341+00:00",
+  "home": "Michigan St."
+ },
+ "520b321e0d1f70743a32cf8ea2206714": {
+  "home_spread": -8.5,
+  "total": 159.5,
+  "seen": "2026-12-18T15:46:20.199341+00:00",
+  "home": "Arizona"
  }
 }
