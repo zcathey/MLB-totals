@@ -15636,5 +15636,77 @@
   "hardwood_live": -23.8,
   "torvik_total": 158.9,
   "hardwood_total_live": 159.5
+ },
+ "040749fb60ab9423aa076072e63446ed": {
+  "date": "2026-12-18",
+  "away": "Charlotte",
+  "home": "Illinois Chicago",
+  "neutral": false,
+  "close": -1.5,
+  "total": 139.5,
+  "torvik": 0.0,
+  "hardwood_live": 1.5,
+  "torvik_total": 137.4,
+  "hardwood_total_live": 136.6
+ },
+ "89ea7d2214178d7eeb3d66727a31ba7c": {
+  "date": "2026-12-18",
+  "away": "Loyola Chicago",
+  "home": "Florida Atlantic",
+  "neutral": true,
+  "close": 2.5,
+  "total": 149.0,
+  "torvik": 0.8,
+  "hardwood_live": 2.0,
+  "torvik_total": 148.2,
+  "hardwood_total_live": 147.9
+ },
+ "bd2c2fc8f3afd733d469c089f4ef6dec": {
+  "date": "2026-12-18",
+  "away": "Colorado St.",
+  "home": "Nevada",
+  "neutral": true,
+  "close": -5.0,
+  "total": 150.5,
+  "torvik": -3.4,
+  "hardwood_live": -5.5,
+  "torvik_total": 150.8,
+  "hardwood_total_live": 152.9
+ },
+ "0bca1bb83c6e48b276be2783a0ecd02b": {
+  "date": "2026-12-18",
+  "away": "Southern Indiana",
+  "home": "Vanderbilt",
+  "neutral": false,
+  "close": -39.0,
+  "total": 151.0,
+  "torvik": -31.5,
+  "hardwood_live": -29.0,
+  "torvik_total": 144.5,
+  "hardwood_total_live": 144.9
+ },
+ "b5a3f20449e902364f7a57c85db65d2e": {
+  "date": "2026-12-18",
+  "away": "Missouri",
+  "home": "Indiana",
+  "neutral": false,
+  "close": -9.5,
+  "total": 150.0,
+  "torvik": -7.8,
+  "hardwood_live": -7.7,
+  "torvik_total": 152.1,
+  "hardwood_total_live": 152.6
+ },
+ "60a48c5a37aca1cc622e076146d2f8e7": {
+  "date": "2026-12-18",
+  "away": "Grand Canyon",
+  "home": "Florida",
+  "neutral": true,
+  "close": -10.5,
+  "total": 149.5,
+  "torvik": -8.1,
+  "hardwood_live": -6.9,
+  "torvik_total": 149.6,
+  "hardwood_total_live": 153.8
  }
 }
