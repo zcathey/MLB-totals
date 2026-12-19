@@ -1,43 +1,48 @@
-# CBB — Friday, Dec 18, 2026
+# CBB — Saturday, Dec 19, 2026
 
-**Card (2):** Missouri St. +29.5 vs Iowa St. (neutral), Iona +21.5 at Saint Mary's. Both are big underdogs and both tip late.
+**Card (3):** South Carolina +5 vs Maryland (neutral, Baltimore), Stetson +2 vs Abilene Christian, Holy Cross +36 at TCU.
 
-**Best bet: Missouri St. +31.5 vs Iowa St. at T-Mobile Center, Kansas City (FanDuel −120), 9:30 PM ET.** Both models have Iowa St. by about 21-23 at a neutral site, the line has come down 2 points toward Missouri St., and it's the only play today where the two models really agree (see the Hardwood data bug under Iona). FanDuel's +31.5 is 2 points better than the market's +29.5, so check it's still there. At +29.5 it's still a play, just a thinner one. Best-bet record: **14-14-1** ([ledger](best_bets.md)).
+**Best bet: South Carolina +5.5 vs Maryland at CFG Bank Arena, Baltimore (BetRivers −114), 1:00 PM ET.** Both Torvik (MD −1.4) and Hardwood (MD −0.9) have this close to a coin flip, the line has ticked half a point toward South Carolina, I found no injury news behind it, and it's the only small-spread play where both models agree. Best-bet record: **15-14-1** ([ledger](best_bets.md)).
 
-*Every pick is still a paper trade. Torvik's preseason priors should be mostly gone by now, but the record doesn't support real money yet. The "agrees" bucket we play is 71-69-5 for the season and 28-40-5 in December, with CLV near zero. Ratings are fresh: the Torvik CSV was uploaded at 8:12 AM ET today.*
+*Every pick is still a paper trade. Torvik's preseason priors should be mostly gone by mid-December, but the record doesn't support real money yet: the "agrees" bucket we play is 30-40-5 in December with CLV near zero. Ratings are fresh: the Torvik CSV was uploaded at 10:01 AM ET today.*
 
 ---
 
-## Yesterday (Dec 17)
+## Yesterday (Dec 18)
 
-**Best bet: Bethune-Cookman +25.5 at Iowa, W** (58-66, closed IOWA −25). B-CU lost by 8 and covered by more than 17. Best-bet record is now **14-14-1**.
+**Best bet: Missouri St. +31.5 vs Iowa St. (neutral), W** (lost 69-55, closed MOSU +29.5). A 14-point loss covered easily. Best-bet record is now **15-14-1**.
 
-**Logged picks: 3-1, avg CLV +0.63, 3 of 4 beat the close**
+**Logged picks: 6-2, avg CLV 0.00, 1 of 8 beat the close**
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| Agrees (played) | 2-1 | +0.67 | 2 of 3 |
-| Against | 1-0 | +0.50 | 1 of 1 |
+| Agrees (played) | 2-0 | 0.00 | 0 of 2 |
+| Against | 2-0 | 0.00 | 0 of 2 |
+| Flat | 2-2 | 0.00 | 1 of 4 |
 
-| Play | Final | CLV | Result |
+| Pick | Final (away-home) | CLV | Result |
 |---|---|---|---|
-| B-CU +25.5 | 58-66 | +0.5 | W |
-| Coppin St. +21 | 62-81 | 0.0 | W |
-| Jackson St. +26.5 | 58-100 | +1.5 | L |
+| **Missouri St. +29.5** (agrees) | 69-55 | 0.0 | W |
+| **Iona +21.5** (agrees) | 75-83 | 0.0 | W |
+| Georgia St. +20.5 | 70-77 | 0.0 | W |
+| Northern Iowa +8 | 63-66 | 0.0 | W |
+| Southern Indiana +39 | 66-93 | 0.0 | W |
+| UC Irvine +4.5 | 79-88 | +0.5 | W |
+| New Haven +15.5 | 53-86 | 0.0 | L |
+| Alabama St. +9.5 | 81-114 | −0.5 | L |
 
-- Jackson St. got the best CLV of the night and lost by 42. That's the game log I flagged (five straight losses by 34 a game, second game of a road swing) beating the model.
-- Grambling St. +35.5 at Duke, which we passed on as "against," covered (64-99).
+- A good scoreboard night, but the closing lines barely moved from where we logged, so it's mostly variance in our favor. Both played picks won.
 
 **Running record (Torvik log)**
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| All | 309-283-9 | +0.30 | 35.7% |
-| Agrees | 71-69-5 | +0.13 | 26.2% |
-| Against | 132-141-3 | +0.24 | 31.0% |
-| Flat | 106-73-1 | +0.53 | 50.6% |
+| All | 315-285-9 | +0.30 | 35.4% |
+| Agrees | 73-69-5 | +0.13 | 25.9% |
+| Against | 134-141-3 | +0.24 | 30.8% |
+| Flat | 108-75-1 | +0.52 | 50.0% |
 
-December alone: agrees 28-40-5 (+0.08), against 41-51-2 (+0.04), flat 12-16 (+0.07). Every bucket's CLV has shrunk toward zero this month, so the edge we saw in November isn't showing up against December closes.
+December alone: agrees 30-40-5 (+0.07), against 43-51-2 (+0.04), flat 14-18 (+0.06). CLV is near zero in every bucket this month.
 
 ---
 
@@ -45,15 +50,20 @@ December alone: agrees 28-40-5 (+0.08), against 41-51-2 (+0.04), flat 12-16 (+0.
 
 | Play | Best price | Tip (ET) | Torvik | Hardwood | Edge | Move |
 |---|---|---|---|---|---|---|
-| **Missouri St. +29.5** vs Iowa St. (N) | FanDuel +31.5 −120 | 9:30 PM | ISU −23.1 | ISU −21.0 | 6.4 | −31.5 → −29.5 |
-| Iona +21.5 at Saint Mary's | Pinnacle −109 | 10:00 PM | SMC −17.2 | SMC −14.3* | 4.3 | −22.5 → −21.5 |
+| **South Carolina +5** vs Maryland (N) | BetRivers +5.5 −114 | 1:00 PM | MD −1.4 | MD −0.9 | 3.6 | −5.5 → −5 |
+| Stetson +2 vs Abilene Christian | Pinnacle −114 | 2:00 PM | STET −1.6 | ACU −1.6 | 3.6 | +2.5 → +2 |
+| Holy Cross +36 at TCU | BetMGM +36.5 −110 | 5:00 PM | TCU −29.6 | TCU −33.0 | 6.4 | −36.5 → −36 |
 
-\*Hardwood's Saint Mary's rating is dragged down by a bad game record. With that game removed, Hardwood has SMC −19.8 (edge 1.7), so this is really a Torvik-only play. See Notes.
+- **South Carolina +5 (best bet).** The game is at CFG Bank Arena in Baltimore. ESPN marks it as neutral, so the model already uses 0 home court ([Gamecocks Online](https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/), [The Banner](https://www.thebanner.com/sports/college-sports/maryland-mens-basketball-south-carolina-cfg-bank-arena-VQTX2JXIDZAGBJNMINXB47Q7PI/)). South Carolina is 9-2. Maryland is 6-6 and coming off a 95-51 win over Morgan St. ([107.5 The Game](https://www.1075thegame.com/2026/12/18/south-carolina-tries-to-solve-shooting-woes-vs-maryland/)). The only availability news I found is that Maryland's Bishop Boswell may return after missing the Morgan St. game ([Predictem](https://predictem.com/college-basketball/south-carolina-vs-maryland-picks-prediction-dec-19)). That would help Maryland, so it doesn't explain a move toward South Carolina. Three caveats:
+  - Baltimore is about 30 miles from College Park, so the crowd will lean Maryland. Give the Terps 1-1.5 points for that and the edge drops to about 2.
+  - South Carolina is 15-of-77 from three over its last three games, including a 66-57 home loss to Clemson on Tuesday ([Predictem](https://predictem.com/college-basketball/south-carolina-vs-maryland-picks-prediction-dec-19)).
+  - One odds site has this opening at Maryland −3.5 ([Sportbusy](https://www.sportbusy.com/games/ncaam/14489821-south-carolina-gamecocks-at-maryland-terrapins-2026-12-19/)). If so, the real move since open was toward Maryland and our "agrees" tag comes from a later first snapshot.
+  
+  I'm still choosing it as the best bet because both models agree, the spread is small and there's no injury story behind the move. Take +5.5 if you can find it.
+- **Stetson +2.** This is a Torvik-only play: Hardwood has Abilene Christian by 1.6. Stetson is 3-9, and all three wins are home games against non-D1 teams. ACU is 7-5 but 1-3 on the road ([Covers](https://www.covers.com/sport/basketball/ncaab/matchup/393102)). There's no injury news and the move is only half a point. It's a weak play.
+- **Holy Cross +36.** Both models agree, but a 36-point road dog is the profile that has hurt us most. Holy Cross is 3-10 and on a Texas road swing. It lost 86-70 at No. 23 Texas A&M on Thursday, which covered a big number there, but A&M was without PJ Haggerty ([CBS Sports](https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261217_HOLY@TEXAM/)). I found no injury news for either team. Keep it small or skip it.
 
-- **Missouri St. +29.5 (best bet).** This is the second game of the NABC Hall of Fame Classic in Kansas City, so it's a neutral site, and the model already has 0 home court ([Yahoo](https://sports.yahoo.com/mens-college-basketball/articles/watch-iowa-state-basketball-vs-120033757.html)). Iowa St. is 8-3 and has won four straight, including Purdue by 26 and at Iowa by 12. Missouri St. is 5-5 and has lost five straight, including 75-50 at home to Tulsa (Torvik #97). The case against: Iowa St. has beaten its four sub-300 home opponents by 21, 37, 46 and 51, so a 30-point win is well within range. For Iowa St., Killyan Toure (shoulder) is just back to practice and Christian Wiggins (Achilles) is out. Both are long-term absences that are already in the ratings ([SI](https://si.com/college/iowa-state/basketball/killyan-toure-takes-huge-step-in-return-to-iowa-state-lineup), [Cappers Picks](https://www.capperspicks.com/free-picks/ai/iowa-state-cyclones-vs-missouri-state-bears-pick-ncaa-basketball-prediction-preview-odds-12-18-2026/)). Missouri St.'s 7-foot transfer Isaiah Medina is listed questionable ([Cappers Picks](https://www.capperspicks.com/free-picks/ai/iowa-state-cyclones-vs-missouri-state-bears-pick-ncaa-basketball-prediction-preview-odds-12-18-2026/)). If the 2-point move reflects him being cleared, the move isn't really free confirmation of the model. I couldn't find anything definite.
-- **Iona +21.5.** Saint Mary's is 9-4, 8-0 at home, and coming off a 92-91 OT loss at New Mexico ([SMC Athletics](https://smcgaels.com/news/2026/12/16/mens-basketball-mbb-gaels-open-up-four-game-holiday-homestand-with-iona-and-harvard)). Iona is 6-7 and 0-6 on the road. It lost by 13 at Charlotte (#104) on Tuesday and by 39 at St. John's, and it's now flying cross-country for a 7 PM PT tip. Neither school's notes mention an injury, so the 1-point move has no news behind it. Torvik alone has the edge (4.3) once Hardwood's bad data is fixed, and the road form is poor. It's a playable but weak "agrees."
-
-**Honest take:** Both plays are big underdogs from the bottom half of D1, the profile that has cost us most this season. Missouri St. gets the nod because both models agree for real and it isn't a true road game. Keep both small.
+**Honest take:** It's a thin card: one close game where both models agree, one Torvik-only coin flip and one huge spread. South Carolina is the only one I'd call a real play.
 
 ---
 
@@ -61,28 +71,30 @@ December alone: agrees 28-40-5 (+0.08), against 41-51-2 (+0.04), flat 12-16 (+0.
 
 | Pick | Best price | Torvik | Hardwood | Market | Why pass |
 |---|---|---|---|---|---|
-| Georgia St. +20.5 at Pitt | Pinnacle −109 | PITT −15.4 | PITT −18.0 | against | Moved 1 toward Pitt |
-| Northern Iowa +8.5 at SIU | ESPN BET −115 | SIU −3.6 | SIU −10.8 | against | Hardwood is on SIU's side |
-| Southern Indiana +39.5 at Vandy | BetOnline −110 | VAN −31.5 | VAN −29.0 | flat | 39-point spread, Hardwood inflated (see Notes) |
-| New Haven +15.5 at Stony Brook | BetRivers −109 | SBU −11.5 | SBU −12.2 | flat | No move |
-| Alabama St. +9.5 at Air Force | BetRivers −108 | AF −3.2 | AF −8.4 | flat | Torvik-only |
-| UC Irvine +4.5 vs New Mexico | Pinnacle −107 | UNM −0.7 | UCI +2.9 | flat | Torvik-only |
+| Washington +8 vs Baylor | Pinnacle −110 | BAY −4.2 | BAY −6.2 | agrees | Venue (see below) |
+| Quinnipiac +34 at UCLA | Pinnacle −118 | UCLA −26.1 | UCLA −29.9 | against | 34-point spread, moved toward UCLA |
+| Syracuse +4.5 vs Providence (N, Boston) | Bovada +5 −115 | PROV −0.7 | SYR −1.8 | against | Moved 2 toward Providence |
+| Sam Houston St. +5 at Utah | Pinnacle −107 | UTAH −1.1 | SHSU −4.0 | against | Torvik-only, slight move toward Utah |
+| Indiana St. +17 vs Murray St. | Pinnacle −115 | MUR −13.7 | MUR −15.0 | against | Moved 1.5 toward Murray |
+| Penn −7.5 vs Monmouth | DraftKings −112 | PENN −11.0 | PENN −10.9 | against | Moved 1 toward Monmouth |
+| Portland +10.5 vs Wyoming | BetOnline −110 | WYO −7.4 | WYO −11.5 | against | Moved 2 toward Wyoming, Hardwood disagrees |
+| Morehead St. +5.5 vs UNC Asheville | BetRivers −103 | MSU −1.5 | UNCA −1.0 | flat | No move |
+| Coppin St. +23.5 at Saint Joseph's | DraftKings −107 | SJU −18.0 | SJU −20.4 | flat | No move |
+| Eastern Michigan +23.5 at Louisville | BetRivers +24.5 −112 | LOU −18.7 | LOU −15.5 | flat | No move |
+| Jacksonville +27.5 at USC | Bovada +28 −115 | USC −22.4 | USC −26.9 | flat | No move, Torvik-only |
+| Alabama A&M +13.5 at Tennessee St. | BetRivers −112 | TSU −9.8 | TSU −11.9 | flat | No move |
+| Appalachian St. +3.5 at Louisiana Tech | BetRivers −107 | LT −0.1 | APP −0.7 | flat | No move |
+| Chicago St. +8.5 at South Dakota | Pinnacle −104 | SDAK −5.2 | SDAK −7.1 | flat | No move, Torvik-only |
 
-- New Haven is today's cleanest both-models flat pick. That subset is 44-18 with +0.74 CLV on the Hardwood log, but it isn't a play under our rule.
-- Southern Indiana also has both models past 3, but even with the bad game removed Hardwood only has Vandy −35.4 (edge 3.6) against a 39-point line.
-- I found no injury news for Georgia St./Pitt, UNI/SIU, Alabama St./Air Force or New Mexico/UC Irvine. Previews were thin.
-
-**Not logged (unmatched names), hand-projected from today's Torvik:**
-- Northern Colorado at Charleston: CHS −9.5 vs market −12, edge 2.5. No pick.
-- Mississippi Valley St. at Tulane: TUL −12.1 vs market −13. No pick.
+- **Washington +8 vs Baylor.** This is technically an "agrees" pick, but it's at Climate Pledge Arena in Seattle as the headliner of the Seattle Holiday Classic, not at UW's home arena. UW is the designated home team ([UW Athletics](https://gohuskies.com/news/2026/8/17/mens-basketball-washington-to-face-baylor-in-marquee-non-con-clash-at-climate-pledge-arena)). ESPN doesn't flag it as neutral, so the model gives UW the full 3 points. Without them, Torvik has Baylor −7.2 against −8, and the edge disappears. UW does get a home-city crowd, so I didn't add it to `neutral.json`, but I'm not treating the edge as real.
+- Coppin St., Eastern Michigan, Appalachian St. and Morehead St. have both models past 3 with no line move. That subset has done well on the Hardwood log, but it isn't a play under our rule.
+- **Flagged, not logged:** Tennessee Tech at The Citadel. Tennessee Tech is a tempo outlier (77), and the line has moved 3.5 toward Tennessee Tech (Citadel +11.5 → +15). The model likes the Citadel side by 3.9, but with the flag and a move that size I'd leave it alone.
 
 ---
 
 ## Notes
 
-- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/50330212568) at 10:46 AM ET. Lines are OK (51 events across today and tomorrow). A second picks run ([50330380879](https://github.com/zcathey/MLB-totals/actions/runs/50330380879)) was dispatched from somewhere else 53 seconds later, for the second day running. It changed no picks or lines but used 4 more Odds API credits (212 left), so a duplicate scheduled task is probably dispatching `picks`.
-- **Ratings:** the Torvik CSV was uploaded at 13:12 UTC (8:12 AM ET) today, so it's fresh.
-- **Hardwood data bug:** `data/games.json` has game `401923391` (Nov 4) recorded as Southern Indiana 112, Saint Mary's 42. Saint Mary's actually played North Dakota St. at home that day (105-64). The Southern Indiana game was against a non-D1 school that got matched to Saint Mary's. Hardwood now reads that as a 70-point loss. That lowers Saint Mary's by about 5.5 points and raises Southern Indiana by about 6.4, which affects today's Iona and Southern Indiana edges and Hardwood's pick logs for both teams. **Suggested fix:** delete that game from `games.json` and check why `espn.py` accepted the opponent name (matching by ESPN team ID or checking D1 status would prevent it). It's the only same-day duplicate in the file. I didn't edit the data.
-- **Unmatched names:** suggested additions to `ALIASES` in `generate_cbb.py`: `'n colorado': 'Northern Colorado'` and `'miss valley st': 'Mississippi Valley St.'`. `'mt st marys': "Mount St. Mary's"` from Dec 15-17 is still missing too.
-- **Neutral sites:** ESPN already flags Iowa St./Missouri St. (Kansas City), so no changes to `neutral.json`. Every other logged game is a true home game.
-- **Totals (tracking only):** no gap is unusual today. The largest is Torvik −8.1 on FDU at Loyola MD (140), but Hardwood is only −2.8.
+- **Data run:** the picks run [finished successfully](https://github.com/zcathey/MLB-totals/actions/runs/50506784963) at 10:46 AM ET. Lines are OK (83 events). A second picks run ([50506875958](https://github.com/zcathey/MLB-totals/actions/runs/50506875958)) was dispatched 55 seconds later, for the third day running. It didn't change any picks, but it spent about 4 more Odds API credits. **196 credits are left**, which is roughly 2-3 weeks at the current rate. A duplicate scheduled task is probably dispatching `picks`, and disabling it would stretch the credits.
+- **Ratings:** the Torvik CSV was uploaded at 15:01 UTC (10:01 AM ET) today, so it's fresh. No unmatched team names.
+- **Neutral sites:** ESPN flags South Carolina/Maryland (Baltimore) and Syracuse/Providence (TD Garden), so no changes to `neutral.json`. Baylor/Washington is the judgment call above. If you'd rather treat Climate Pledge as neutral, add `["Baylor", "Washington"]` under `"2026-12-19"`. I didn't, because UW is the designated home team in its own city.
+- **Totals (tracking only):** two gaps where both models agree and there's no tempo flag. UNLV vs SMU (N, Phoenix): market 155.5, Torvik 164.2, Hardwood 161.6. Virginia Tech vs UCF (N, Fort Lauderdale): market 152.5, Torvik 160.1, Hardwood 161.6. Both models are over by 6-9 points in both games. No picks.
