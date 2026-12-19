@@ -74,7 +74,7 @@ December alone: agrees 30-40-5 (+0.07), against 43-51-2 (+0.04), flat 14-18 (+0.
 | Washington +8 vs Baylor | Pinnacle −110 | BAY −4.2 | BAY −6.2 | agrees | Venue (see below) |
 | Quinnipiac +34 at UCLA | Pinnacle −118 | UCLA −26.1 | UCLA −29.9 | against | 34-point spread, moved toward UCLA |
 | Syracuse +4.5 vs Providence (N, Boston) | Bovada +5 −115 | PROV −0.7 | SYR −1.8 | against | Moved 2 toward Providence |
-| Sam Houston St. +5 at Utah | Pinnacle −107 | UTAH −1.1 | SHSU −4.0 | against | Torvik-only, slight move toward Utah |
+| Sam Houston St. +5 at Utah | Pinnacle −107 | UTAH −1.1 | SHSU −4.0 | against | Moved a quarter point toward Utah (−4.75 → −5) |
 | Indiana St. +17 vs Murray St. | Pinnacle −115 | MUR −13.7 | MUR −15.0 | against | Moved 1.5 toward Murray |
 | Penn −7.5 vs Monmouth | DraftKings −112 | PENN −11.0 | PENN −10.9 | against | Moved 1 toward Monmouth |
 | Portland +10.5 vs Wyoming | BetOnline −110 | WYO −7.4 | WYO −11.5 | against | Moved 2 toward Wyoming, Hardwood disagrees |
@@ -87,6 +87,7 @@ December alone: agrees 30-40-5 (+0.07), against 43-51-2 (+0.04), flat 14-18 (+0.
 | Chicago St. +8.5 at South Dakota | Pinnacle −104 | SDAK −5.2 | SDAK −7.1 | flat | No move, Torvik-only |
 
 - **Washington +8 vs Baylor.** This is technically an "agrees" pick, but it's at Climate Pledge Arena in Seattle as the headliner of the Seattle Holiday Classic, not at UW's home arena. UW is the designated home team ([UW Athletics](https://gohuskies.com/news/2026/8/17/mens-basketball-washington-to-face-baylor-in-marquee-non-con-clash-at-climate-pledge-arena)). ESPN doesn't flag it as neutral, so the model gives UW the full 3 points. Without them, Torvik has Baylor −7.2 against −8, and the edge disappears. UW does get a home-city crowd, so I didn't add it to `neutral.json`, but I'm not treating the edge as real.
+- **Sam Houston St. +5 at Utah.** Both models are on Sam Houston, and Hardwood strongly: it has SHSU winning by 4, a 9-point edge, the biggest Hardwood gap on the card. Hardwood ranks Utah 197th; Utah has home losses to Eastern Washington, California and Cal Baptist, and its D1 games look clean in `games.json`. It's tagged "against" only because the line went from −4.75 to −5, which is close to no move. By our rule it's a pass, but it's the closest call among the passes. *(Corrected: this row first said "Torvik-only" because I misread Hardwood's sign.)*
 - Coppin St., Eastern Michigan, Appalachian St. and Morehead St. have both models past 3 with no line move. That subset has done well on the Hardwood log, but it isn't a play under our rule.
 - **Flagged, not logged:** Tennessee Tech at The Citadel. Tennessee Tech is a tempo outlier (77), and the line has moved 3.5 toward Tennessee Tech (Citadel +11.5 → +15). The model likes the Citadel side by 3.9, but with the flag and a move that size I'd leave it alone.
 
