@@ -913,5 +913,27 @@
    37
   ],
   "result": "L"
+ },
+ {
+  "game_id": "2026_15_CHI_BUF",
+  "week": 15,
+  "date": "2026-12-19",
+  "kickoff": "2026-12-20T01:20:00+00:00",
+  "away": "CHI",
+  "home": "BUF",
+  "model_spread": -7.4,
+  "model_total": 53.5,
+  "logged": "2026-12-19T17:30:56.707563+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "Buffalo -3.5",
+  "line": -3.5,
+  "edge": -3.9,
+  "market": "agrees",
+  "best": {
+   "pt": -3.0,
+   "px": -115,
+   "book": "BetRivers"
+  }
  }
 ]
