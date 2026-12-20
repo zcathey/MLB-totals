@@ -934,6 +934,100 @@
    "pt": -3.0,
    "px": -115,
    "book": "BetRivers"
+  },
+  "close": -3.5,
+  "clv": 0.0,
+  "final": [
+   28,
+   34
+  ],
+  "result": "W"
+ },
+ {
+  "game_id": "2026_15_CIN_CAR",
+  "week": 15,
+  "date": "2026-12-20",
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "away": "CIN",
+  "home": "CAR",
+  "model_spread": -1.1,
+  "model_total": 56.8,
+  "logged": "2026-12-20T13:42:19.045937+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "Carolina +3.5",
+  "line": 3.5,
+  "edge": -4.6,
+  "market": "flat",
+  "best": {
+   "pt": 3.5,
+   "px": -115,
+   "book": "ESPN BET"
+  }
+ },
+ {
+  "game_id": "2026_15_JAX_HOU",
+  "week": 15,
+  "date": "2026-12-20",
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "away": "JAX",
+  "home": "HOU",
+  "model_spread": 0.7,
+  "model_total": 46.2,
+  "logged": "2026-12-20T13:42:19.045937+00:00",
+  "type": "spread",
+  "side": "away",
+  "pick": "Jacksonville +4",
+  "line": -4.0,
+  "edge": 4.7,
+  "market": "against",
+  "best": {
+   "pt": 4.5,
+   "px": -109,
+   "book": "BetRivers"
+  }
+ },
+ {
+  "game_id": "2026_15_JAX_HOU",
+  "week": 15,
+  "date": "2026-12-20",
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "away": "JAX",
+  "home": "HOU",
+  "model_spread": 0.7,
+  "model_total": 46.2,
+  "logged": "2026-12-20T13:42:19.045937+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 40",
+  "line": 40.0,
+  "edge": 6.2,
+  "best": {
+   "pt": 40.0,
+   "px": -117,
+   "book": "Pinnacle"
+  }
+ },
+ {
+  "game_id": "2026_15_DAL_LA",
+  "week": 15,
+  "date": "2026-12-20",
+  "kickoff": "2026-12-20T21:25:00+00:00",
+  "away": "DAL",
+  "home": "LA",
+  "model_spread": -9.3,
+  "model_total": 53.9,
+  "logged": "2026-12-20T13:42:19.045937+00:00",
+  "type": "spread",
+  "side": "home",
+  "pick": "LA Rams -3.5",
+  "line": -3.5,
+  "edge": -5.8,
+  "market": "flat",
+  "best": {
+   "pt": -3.5,
+   "px": -109,
+   "book": "Pinnacle"
   }
  }
 ]
