@@ -963,7 +963,9 @@
    "pt": 3.5,
    "px": -115,
    "book": "ESPN BET"
-  }
+  },
+  "close": 3.5,
+  "clv": 0.0
  },
  {
   "game_id": "2026_15_JAX_HOU",
@@ -985,7 +987,9 @@
    "pt": 4.5,
    "px": -109,
    "book": "BetRivers"
-  }
+  },
+  "close": -4.0,
+  "clv": 0.0
  },
  {
   "game_id": "2026_15_JAX_HOU",
@@ -1006,7 +1010,9 @@
    "pt": 40.0,
    "px": -117,
    "book": "Pinnacle"
-  }
+  },
+  "close": 40.5,
+  "clv": 0.5
  },
  {
   "game_id": "2026_15_DAL_LA",
