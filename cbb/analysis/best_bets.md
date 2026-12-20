@@ -2,7 +2,7 @@
 
 The one play the daily write-up rates highest. Paper trades until about mid-December. The line is the number at write-up time. "Close" is the closing home spread from `data/closers.json`. Nov 12 and Nov 17 are backfilled from the write-ups that named a top play.
 
-**Record: 15-14-1**
+**Record: 16-14-1**
 
 | Date | Best bet | Line (book) | Final | Close | Result |
 |---|---|---|---|---|---|
@@ -36,4 +36,5 @@ The one play the daily write-up rates highest. Paper trades until about mid-Dece
 | 2026-12-16 | Maryland Eastern Shore at Saint Joseph's | +27.5 (FanDuel −110) | 41-77 | SJU −26.5 | L |
 | 2026-12-17 | Bethune-Cookman at Iowa | +25.5 (BetRivers −114) | 58-66 | IOWA −25 | W |
 | 2026-12-18 | Iowa St. at Missouri St. (neutral, Kansas City) | Missouri St. +31.5 (FanDuel −120) | 69-55 | MOSU +29.5 | W |
-| 2026-12-19 | South Carolina at Maryland (neutral, Baltimore) | South Carolina +5.5 (BetRivers −114) |  |  | pending |
+| 2026-12-19 | South Carolina at Maryland (neutral, Baltimore) | South Carolina +5.5 (BetRivers −114) | 75-66 | MD −5 | W |
+| 2026-12-20 | Delaware at Bryant | Delaware −2.5 (Bovada −105) |  |  | pending |
