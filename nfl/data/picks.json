@@ -965,7 +965,12 @@
    "book": "ESPN BET"
   },
   "close": 3.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   20,
+   45
+  ],
+  "result": "W"
  },
  {
   "game_id": "2026_15_JAX_HOU",
@@ -989,7 +994,12 @@
    "book": "BetRivers"
   },
   "close": -4.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   16,
+   10
+  ],
+  "result": "W"
  },
  {
   "game_id": "2026_15_JAX_HOU",
@@ -1012,7 +1022,12 @@
    "book": "Pinnacle"
   },
   "close": 40.5,
-  "clv": 0.5
+  "clv": 0.5,
+  "final": [
+   16,
+   10
+  ],
+  "result": "L"
  },
  {
   "game_id": "2026_15_DAL_LA",
@@ -1034,6 +1049,8 @@
    "pt": -3.5,
    "px": -109,
    "book": "Pinnacle"
-  }
+  },
+  "close": -3.5,
+  "clv": 0.0
  }
 ]
