@@ -17316,5 +17316,77 @@
   "hardwood_live": -9.9,
   "torvik_total": 147.6,
   "hardwood_total_live": 149.7
+ },
+ "f5423e39cf96d0eb350cd818dc3b1edf": {
+  "date": "2026-12-20",
+  "away": "San Diego",
+  "home": "Arizona St.",
+  "neutral": false,
+  "close": -14.0,
+  "total": 141.0,
+  "torvik": -7.6,
+  "hardwood_live": -7.1,
+  "torvik_total": 138.9,
+  "hardwood_total_live": 144.3
+ },
+ "3a9ce89a7389562b1f8121ab482148f2": {
+  "date": "2026-12-20",
+  "away": "Kent St.",
+  "home": "Nebraska Omaha",
+  "neutral": true,
+  "close": 10.0,
+  "total": 145.0,
+  "torvik": 6.7,
+  "hardwood_live": 7.0,
+  "torvik_total": 142.9,
+  "hardwood_total_live": 143.6
+ },
+ "24552395aea48129184bccf0620fdb28": {
+  "date": "2026-12-20",
+  "away": "Illinois",
+  "home": "Missouri",
+  "neutral": true,
+  "close": 19.5,
+  "total": 170.0,
+  "torvik": 15.6,
+  "hardwood_live": 22.4,
+  "torvik_total": 172.2,
+  "hardwood_total_live": 174.0
+ },
+ "66dfd08f50f45ef0490f9f72be0697e9": {
+  "date": "2026-12-20",
+  "away": "Nevada",
+  "home": "Loyola Chicago",
+  "neutral": true,
+  "close": 6.5,
+  "total": 142.5,
+  "torvik": 5.8,
+  "hardwood_live": 4.1,
+  "torvik_total": 140.4,
+  "hardwood_total_live": 140.2
+ },
+ "77152d8909d4bee1078ac7de7b6a8c31": {
+  "date": "2026-12-20",
+  "away": "Howard",
+  "home": "UTEP",
+  "neutral": false,
+  "close": -7.0,
+  "total": 141.0,
+  "torvik": -5.1,
+  "hardwood_live": -6.4,
+  "torvik_total": 140.6,
+  "hardwood_total_live": 137.6
+ },
+ "f4d3c049ee6ec2cd96ad8c9a1cc35968": {
+  "date": "2026-12-20",
+  "away": "UC Irvine",
+  "home": "Hawaii",
+  "neutral": false,
+  "close": -1.5,
+  "total": 140.5,
+  "torvik": 2.7,
+  "hardwood_live": 2.4,
+  "torvik_total": 142.4,
+  "hardwood_total_live": 143.1
  }
 }

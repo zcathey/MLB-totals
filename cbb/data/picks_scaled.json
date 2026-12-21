@@ -2929,7 +2929,15 @@
   "neutral": false,
   "logged": "2026-12-20T15:46:22.268950+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   59,
+   78
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -14.0,
+  "clv": -0.5
  },
  {
   "event_id": "f4d3c049ee6ec2cd96ad8c9a1cc35968",
@@ -2956,6 +2964,14 @@
   "neutral": false,
   "logged": "2026-12-20T15:46:22.268950+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   72,
+   70
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -1.5,
+  "clv": 0.0
  }
 ]
