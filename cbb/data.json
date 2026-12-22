@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:46:21.748030+00:00",
+ "generated_at": "2026-12-22T15:47:21.583206+00:00",
  "mode": "picks",
  "ratings": {
   "status": "fresh",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 75,
-  "credits_remaining": "140"
+  "credits_remaining": "136"
  },
  "settings": {
   "hfa": 3.0,
@@ -426,7 +426,7 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -14.0,
-    "px": -110,
+    "px": -115,
     "book": "BetOnline"
    },
    "best_away": {
