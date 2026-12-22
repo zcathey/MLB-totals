@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:37:01.169364+00:00",
- "mode": "picks",
+ "generated_at": "2026-12-22T04:15:00.432121+00:00",
+ "mode": "late",
  "season": 2026,
  "week": 15,
  "through_week": 15,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 17,
-  "credits_remaining": "150"
+  "events": 15,
+  "credits_remaining": "146"
  },
  "settings": {
   "points_base": 23.0,
@@ -636,32 +636,32 @@
    "away_rank": 9,
    "home_rank": 2,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Tommy DeVito",
    "home_qb": "Patrick Mahomes",
-   "books": 8,
-   "mkt_spread": -10.5,
-   "mkt_total": 37.0,
-   "spread_src": "Pinnacle",
+   "books": 3,
+   "mkt_spread": -3.5,
+   "mkt_total": 36.5,
+   "spread_src": "median",
    "best_home": {
-    "pt": -10.5,
-    "px": -104,
-    "book": "Pinnacle"
+    "pt": -3.5,
+    "px": -230,
+    "book": "BetRivers"
    },
    "best_away": {
-    "pt": 10.5,
-    "px": -106,
-    "book": "Pinnacle"
+    "pt": 3.5,
+    "px": 258,
+    "book": "DraftKings"
    },
    "best_over": {
     "pt": 36.5,
-    "px": -109,
-    "book": "BetOnline"
+    "px": 430,
+    "book": "FanDuel"
    },
    "best_under": {
-    "pt": 37.0,
-    "px": -110,
-    "book": "BetRivers"
+    "pt": 36.5,
+    "px": -331,
+    "book": "DraftKings"
    },
    "open_spread": -10.5,
    "open_total": 39.0,
@@ -674,11 +674,14 @@
     "home_spread": -8.5,
     "total": 50.8
    },
-   "edge": 2.0,
-   "move": 0.0,
-   "total_edge": 13.8,
-   "total_move": -2.0,
-   "total_pick": "Over 37",
+   "edge": -5.0,
+   "move": 7.0,
+   "pick": "Kansas City -3.5",
+   "pick_side": "home",
+   "market": "against",
+   "total_edge": 14.3,
+   "total_move": -2.5,
+   "total_pick": "Over 36.5",
    "total_side": "over",
    "blocked": true
   }
