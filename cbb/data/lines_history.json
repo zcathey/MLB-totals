@@ -18852,5 +18852,77 @@
   "hardwood_live": -15.8,
   "torvik_total": 140.7,
   "hardwood_total_live": 135.9
+ },
+ "c5b1174bdca532ceb0d71703e9d99fcb": {
+  "date": "2026-12-23",
+  "away": "NJIT",
+  "home": "Wagner",
+  "neutral": false,
+  "close": -4.5,
+  "total": 131.0,
+  "torvik": -2.8,
+  "hardwood_live": -6.6,
+  "torvik_total": 128.6,
+  "hardwood_total_live": 127.2
+ },
+ "cd2bcb6ae9f9859c55a181aef0ea047d": {
+  "date": "2026-12-23",
+  "away": "Ohio",
+  "home": "Robert Morris",
+  "neutral": false,
+  "close": 6.0,
+  "total": 150.0,
+  "torvik": 3.7,
+  "hardwood_live": 9.2,
+  "torvik_total": 147.5,
+  "hardwood_total_live": 143.8
+ },
+ "421553b70393fe0baa93a7183df6d592": {
+  "date": "2026-12-23",
+  "away": "Georgetown",
+  "home": "Connecticut",
+  "neutral": false,
+  "close": -13.0,
+  "total": 146.0,
+  "torvik": -12.8,
+  "hardwood_live": -14.4,
+  "torvik_total": 153.6,
+  "hardwood_total_live": 154.1
+ },
+ "f90ab791968432700ab792d579fad387": {
+  "date": "2026-12-23",
+  "away": "Boise St.",
+  "home": "New Mexico",
+  "neutral": true,
+  "close": -2.5,
+  "total": 163.5,
+  "torvik": -0.1,
+  "hardwood_live": -0.0,
+  "torvik_total": 165.3,
+  "hardwood_total_live": 165.7
+ },
+ "29f48346f66ef6cd9d2bb37e496a54ce": {
+  "date": "2026-12-23",
+  "away": "Marquette",
+  "home": "Butler",
+  "neutral": false,
+  "close": 7.5,
+  "total": 146.5,
+  "torvik": 7.0,
+  "hardwood_live": 8.2,
+  "torvik_total": 141.0,
+  "hardwood_total_live": 141.4
+ },
+ "d04896219d57dc57b3b2e237fcec9223": {
+  "date": "2026-12-23",
+  "away": "Santa Clara",
+  "home": "Oregon St.",
+  "neutral": true,
+  "close": -2.5,
+  "total": 167.5,
+  "torvik": -0.6,
+  "hardwood_live": -4.2,
+  "torvik_total": 172.5,
+  "hardwood_total_live": 170.7
  }
 }

@@ -2455,9 +2455,9 @@
   "hardwood_total": 170.7
  },
  "eb0ecf30584c1b24bc08a8b7cbbfbeb0": {
-  "home_spread": -17.0,
+  "home_spread": -16.5,
   "total": 143.0,
-  "seen": "2026-12-23T15:47:34.095053+00:00",
+  "seen": "2026-12-23T23:16:05.297670+00:00",
   "tip": "2026-12-24T00:00:00Z",
   "away": "Southeastern Louisiana",
   "home": "Dayton",
@@ -2466,12 +2466,12 @@
   "torvik": -12.9,
   "hardwood": -13.4,
   "torvik_total": 143.0,
-  "hardwood_total": 145.1
+  "hardwood_total": 145.0
  },
  "3eb19fa8502a3b23ef67e3c16973e0d2": {
-  "home_spread": -21.5,
-  "total": 146.0,
-  "seen": "2026-12-23T15:47:34.095053+00:00",
+  "home_spread": -21.0,
+  "total": 145.0,
+  "seen": "2026-12-23T23:16:05.297670+00:00",
   "tip": "2026-12-24T01:00:00Z",
   "away": "Idaho",
   "home": "Arizona St.",
@@ -2483,9 +2483,9 @@
   "hardwood_total": 148.7
  },
  "4d1d26810af86a4006a39dbc32458ed2": {
-  "home_spread": 7.5,
+  "home_spread": 8.0,
   "total": 141.5,
-  "seen": "2026-12-23T15:47:34.095053+00:00",
+  "seen": "2026-12-23T23:16:05.297670+00:00",
   "tip": "2026-12-24T01:00:00Z",
   "away": "St. John's",
   "home": "Seton Hall",
@@ -2494,6 +2494,6 @@
   "torvik": 3.9,
   "hardwood": 3.8,
   "torvik_total": 142.4,
-  "hardwood_total": 139.4
+  "hardwood_total": 139.3
  }
 }
