@@ -22467,5 +22467,80 @@
   "final_src": "espn",
   "close": -22.5,
   "clv": 0.5
+ },
+ {
+  "event_id": "eb0ecf30584c1b24bc08a8b7cbbfbeb0",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T00:00:00Z",
+  "away": "Southeastern Louisiana",
+  "home": "Dayton",
+  "side": "away",
+  "pick": "Southeastern Louisiana +17",
+  "line": -17.0,
+  "model_spread": -12.9,
+  "edge": 4.1,
+  "market": "agrees",
+  "move_at_pick": 0.5,
+  "best": {
+   "pt": 17.0,
+   "px": -106,
+   "book": "Pinnacle"
+  },
+  "hardwood_spread": -13.4,
+  "both_models": true,
+  "neutral": false,
+  "logged": "2026-12-23T15:46:22.791800+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
+ },
+ {
+  "event_id": "3eb19fa8502a3b23ef67e3c16973e0d2",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T01:00:00Z",
+  "away": "Idaho",
+  "home": "Arizona St.",
+  "side": "away",
+  "pick": "Idaho +21.5",
+  "line": -21.5,
+  "model_spread": -14.6,
+  "edge": 6.9,
+  "market": "agrees",
+  "move_at_pick": 1.0,
+  "best": {
+   "pt": 21.5,
+   "px": -110,
+   "book": "Bovada"
+  },
+  "hardwood_spread": -15.3,
+  "both_models": true,
+  "neutral": false,
+  "logged": "2026-12-23T15:46:22.791800+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
+ },
+ {
+  "event_id": "4d1d26810af86a4006a39dbc32458ed2",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T01:00:00Z",
+  "away": "St. John's",
+  "home": "Seton Hall",
+  "side": "home",
+  "pick": "Seton Hall +7.5",
+  "line": 7.5,
+  "model_spread": 3.9,
+  "edge": -3.6,
+  "market": "flat",
+  "move_at_pick": 0.0,
+  "best": {
+   "pt": 7.5,
+   "px": -104,
+   "book": "Pinnacle"
+  },
+  "hardwood_spread": 3.8,
+  "both_models": true,
+  "neutral": false,
+  "logged": "2026-12-23T15:46:22.791800+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]
