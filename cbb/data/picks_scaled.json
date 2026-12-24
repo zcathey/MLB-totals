@@ -3909,6 +3909,14 @@
   "neutral": false,
   "logged": "2026-12-23T15:46:22.791800+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   60,
+   72
+  ],
+  "result": "W",
+  "final_src": "espn",
+  "close": -21.0,
+  "clv": 0.5
  }
 ]

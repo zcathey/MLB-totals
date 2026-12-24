@@ -18924,5 +18924,41 @@
   "hardwood_live": -4.2,
   "torvik_total": 172.5,
   "hardwood_total_live": 170.7
+ },
+ "eb0ecf30584c1b24bc08a8b7cbbfbeb0": {
+  "date": "2026-12-23",
+  "away": "Southeastern Louisiana",
+  "home": "Dayton",
+  "neutral": false,
+  "close": -16.5,
+  "total": 143.0,
+  "torvik": -12.9,
+  "hardwood_live": -13.4,
+  "torvik_total": 143.0,
+  "hardwood_total_live": 145.0
+ },
+ "3eb19fa8502a3b23ef67e3c16973e0d2": {
+  "date": "2026-12-23",
+  "away": "Idaho",
+  "home": "Arizona St.",
+  "neutral": false,
+  "close": -21.0,
+  "total": 145.0,
+  "torvik": -14.6,
+  "hardwood_live": -15.3,
+  "torvik_total": 142.2,
+  "hardwood_total_live": 148.7
+ },
+ "4d1d26810af86a4006a39dbc32458ed2": {
+  "date": "2026-12-23",
+  "away": "St. John's",
+  "home": "Seton Hall",
+  "neutral": false,
+  "close": 8.0,
+  "total": 141.5,
+  "torvik": 3.9,
+  "hardwood_live": 3.8,
+  "torvik_total": 142.4,
+  "hardwood_total_live": 139.3
  }
 }
