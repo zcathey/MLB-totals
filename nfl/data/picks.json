@@ -706,8 +706,8 @@
    "px": -104,
    "book": "FanDuel"
   },
-  "close": 48.5,
-  "clv": 0.0,
+  "close": 49.5,
+  "clv": 1.0,
   "final": [
    20,
    30
@@ -735,8 +735,8 @@
    "px": -109,
    "book": "DraftKings"
   },
-  "close": -10.0,
-  "clv": 0.0,
+  "close": -9.5,
+  "clv": -0.5,
   "final": [
    24,
    31
@@ -792,8 +792,8 @@
    "px": -115,
    "book": "FanDuel"
   },
-  "close": 43.0,
-  "clv": 0.0,
+  "close": 43.5,
+  "clv": -0.5,
   "final": [
    24,
    22
@@ -906,8 +906,8 @@
    "px": -120,
    "book": "ESPN BET"
   },
-  "close": 51.0,
-  "clv": -0.5,
+  "close": 51.5,
+  "clv": -1.0,
   "final": [
    40,
    37
