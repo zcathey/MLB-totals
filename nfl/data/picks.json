@@ -1057,5 +1057,48 @@
    30
   ],
   "result": "W"
+ },
+ {
+  "game_id": "2026_16_GB_CHI",
+  "week": 16,
+  "date": "2026-12-25",
+  "kickoff": "2026-12-25T18:00:00+00:00",
+  "away": "GB",
+  "home": "CHI",
+  "model_spread": 3.8,
+  "model_total": 51.3,
+  "logged": "2026-12-25T14:23:01.882680+00:00",
+  "type": "spread",
+  "side": "away",
+  "pick": "Green Bay +3.5",
+  "line": -3.5,
+  "edge": 7.3,
+  "market": "flat",
+  "best": {
+   "pt": 3.5,
+   "px": -116,
+   "book": "DraftKings"
+  }
+ },
+ {
+  "game_id": "2026_16_BUF_DEN",
+  "week": 16,
+  "date": "2026-12-25",
+  "kickoff": "2026-12-25T21:30:00+00:00",
+  "away": "BUF",
+  "home": "DEN",
+  "model_spread": 2.9,
+  "model_total": 46.8,
+  "logged": "2026-12-25T14:23:01.882680+00:00",
+  "type": "total",
+  "side": "under",
+  "pick": "Under 52.5",
+  "line": 52.5,
+  "edge": -5.7,
+  "best": {
+   "pt": 53.5,
+   "px": -115,
+   "book": "ESPN BET"
+  }
  }
 ]
