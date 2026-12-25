@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:23:01.882680+00:00",
+ "generated_at": "2026-12-25T19:15:12.994189+00:00",
  "mode": "picks",
  "season": 2026,
  "week": 16,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 31,
-  "credits_remaining": "86"
+  "events": 29,
+  "credits_remaining": "76"
  },
  "settings": {
   "points_base": 23.0,
@@ -75,31 +75,31 @@
    "away_rank": 5,
    "home_rank": 16,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Jordan Love",
    "home_qb": "Caleb Williams",
-   "books": 8,
-   "mkt_spread": -3.5,
-   "mkt_total": 48.5,
+   "books": 7,
+   "mkt_spread": -3.0,
+   "mkt_total": 44.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -3.0,
-    "px": -120,
-    "book": "ESPN BET"
+    "pt": -2.5,
+    "px": -125,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": 3.5,
-    "px": -116,
-    "book": "DraftKings"
+    "px": -140,
+    "book": "BetMGM"
    },
    "best_over": {
-    "pt": 47.5,
-    "px": -114,
+    "pt": 41.5,
+    "px": -108,
     "book": "DraftKings"
    },
    "best_under": {
-    "pt": 48.5,
-    "px": -109,
+    "pt": 44.0,
+    "px": -111,
     "book": "Pinnacle"
    },
    "open_spread": -3.5,
@@ -111,13 +111,15 @@
     "home_spread": 3.8,
     "total": 51.3
    },
-   "edge": 7.3,
-   "move": 0.0,
-   "pick": "Green Bay +3.5",
+   "edge": 6.8,
+   "move": 0.5,
+   "pick": "Green Bay +3",
    "pick_side": "away",
-   "market": "flat",
-   "total_edge": 2.8,
-   "total_move": 0.0,
+   "market": "agrees",
+   "total_edge": 7.3,
+   "total_move": -4.5,
+   "total_pick": "Over 44",
+   "total_side": "over",
    "blocked": false
   },
   {
@@ -140,22 +142,22 @@
    "best_home": {
     "pt": 3.0,
     "px": 100,
-    "book": "DraftKings"
+    "book": "BetMGM"
    },
    "best_away": {
     "pt": -3.0,
-    "px": -110,
+    "px": -104,
     "book": "Pinnacle"
    },
    "best_over": {
     "pt": 52.5,
-    "px": -108,
+    "px": -112,
     "book": "BetRivers"
    },
    "best_under": {
     "pt": 53.5,
-    "px": -115,
-    "book": "ESPN BET"
+    "px": -110,
+    "book": "BetMGM"
    },
    "open_spread": 3.0,
    "open_total": 52.5,
@@ -189,7 +191,7 @@
    "home_qb": "Sam Darnold",
    "books": 8,
    "mkt_spread": -3.5,
-   "mkt_total": 39.0,
+   "mkt_total": 38.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -3.5,
@@ -202,13 +204,13 @@
     "book": "Pinnacle"
    },
    "best_over": {
-    "pt": 38.5,
-    "px": -110,
-    "book": "BetMGM"
+    "pt": 37.5,
+    "px": -115,
+    "book": "DraftKings"
    },
    "best_under": {
-    "pt": 39.5,
-    "px": -114,
+    "pt": 38.5,
+    "px": -110,
     "book": "BetRivers"
    },
    "open_spread": -3.5,
@@ -224,8 +226,8 @@
    },
    "edge": -1.8,
    "move": 0.0,
-   "total_edge": -0.9,
-   "total_move": -1.5,
+   "total_edge": 0.1,
+   "total_move": -2.5,
    "blocked": true
   },
   {
@@ -242,18 +244,18 @@
    "away_qb": "Joe Burrow",
    "home_qb": "Anthony Richardson",
    "books": 8,
-   "mkt_spread": 7.5,
+   "mkt_spread": 9.5,
    "mkt_total": 53.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 9.0,
+    "pt": 9.5,
     "px": -116,
-    "book": "BetOnline"
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": -7.5,
-    "px": -110,
-    "book": "FanDuel"
+    "px": -108,
+    "book": "BetRivers"
    },
    "best_over": {
     "pt": 53.5,
@@ -276,8 +278,8 @@
     "home_spread": 7.3,
     "total": 53.0
    },
-   "edge": -0.2,
-   "move": 0.0,
+   "edge": -2.2,
+   "move": 2.0,
    "total_edge": -0.5,
    "total_move": 0.0,
    "blocked": true
@@ -367,13 +369,13 @@
    },
    "best_over": {
     "pt": 42.5,
-    "px": -110,
-    "book": "BetOnline"
+    "px": -108,
+    "book": "Pinnacle"
    },
    "best_under": {
-    "pt": 43.0,
-    "px": -112,
-    "book": "BetMGM"
+    "pt": 42.5,
+    "px": -104,
+    "book": "DraftKings"
    },
    "open_spread": 3.0,
    "open_total": 42.5,
@@ -419,7 +421,7 @@
    },
    "best_away": {
     "pt": 3.0,
-    "px": 103,
+    "px": 101,
     "book": "Pinnacle"
    },
    "best_over": {
@@ -479,8 +481,8 @@
    },
    "best_over": {
     "pt": 41.5,
-    "px": -109,
-    "book": "BetRivers"
+    "px": -110,
+    "book": "FanDuel"
    },
    "best_under": {
     "pt": 42.5,
@@ -589,8 +591,8 @@
    },
    "best_away": {
     "pt": 3.0,
-    "px": -114,
-    "book": "DraftKings"
+    "px": -113,
+    "book": "BetOnline"
    },
    "best_over": {
     "pt": 40.5,
@@ -644,9 +646,9 @@
     "book": "BetRivers"
    },
    "best_away": {
-    "pt": -3.0,
-    "px": 102,
-    "book": "Pinnacle"
+    "pt": -2.5,
+    "px": -118,
+    "book": "BetMGM"
    },
    "best_over": {
     "pt": 42.5,
@@ -654,9 +656,9 @@
     "book": "FanDuel"
    },
    "best_under": {
-    "pt": 43.5,
-    "px": -115,
-    "book": "BetOnline"
+    "pt": 43.0,
+    "px": -107,
+    "book": "Pinnacle"
    },
    "open_spread": 3.0,
    "open_total": 43.0,
@@ -699,7 +701,7 @@
    },
    "best_away": {
     "pt": 3.0,
-    "px": -110,
+    "px": -105,
     "book": "ESPN BET"
    },
    "best_over": {
@@ -757,9 +759,9 @@
     "book": "Pinnacle"
    },
    "best_over": {
-    "pt": 46.5,
-    "px": -115,
-    "book": "BetOnline"
+    "pt": 47.0,
+    "px": -108,
+    "book": "Pinnacle"
    },
    "best_under": {
     "pt": 47.5,
@@ -801,8 +803,8 @@
    "mkt_total": 55.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 5.0,
-    "px": -114,
+    "pt": 4.0,
+    "px": -108,
     "book": "BetRivers"
    },
    "best_away": {
@@ -3629,7 +3631,9 @@
     "pt": 3.5,
     "px": -116,
     "book": "DraftKings"
-   }
+   },
+   "close": -3.5,
+   "clv": 0.0
   },
   {
    "game_id": "2026_16_BUF_DEN",
@@ -3660,8 +3664,8 @@
    "p": 0,
    "pct": 0.609,
    "picks": 24,
-   "avg_clv": -0.07,
-   "beat_close": 0.087
+   "avg_clv": -0.06,
+   "beat_close": 0.083
   },
   "totals": {
    "w": 6,

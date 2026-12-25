@@ -1078,7 +1078,9 @@
    "pt": 3.5,
    "px": -116,
    "book": "DraftKings"
-  }
+  },
+  "close": -3.5,
+  "clv": 0.0
  },
  {
   "game_id": "2026_16_BUF_DEN",
