@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T15:46:50.406156+00:00",
- "mode": "picks",
+ "generated_at": "2026-12-25T23:15:52.152960+00:00",
+ "mode": "late",
  "ratings": {
-  "status": "fresh",
+  "status": "cached",
   "updated": "2026-12-24T13:29:49+00:00",
   "teams": 365,
   "avg_eff": 107.68,
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 5,
-  "credits_remaining": "84"
+  "credits_remaining": "74"
  },
  "settings": {
   "hfa": 3.0,
