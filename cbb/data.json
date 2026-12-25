@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T12:45:48.732444+00:00",
- "mode": "open",
+ "generated_at": "2026-12-25T15:46:50.406156+00:00",
+ "mode": "picks",
  "ratings": {
   "status": "fresh",
   "updated": "2026-12-24T13:29:49+00:00",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 5,
-  "credits_remaining": "90"
+  "credits_remaining": "84"
  },
  "settings": {
   "hfa": 3.0,
