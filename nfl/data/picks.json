@@ -1080,7 +1080,12 @@
    "book": "DraftKings"
   },
   "close": -3.5,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   19,
+   21
+  ],
+  "result": "W"
  },
  {
   "game_id": "2026_16_BUF_DEN",
@@ -1101,6 +1106,13 @@
    "pt": 53.5,
    "px": -115,
    "book": "ESPN BET"
-  }
+  },
+  "close": 52.5,
+  "clv": 0.0,
+  "final": [
+   24,
+   20
+  ],
+  "result": "W"
  }
 ]
