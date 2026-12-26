@@ -1,16 +1,16 @@
-# CBB — Friday, Dec 25, 2026
+# CBB — Saturday, Dec 26, 2026
 
-**No plays today.** It's Christmas Day. The Odds API has no D1 games tipping today or tomorrow.
+**No plays today.** The Odds API has no D1 games tipping today. It's the second day of the holiday break.
 
 **Best bet: none today. There's no slate.** Best-bet record: **17-16-2** ([ledger](best_bets.md)).
 
-*Every pick is still a paper trade. The "agrees" bucket we play is 46-57-7 in December (avg CLV +0.09), so the record doesn't support real money yet. Ratings are about 26 hours old (Torvik CSV updated 8:29 AM ET Dec 24), inside the 30-hour window. The picks run finished cleanly.*
+*Every pick is still a paper trade. The "agrees" bucket we play is 89-86-7 overall (avg CLV +0.13, 23.6% beat the close), so the record doesn't support real money yet. **Ratings are about 50 hours old.** The Torvik CSV was last uploaded 8:29 AM ET Dec 24, which is past the 30-hour window. That doesn't matter today because there are no games. It will matter once the slate fills back in, so please upload a fresh CSV before then. The picks run finished cleanly.*
 
 ---
 
-## Yesterday (Dec 24)
+## Yesterday (Dec 25)
 
-No games, no logged picks and no best bet, so nothing to grade. The ledger has no pending rows.
+No games, no logged picks and no best bet, so there's nothing to grade. The ledger has no pending rows.
 
 **Running record (Torvik log), unchanged**
 
@@ -39,8 +39,9 @@ None.
 
 ## Notes
 
-- **Data:** The picks run [succeeded](https://github.com/zcathey/MLB-totals/actions/runs/51809380149). Lines status is ok (5 events). There are no unmatched team names.
-- **Duplicate run again:** a second `picks` run ([51809466997](https://github.com/zcathey/MLB-totals/actions/runs/51809466997)) started 41 seconds after this one. It fetched lines, then failed at the push step on a rebase conflict, so it changed nothing. It still spent 4 Odds API credits.
-- **Odds API credits: about 80 left** (84 after this run, 80 after the duplicate). That's down from 104 yesterday, with almost no games on the board. At roughly 20 a day, that's about 4 days, so credits could run out around Dec 29, just as the slate fills back in. Finding and turning off the duplicate `picks` dispatch would save about 4 a run. Topping up the key before conference play would also help.
+- **Data:** The picks run [succeeded](https://github.com/zcathey/MLB-totals/actions/runs/51970326873). Lines status is ok (5 events). There are no unmatched team names.
+- **No duplicate run today:** only one `picks` run fired this morning, unlike Dec 24 and 25.
+- **Odds API credits: 68 left.** Each run costs about 4 credits, so three runs a day use about 12. That's roughly 5 more days, which means the credits could run out around Dec 31, just as conference play fills the slate. Topping up the key before then would keep closing lines and CLV intact.
+- **Ratings:** The Torvik CSV is about 50 hours old (status `cached`). Upload a fresh one before the next full slate.
 - **Neutral sites:** No changes to `neutral.json`.
 - **Totals (tracking only):** Nothing to track today.
