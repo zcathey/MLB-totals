@@ -1114,5 +1114,26 @@
    20
   ],
   "result": "W"
+ },
+ {
+  "game_id": "2026_16_SF_KC",
+  "week": 16,
+  "date": "2026-12-27",
+  "kickoff": "2026-12-27T21:25:00+00:00",
+  "away": "SF",
+  "home": "KC",
+  "model_spread": 0.8,
+  "model_total": 52.2,
+  "logged": "2026-12-27T13:42:24.078347+00:00",
+  "type": "total",
+  "side": "over",
+  "pick": "Over 47",
+  "line": 47.0,
+  "edge": 5.2,
+  "best": {
+   "pt": 47.0,
+   "px": -117,
+   "book": "Pinnacle"
+  }
  }
 ]
