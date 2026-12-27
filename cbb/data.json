@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T12:45:49.186339+00:00",
- "mode": "open",
+ "generated_at": "2026-12-27T15:46:45.436846+00:00",
+ "mode": "picks",
  "ratings": {
   "status": "cached",
   "updated": "2026-12-24T13:29:49+00:00",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 16,
-  "credits_remaining": "54"
+  "credits_remaining": "48"
  },
  "settings": {
   "hfa": 3.0,
@@ -32,7 +32,7 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -13.5,
    "mkt_total": 144.5,
    "spread_src": "median",
@@ -42,8 +42,8 @@
     "book": "BetOnline"
    },
    "best_away": {
-    "pt": 14.5,
-    "px": -114,
+    "pt": 13.5,
+    "px": -110,
     "book": "BetRivers"
    },
    "open_spread": -13.5,
@@ -84,7 +84,7 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -30.5,
    "mkt_total": 147.5,
    "spread_src": "median",
@@ -94,7 +94,7 @@
     "book": "DraftKings"
    },
    "best_away": {
-    "pt": 32.5,
+    "pt": 31.5,
     "px": -113,
     "book": "BetRivers"
    },
@@ -143,14 +143,14 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -34.5,
    "mkt_total": 142.5,
    "spread_src": "median",
    "best_home": {
     "pt": -34.5,
-    "px": -107,
-    "book": "BetRivers"
+    "px": -110,
+    "book": "BetOnline"
    },
    "best_away": {
     "pt": 34.5,
@@ -199,19 +199,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 1,
+   "books": 5,
    "mkt_spread": -14.0,
    "mkt_total": 156.5,
    "spread_src": "median",
    "best_home": {
-    "pt": -14.0,
-    "px": -115,
-    "book": "BetOnline"
+    "pt": -13.5,
+    "px": -113,
+    "book": "DraftKings"
    },
    "best_away": {
-    "pt": 14.0,
-    "px": -105,
-    "book": "BetOnline"
+    "pt": 14.5,
+    "px": -115,
+    "book": "BetMGM"
    },
    "open_spread": -14.0,
    "open_total": 156.5,
@@ -251,7 +251,7 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -16.5,
    "mkt_total": 153.5,
    "spread_src": "median",
@@ -262,8 +262,8 @@
    },
    "best_away": {
     "pt": 16.5,
-    "px": -112,
-    "book": "DraftKings"
+    "px": -113,
+    "book": "BetRivers"
    },
    "open_spread": -16.5,
    "open_total": 153.5,
@@ -303,7 +303,7 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -36.5,
    "mkt_total": 135.5,
    "spread_src": "median",
@@ -333,7 +333,7 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -20.5,
    "mkt_total": 152.5,
    "spread_src": "median",
@@ -385,7 +385,7 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -25.5,
    "mkt_total": 144.5,
    "spread_src": "median",
@@ -395,9 +395,9 @@
     "book": "BetRivers"
    },
    "best_away": {
-    "pt": 26.0,
-    "px": -105,
-    "book": "BetOnline"
+    "pt": 26.5,
+    "px": -115,
+    "book": "BetMGM"
    },
    "open_spread": -25.5,
    "open_total": 144.5,
@@ -447,19 +447,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -7.5,
    "mkt_total": 143.5,
    "spread_src": "median",
    "best_home": {
-    "pt": -7.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -7.5,
+    "px": -102,
+    "book": "DraftKings"
    },
    "best_away": {
-    "pt": 7.5,
-    "px": -109,
-    "book": "BetRivers"
+    "pt": 8.0,
+    "px": -110,
+    "book": "BetOnline"
    },
    "open_spread": -7.5,
    "open_total": 143.5,
@@ -506,18 +506,18 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
+   "books": 5,
    "mkt_spread": -36.5,
-   "mkt_total": 149.5,
+   "mkt_total": 150.5,
    "spread_src": "median",
    "best_home": {
-    "pt": -35.5,
+    "pt": -36.0,
     "px": -110,
     "book": "BetOnline"
    },
    "best_away": {
     "pt": 37.5,
-    "px": -110,
+    "px": -113,
     "book": "BetRivers"
    },
    "open_spread": -36.5,
@@ -544,7 +544,7 @@
    "flags": [],
    "edge": 2.8,
    "move": 0.0,
-   "total_edge": 2.0,
+   "total_edge": 1.0,
    "sc_spread": -39.8,
    "sc_edge": -3.3,
    "sc_pick": "Arizona -36.5",
@@ -561,19 +561,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 3,
-   "mkt_spread": -13.5,
+   "books": 5,
+   "mkt_spread": -14.5,
    "mkt_total": 159.5,
    "spread_src": "median",
    "best_home": {
     "pt": -13.5,
-    "px": -116,
-    "book": "DraftKings"
+    "px": -120,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": 14.5,
     "px": -110,
-    "book": "BetOnline"
+    "book": "DraftKings"
    },
    "open_spread": -13.5,
    "open_total": 159.5,
@@ -595,16 +595,16 @@
    },
    "hw_away_rank": 179,
    "hw_home_rank": 110,
-   "hw_edge": 5.0,
+   "hw_edge": 6.0,
    "flags": [],
-   "edge": 1.6,
-   "move": 0.0,
+   "edge": 2.6,
+   "move": -1.0,
    "total_edge": 1.2,
    "sc_spread": -13.7,
-   "sc_edge": -0.2,
-   "hw_pick": "Cornell +13.5",
+   "sc_edge": 0.8,
+   "hw_pick": "Cornell +14.5",
    "hw_pick_side": "away",
-   "hw_market": "flat"
+   "hw_market": "against"
   }
  ],
  "unmatched": [
