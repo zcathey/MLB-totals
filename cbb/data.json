@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:46:45.436846+00:00",
+ "generated_at": "2026-12-27T15:47:15.110766+00:00",
  "mode": "picks",
  "ratings": {
   "status": "cached",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 16,
-  "credits_remaining": "48"
+  "credits_remaining": "44"
  },
  "settings": {
   "hfa": 3.0,
