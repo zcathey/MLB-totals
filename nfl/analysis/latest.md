@@ -1,95 +1,83 @@
-# Week 16 — Friday, Dec 25 (Christmas)
+# Week 16 — Sunday, Dec 27
 
-**No full play today.** Two edges were logged, and neither is endorsed. **Packers +3.5** has the model's biggest edge of the week (7.3), but the page shows the market flat. Bills–Broncos **under 52.5** reads flat on the page, but the market had already moved 3 points against it, up from 49.5, before the page's first snapshot. That makes it a pass. Rams–Seahawks is QB-flagged and has no edge anyway.
+**No plays today.** The only clean edge is **49ers–Chiefs over 47**, which was logged. The page shows the total as flat, but Covers has it down a point from a 48 open. That makes it market-against, so it's a pass. The other four edges today (Falcons +3.5, Dolphins +4, Cardinals +7.5, Patriots–Jets over 41) are all QB-flagged. In two of them the model also has the wrong starter listed.
 
-Data: the 8 AM picks run hadn't fired by 9:22 AM ET, and the data was 10.5 hours old, so I started a picks run. It finished in under a minute and logged both picks. Lines OK (31 events, 8 books per game, 86 credits left). Written about 9:45 AM ET, before inactives.
+Data: the 8 AM picks run hadn't fired by 8:41 AM ET, and the data was from last night's 7:04 PM `late` run. I started a picks run, and it finished in under a minute. SF–KC over 47 was logged at 8:42 AM lines. Lines OK (26 events, 8 books per game, 50 credits left). Written about 9:00 AM ET, before inactives (11:30 AM ET for the 1 PM games).
 
 ---
 
-## Results since last night's write-up
+## Results since Friday morning's write-up
 
-No logged picks. Texans–Eagles was QB-flagged.
+| Pick | Market | Line | Close (page / nflverse) | CLV | Result |
+|---|---|---|---|---|---|
+| Packers +3.5 at CHI | flat | +3.5 | +3.5 / +3.5 | 0.0 | **W**, CHI 21-19 |
+| Bills–Broncos under 52.5 | flat* | 52.5 | 52.5 / 53.5 | 0.0 / −1.0 | **W**, 44 total |
 
-**Houston won 17-13** ([Fox Sports](https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114)). Philadelphia +6.5 covered, and 30 points went well under 36. That's one flagged ATS win for the model and one flagged O/U loss (it had 39.3). The storm game played like a storm game. These will show up in the backtest once Week 16 is graded.
+- **Packers +3.5 won.** Chicago won by 2. The model's biggest edge of the week cashed, at no CLV either way.
+- **The BUF–DEN under won, but it was the wrong side of the move.** I called it a pass on Friday because the total had already gone 49.5 → 52.5 before the page's first snapshot. It went under anyway. nflverse closed it at 53.5, so against the close it's −1.0 CLV. The page's own close (52.5, 2:15 PM ET) shows 0.0. *It's logged as flat because the page never saw the move.
+- **Flagged games, no logged picks:** Seahawks 20, Rams 13. Bengals 41, Colts 23 (CIN −10 covered easily). Commanders 17, Vikings 10. None had an edge at its threshold.
 
-## Running record (logged picks, unchanged)
+## Running record (logged picks)
 
-| | W-L | CLV (nflverse close) |
-|---|---|---|
-| Spreads | 14-9 | −0.07 |
-| Totals | 6-8 | 0.00 |
-| Agrees | 3-4 (1-4 spreads, 2-0 totals) | — |
-| Against | 7-8 (4-1 spreads, 3-7 totals) | — |
-| Flat | 10-5 (9-4 spreads, 1-1 totals) | — |
+| | W-L | CLV (page) | Beat close |
+|---|---|---|---|
+| Spreads | 15-9 | −0.06 | 2 of 24 |
+| Totals | 7-8 | 0.00 | 6 of 15 |
+| Agrees | 3-4 (1-4 spreads, 2-0 totals) | — | — |
+| Against | 7-8 (4-1 spreads, 3-7 totals) | — | — |
+| Flat | 12-5 (10-4 spreads, 2-1 totals) | — | — |
 
-That's 20-17, with two pending today: GB +3.5 and BUF–DEN under 52.5. Both are flat. `record` now counts 24 spreads and 15 totals because it includes the pending picks.
+That's 22-17 over 39 graded picks, with one pending (SF–KC over 47). CLV is still about zero. The record is beating closing lines in its results, not in its numbers, and at 39 picks that's mostly variance. Flat spreads are 10-4. Agrees spreads are 1-4. Both samples are too small to read anything into. The buckets are by hand. `record` has no flat bucket, and totals carry no market tag.
 
-## Backtest (Weeks 4–15, closing lines, unchanged)
+## Backtest (Weeks 4–16, closing lines; Week 16 through Saturday)
 
 | | ATS | O/U |
 |---|---|---|
-| All edges | 60-47-3 (56%) | 40-38 (51%) |
-| Clean (no QB flag) | 31-23-3 (57%) | 24-23 (51%) |
-| QB-flagged | 29-24 (55%) | 16-15 (52%) |
+| All edges | 62-47-3 (57%) | 41-38 (52%) |
+| Clean (no QB flag) | 32-23-3 (58%) | 25-23 (52%) |
+| QB-flagged | 30-24 (56%) | 16-15 (52%) |
+
+This week added GB +3.5 (clean, W) and PHI +6.5 (flagged, W) on the spread side, plus the BUF–DEN under (clean, W). Clean spread edges are still the only line clearly above break-even (52.4%). Totals edges are a coin flip, clean or not.
 
 ---
 
-## Packers at Bears, 1:00 PM ET (Soldier Field, outdoors) — logged, flat, not endorsed
+## 49ers at Chiefs, 4:25 PM ET (Arrowhead, outdoors) — logged over, pass
 
 | | Model | Market (page open) | Edge | Move |
 |---|---|---|---|---|
-| Spread | GB −3.8 | CHI −3.5 (−3.5) | 7.3 toward GB | 0 |
-| Total | 51.3 | 48.5 (48.5) | 2.8 over | 0 |
+| Spread | SF −0.8 | SF −3 (−3) | 2.2 toward KC | 0 |
+| Total | 52.2 | 47 (47) | 5.2 over | 0 page / 1 down at Covers |
 
-**Where the edge comes from.** The model has Green Bay 5th and Chicago 16th. Chicago is 11-3 with a +6.2 margin per game, but it allows 5.86 yards per play, which ranks 27th on defense. The model trusts yards per play, and the market trusts the record. Three of Chicago's 14 games were started by Case Keenum and Tyson Bagent (nflverse). That isn't enough to trigger the flag (Williams has 11 of 14), but it pulls the Bears' rating down some. Williams missed three games with a hamstring and has been back since Week 15 ([SI, Dec 21](https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026)). Some of the 7.3 is real disagreement, and some of it is that.
+**Where the edge comes from.** It's a meeting of the model's No. 1 and No. 3 teams. SF has the best offense by yards per play (6.45). KC is 4th on offense and 3rd on defense, and Mahomes has started all 14. The model projects 26.5–25.7.
 
-**Market.** The page shows no move since its Dec 22 open. Earlier, DraftKings had Chicago −4.5 on Dec 21 (SI, same link), so the market has come a point toward Green Bay. That's a weak "agrees," from outside the page, at a price that now leans toward 3. Chicago −3 is −120 at ESPN BET, and Green Bay +3.5 is −116. Read strictly, it's flat. It's the closest thing to a play today, but it isn't a full one.
+**Why it's a pass.** [Covers](https://www.covers.com/nfl/weather-report-week-16-2026) (updated 3:59 AM ET) has the total at 47, **down 1 from a 48 open**. The page's first snapshot (Dec 22) was already at 47. That's the same blind spot that made BUF–DEN look flat on Friday. Read by the framework, the market moved against the over. There's also a model-blind reason for the move. **The 49ers are without WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), G Dominick Puni (knee) and CB Deommodore Lenoir (knee).** LB Dre Greenlaw and RB Isaac Guerendo are questionable ([49ers Webzone, Dec 25](https://www.49erswebzone.com/articles/206511-chiefs-injury-report-samuel-others/)). Losing two top receivers and a starting guard is exactly what a team-level yards-per-play model can't see.
 
-**Injuries** (final reports, [Packers.com, Dec 24](https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report)):
-- **Packers out:** CB Brandon Cisse (ankle), CB Kamal Hadden (hamstring), EDGE Collin Oliver (calf). **Questionable:** DT Warren Brinson (groin). Josh Jacobs and Christian Watson have no designation ([Heavy, Dec 24](https://heavy.com/sports/nfl/chicago-bears/chicago-bears-news-christian-watson-josh-jacobs-nfl-news/)).
-- **Bears out:** DB Kyler Gordon (hamstring), DB Elijah Hicks (toe), LB Buddy Johnson (hamstring), DB Clark Phillips III (knee). **Questionable:** DB Dillon Thieneman (concussion), DB Coby Bryant (knee), RB Zavier Scott (thumb). That's four of Chicago's DBs out or questionable, which helps Green Bay's case.
+**Chiefs:** DE Felix Anudike-Uzomah (elbow) and DT Omarr Norman-Lott (knee, illness) are out. C Creed Humphrey (knee) is questionable. Mahomes, Rashee Rice and Trey Smith were full participants Friday (same link). I didn't find Purdy on the report, and Mac Jones was limited (ankle) as the backup.
 
-**Weather.** 29°F, feels like 16, dry, WSW wind at 20 mph with gusts to 30 ([Covers, Dec 24 7:45 PM](https://www.covers.com/nfl/weather-report-week-16-2026)). The same page has BetMGM's total down half a point, to 48. The wind takes some of the value out of the Bears' depleted secondary.
+**Weather:** about 47°F, wind 0–5 mph, dry ([Covers](https://www.covers.com/nfl/weather-report-week-16-2026)). There's no weather case against the over. The case against it is personnel.
 
-**Best numbers** (feed): GB +3.5 (−116, DraftKings), CHI −3 (−120, ESPN BET). Over 47.5 (−114, DraftKings), under 48.5 (−109, Pinnacle).
+**Best numbers** (feed): over 47 (−117, Pinnacle), under 47.5 (−108, BetMGM). SF −2.5 (−115, DraftKings), KC +3 (−120, ESPN BET).
 
 ---
 
-## Bills at Broncos, 4:30 PM ET (Empower Field, outdoors) — logged under, pass
+## QB-flagged games with edges (never plays)
 
-| | Model | Market (page open) | Edge | Move |
-|---|---|---|---|---|
-| Spread | BUF −2.9 | BUF −3 (−3) | 0.1 | 0 |
-| Total | 46.8 | 52.5 (52.5) | 5.7 under | 0 page / 3 up before it |
+**Buccaneers at Falcons, 1:00 PM (dome) — model ATL +3.5, edge 9.6, against (3 → 3.5).** The rating is Penix's. He's on IR (shoulder), and **Daniel Jones makes his first Falcons start**, off the practice squad. **Bijan Robinson (knee) and Drake London (concussion) are out**, along with DB Billy Bowman ([WJCL, Dec 27](https://www.wjcl.com/article/atlanta-falcons-roster-moves-buccaneers-injuries/74797356)). For Tampa, S Antoine Winfield Jr. and RB Bucky Irving are out, and LB Alex Anzalone and T Justin Skule are questionable ([Buccaneers.com, Dec 25](https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-25-winfield-jr-and-irving-ruled-out)). The 9.6 edge is almost entirely the model not knowing who's playing.
 
-**The move the page missed.** BetMGM opened the total at 49.5, and it rose to 52.5 before the page's Dec 22 first snapshot. Covers puts the move down to injuries in Denver's front seven, not weather (same Covers link). By the framework, that's a market-against total, so it's a pass. The page logs it as flat because its "open" came after the move.
+**Chargers at Dolphins, 1:00 PM (outdoors) — model MIA +4, edge 5.2, flat.** The page lists Kyle McCord, but **Malik Willis starts**. Jeff Hafley confirmed it Wednesday ([DolphinsTalk](https://dolphinstalk.com/2026/12/jeff-hafley-miami-dolphins-press-conference-chargers-week-16/)), and Willis had no game status after full practices ([Chargers.com, Dec 25](https://www.chargers.com/news/dolphins-injury-report-week-16-2026)). **Dolphins out:** S Zayne Anderson, WR Jalen Reagor, G Jonah Savaiinaea. **Chargers out:** WR Tre' Harris, LB Daiyan Henley, T Isaiah World. TE David Njoku is questionable (same link). Weather: 78°F, wind 2–3 mph, about a 12% chance of showers ([Covers](https://www.covers.com/nfl/weather-report-week-16-2026)).
 
-**Injuries:**
-- **Broncos out:** ILB Alex Singleton (high ankle), OLB Jonathon Cooper (ankle). **Questionable:** DT Malcolm Roach (illness), RT Mike McGlinchey (ankle). D.J. Jones and Tyler Onyedim are back from the illness and have no designation ([DenverSports, Dec 24](https://denversports.com/nfl/denver-broncos/broncos-without-cooper-singleton); [Broncos.com, Dec 23](https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills)).
-- **Bills:** I couldn't find Buffalo's final Week 16 report. The search turned up last January's playoff reports instead. Greg Rousseau had been working back from injury ([Heavy, Dec 21](https://heavy.com/sports/nfl/buffalo-bills/bills-benefit-2-broncos-injuries-christmas-game/)), but I didn't find his status.
+**Cardinals at Saints, 1:00 PM (dome) — model ARI +7.5, edge 8.2, against (−6 → −7.5).** The page lists Kedon Slovis, but **Slovis is out (chest/abdomen) and Carson Beck starts**, with Josh Johnson as the backup ([Cardinals.com, Dec 25](https://www.azcardinals.com/news/injury-report-week-16-vs-saints); [Bleacher Report, Dec 21](https://bleacherreport.com/articles/25547612-carson-beck-will-start-cardinals-vs-saints-amid-new-kedon-slovis-injury-update)). That explains the 1.5-point move. For New Orleans, QB Tyler Shough, WR Barion Brown, CB Martin Emerson Jr. and EDGE Anfernee Jennings are out (same Cardinals.com link). I couldn't confirm that Rattler starts, though the page lists him.
 
-**Weather.** 53°F, dry, wind 3–5 mph (Covers). No weather case for the under.
+**Patriots at Jets, 1:00 PM (outdoors) — model over 41, edge 5.9, flat page / +0.5 at Covers.** **Drake Maye (fibula) is out again.** Tommy DeVito (chest) is questionable but expected to start. RBs TreVeyon Henderson and Reggie Gilliam are out, and Rhamondre Stevenson is questionable ([Ball Exclusives](https://ballexclusives.com/patriots-rule-out-drake-maye-again-tommy-devito-questionable-vs-jets/)). **Jets:** EDGE David Bailey, OL Dylan Parham and TE Jeremy Ruckert are questionable ([NewYorkJets.com, Dec 25](https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-friday-12-25-2026)). Weather: upper 40s, wind 2–3 mph, dry (Covers).
 
-**Best numbers** (feed): under 53.5 (−115, ESPN BET) is a better number than the logged 52.5. Over 52.5 (−108, BetRivers). BUF −3 (−110, Pinnacle), DEN +3 (+100, DraftKings).
-
----
-
-## Rams at Seahawks, 8:15 PM ET (Lumen Field, outdoors) — QB-flagged, no edge
-
-| | Model | Market (page open) | Edge | Move |
-|---|---|---|---|---|
-| Spread | SEA −5.3 | SEA −3.5 (−3.5) | 1.8 toward SEA | 0 |
-| Total | 38.1 | 39 (40.5) | 0.9 under | 1.5 down |
-
-Flagged because Darnold has started 8 of Seattle's 14. Neither edge reaches its threshold anyway. The total has dropped from 41 to 39 at BetMGM, and Covers doesn't think the weather explains it. It's 46°F, wind 7 mph, 3% chance of rain. The Rams' injuries probably do. **Rams out:** WR Davante Adams (hamstring), ILB Omar Speights (knee). **Questionable:** OLB Myles Garrett (knee). Puka Nacua has been out since Week 9 ([Heavy, Dec 23](https://heavy.com/sports/nfl/seattle-seahawks/seahawks-rams-davante-adams-ruled-out-christmas/)). **Seahawks out:** RB Zach Charbonnet (concussion), CB Josh Jobe (knee), CB Julian Neal (hamstring). **Questionable:** WR Irvin Charles (ribs) ([Rams.com, Dec 24](https://www.therams.com/news/rams-injury-report-week-16-2026-at-seahawks-davante-adams-ruled-out-and-omar-speights-ruled-out-josh-wallace-no-game-status-designation)).
+**No edge:** Browns–Ravens (flagged), Panthers–Steelers (flagged; total edge 3.2), Titans–Raiders (flagged), Jaguars–Cowboys (clean; spread edge 2.7, total 0.1). Monday's Giants–Lions shows DET −6 at a 4.5 edge, but it's flagged (McCarthy 8 of 14).
 
 ---
 
 ## Data notes
 
-- **I started today's picks run at 9:22 AM ET.** The scheduled 8 AM run hadn't fired. It's been landing around 2:30 PM ET, which would have been after the 1:00 PM kickoff and too late to log GB +3.5.
-- **No late runs are scheduled for Friday.** The README's windows are Thu/Sat/Sun/Mon. Unless someone starts `late` runs by hand before 4:30 and 8:15 PM, all three games' closes will be this morning's lines.
-- **Thursday's 7 PM late run fired at 10:54 PM ET**, during Texans–Eagles. It wrote in-game odds into the page's game row (PHI −2.5, total 26). `closers.json` correctly kept the 2:28 PM line (6.5, 36). The page display shouldn't take lines for started games.
-- **The page's "open" is its first snapshot, not the market's open.** Today that hides a 3-point total move (BUF–DEN) and a 1-point spread move (GB–CHI). An earlier snapshot, starting Monday or Tuesday when lines post, would tag these correctly.
-- **Credits are at 86**, down from 96 last night.
+- **I started today's picks run at 8:42 AM ET.** The scheduled 8 AM run hadn't fired. It had also missed by game time on Dec 20 and Dec 25. Without the manual run, SF–KC would have been logged from stale lines, or not at all.
+- **The page's starter list is wrong for two games.** It has McCord (MIA) instead of Willis and Slovis (ARI) instead of Beck. Both games are flagged anyway, but the flag is firing for the wrong reason. If a starter changes in a game the model otherwise rates as clean, the page won't catch it. The page lags because nflverse's starter field trails the news.
+- **The page's "open" still misses early moves.** Today it hid a 1-point total drop on SF–KC, and on Friday a 3-point move on BUF–DEN. Both logged totals were tagged flat when the market had moved against them.
+- **Credits are at 50**, down from 86 Friday morning. Sunday's three `late` runs plus Monday's will use about 8 more. That's fine for this week, but it's worth watching over the last two weeks of the season.
 - **Totals still have no market tag** in `picks.json`, and `record` has no "flat" bucket. The buckets above are by hand.
