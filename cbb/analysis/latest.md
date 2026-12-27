@@ -38,7 +38,7 @@ No games. The feed has 16 events, and the 11 shown on the slate all tip Monday (
 | West Florida at Tarleton St. | TARL −7.5 | −11.9 | 4.4 (TARL) |
 | Gardner Webb at Kentucky | UK −30.5 | −26.5 | 4.0 (GWEB) |
 
-Three of the four are 25+ point road dogs, which has been the model's weak spot. Hardwood agrees on Oklahoma (−19.0 vs −25.5) but not on Ole Miss (−34.0). West Florida at Tarleton St. is the only shorter spread. Monday's 10:45 AM picks run will re-check all of these with Monday-morning lines and, ideally, fresh ratings.
+Three of the four are 25+ point road dogs, which has been the model's weak spot. Hardwood agrees on Oklahoma (−18.8) and Kentucky (−25.7) but not on Ole Miss (−34.0) or Tarleton St. (−8.4). West Florida at Tarleton St. is the only shorter spread. Monday's 10:45 AM picks run will re-check all of these with Monday-morning lines and, ideally, fresh ratings.
 
 ---
 
