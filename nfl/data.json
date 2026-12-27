@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:54:32.085301+00:00",
+ "generated_at": "2026-12-27T23:16:59.994867+00:00",
  "mode": "late",
  "season": 2026,
  "week": 16,
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 10,
-  "credits_remaining": "38"
+  "events": 20,
+  "credits_remaining": "34"
  },
  "settings": {
   "points_base": 23.0,
@@ -51,17 +51,17 @@
     "Philadelphia: Milton started 7 of 15"
    ],
    "model": {
-    "away_pts": 20.1,
-    "home_pts": 17.8,
-    "home_spread": 2.3,
-    "total": 37.9
+    "away_pts": 20.3,
+    "home_pts": 17.9,
+    "home_spread": 2.4,
+    "total": 38.2
    },
-   "edge": -4.2,
+   "edge": -4.1,
    "move": -1.0,
    "pick": "Philadelphia +6.5",
    "pick_side": "home",
    "market": "agrees",
-   "total_edge": 2.4,
+   "total_edge": 2.7,
    "total_move": -1.0,
    "blocked": true
   },
@@ -90,17 +90,17 @@
    "open_total": 48.5,
    "flags": [],
    "model": {
-    "away_pts": 26.7,
-    "home_pts": 22.2,
+    "away_pts": 26.8,
+    "home_pts": 22.3,
     "home_spread": 4.5,
-    "total": 48.9
+    "total": 49.1
    },
    "edge": 8.0,
    "move": 0.0,
    "pick": "Green Bay +3.5",
    "pick_side": "away",
    "market": "flat",
-   "total_edge": 1.4,
+   "total_edge": 1.6,
    "total_move": -1.0,
    "blocked": false
   },
@@ -112,7 +112,7 @@
    "away_name": "Buffalo",
    "home_name": "Denver",
    "away_rank": 6,
-   "home_rank": 14,
+   "home_rank": 13,
    "neutral": false,
    "started": true,
    "away_qb": "Josh Allen",
@@ -129,14 +129,14 @@
    "open_total": 52.5,
    "flags": [],
    "model": {
-    "away_pts": 24.7,
-    "home_pts": 22.6,
+    "away_pts": 24.8,
+    "home_pts": 22.7,
     "home_spread": 2.1,
-    "total": 47.2
+    "total": 47.5
    },
    "edge": -0.9,
    "move": 0.0,
-   "total_edge": -6.3,
+   "total_edge": -6.0,
    "total_move": 1.0,
    "total_pick": "Under 53.5",
    "total_side": "under",
@@ -150,7 +150,7 @@
    "away_name": "LA Rams",
    "home_name": "Seattle",
    "away_rank": 7,
-   "home_rank": 2,
+   "home_rank": 3,
    "neutral": false,
    "started": true,
    "away_qb": "Matthew Stafford",
@@ -205,17 +205,17 @@
     "Indianapolis: Richardson started 4 of 15"
    ],
    "model": {
-    "away_pts": 28.9,
-    "home_pts": 23.3,
-    "home_spread": 5.5,
-    "total": 52.2
+    "away_pts": 29.2,
+    "home_pts": 23.5,
+    "home_spread": 5.7,
+    "total": 52.6
    },
-   "edge": -4.0,
+   "edge": -3.8,
    "move": 2.0,
    "pick": "Indianapolis +9.5",
    "pick_side": "home",
    "market": "against",
-   "total_edge": -1.3,
+   "total_edge": -0.9,
    "total_move": 0.0,
    "blocked": true
   },
@@ -227,7 +227,7 @@
    "away_name": "Washington",
    "home_name": "Minnesota",
    "away_rank": 15,
-   "home_rank": 8,
+   "home_rank": 9,
    "neutral": false,
    "started": true,
    "away_qb": "Jayden Daniels",
@@ -246,17 +246,17 @@
     "Minnesota: Cousins started 7 of 15"
    ],
    "model": {
-    "away_pts": 18.1,
-    "home_pts": 21.4,
-    "home_spread": -3.3,
-    "total": 39.5
+    "away_pts": 18.0,
+    "home_pts": 21.6,
+    "home_spread": -3.6,
+    "total": 39.6
    },
-   "edge": 3.7,
+   "edge": 3.4,
    "move": 0.0,
    "pick": "Washington +7",
    "pick_side": "away",
    "market": "flat",
-   "total_edge": -2.0,
+   "total_edge": -1.9,
    "total_move": 0.0,
    "blocked": true
   },
@@ -267,55 +267,39 @@
    "home": "ATL",
    "away_name": "Tampa Bay",
    "home_name": "Atlanta",
-   "away_rank": 28,
-   "home_rank": 13,
+   "away_rank": 26,
+   "home_rank": 14,
    "neutral": false,
    "started": true,
    "away_qb": "Baker Mayfield",
    "home_qb": "Daniel Jones",
-   "books": 6,
-   "mkt_spread": 14.0,
-   "mkt_total": 39.0,
-   "spread_src": "Pinnacle",
-   "best_home": {
-    "pt": 16.5,
-    "px": 350,
-    "book": "BetMGM"
-   },
-   "best_away": {
-    "pt": -14.0,
-    "px": -129,
-    "book": "Pinnacle"
-   },
-   "best_over": {
-    "pt": 35.5,
-    "px": 250,
-    "book": "BetMGM"
-   },
-   "best_under": {
-    "pt": 39.0,
-    "px": -108,
-    "book": "Pinnacle"
-   },
+   "books": 0,
+   "mkt_spread": 3.0,
+   "mkt_total": 40.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": 3.0,
    "open_total": 42.5,
    "flags": [
-    "Atlanta: Jones has no starts; rating is from Penix (10 of 14)"
+    "Atlanta: Jones started 1 of 15"
    ],
    "model": {
-    "away_pts": 19.4,
-    "home_pts": 25.5,
-    "home_spread": -6.1,
-    "total": 44.9
+    "away_pts": 19.9,
+    "home_pts": 25.1,
+    "home_spread": -5.1,
+    "total": 45.0
    },
-   "edge": -20.1,
-   "move": 11.0,
-   "pick": "Atlanta +14",
+   "edge": -8.1,
+   "move": 0.0,
+   "pick": "Atlanta +3",
    "pick_side": "home",
-   "market": "against",
-   "total_edge": 5.9,
-   "total_move": -3.5,
-   "total_pick": "Over 39",
+   "market": "flat",
+   "total_edge": 4.5,
+   "total_move": -2.0,
+   "total_pick": "Over 40.5",
    "total_side": "over",
    "blocked": true
   },
@@ -326,57 +310,36 @@
    "home": "BAL",
    "away_name": "Cleveland",
    "home_name": "Baltimore",
-   "away_rank": 17,
+   "away_rank": 16,
    "home_rank": 10,
    "neutral": false,
    "started": true,
    "away_qb": "Shedeur Sanders",
    "home_qb": "Jacoby Brissett",
-   "books": 6,
-   "mkt_spread": -14.5,
-   "mkt_total": 33.5,
-   "spread_src": "Pinnacle",
-   "best_home": {
-    "pt": -6.5,
-    "px": -625,
-    "book": "BetRivers"
-   },
-   "best_away": {
-    "pt": 14.5,
-    "px": -103,
-    "book": "Pinnacle"
-   },
-   "best_over": {
-    "pt": 33.5,
-    "px": 433,
-    "book": "DraftKings"
-   },
-   "best_under": {
-    "pt": 33.5,
-    "px": -119,
-    "book": "Pinnacle"
-   },
+   "books": 0,
+   "mkt_spread": -3.0,
+   "mkt_total": 42.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": -2.5,
    "open_total": 40.5,
    "flags": [
-    "Cleveland: Sanders started 4 of 14",
-    "Baltimore: Brissett started 4 of 14"
+    "Cleveland: Sanders started 5 of 15",
+    "Baltimore: Brissett started 5 of 15"
    ],
    "model": {
-    "away_pts": 20.2,
-    "home_pts": 23.6,
-    "home_spread": -3.4,
-    "total": 43.8
+    "away_pts": 19.6,
+    "home_pts": 22.6,
+    "home_spread": -3.0,
+    "total": 42.1
    },
-   "edge": 11.1,
-   "move": -12.0,
-   "pick": "Cleveland +14.5",
-   "pick_side": "away",
-   "market": "against",
-   "total_edge": 10.3,
-   "total_move": -7.0,
-   "total_pick": "Over 33.5",
-   "total_side": "over",
+   "edge": 0.0,
+   "move": -0.5,
+   "total_edge": -0.4,
+   "total_move": 2.0,
    "blocked": true
   },
   {
@@ -386,51 +349,38 @@
    "home": "MIA",
    "away_name": "LA Chargers",
    "home_name": "Miami",
-   "away_rank": 23,
-   "home_rank": 24,
+   "away_rank": 27,
+   "home_rank": 22,
    "neutral": false,
    "started": true,
    "away_qb": "Justin Herbert",
    "home_qb": "Kyle McCord",
-   "books": 3,
-   "mkt_spread": -0.5,
-   "mkt_total": 42.0,
-   "spread_src": "median",
-   "best_home": {
-    "pt": 2.5,
-    "px": -132,
-    "book": "DraftKings"
-   },
-   "best_away": {
-    "pt": 1.5,
-    "px": -10000,
-    "book": "BetMGM"
-   },
-   "best_over": {
-    "pt": 39.5,
-    "px": 194,
-    "book": "FanDuel"
-   },
-   "best_under": {
-    "pt": 44.5,
-    "px": 149,
-    "book": "DraftKings"
-   },
+   "books": 0,
+   "mkt_spread": 4.5,
+   "mkt_total": 42.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": 4.0,
    "open_total": 41.5,
    "flags": [
-    "Miami: McCord started 6 of 14"
+    "Miami: McCord started 7 of 15"
    ],
    "model": {
-    "away_pts": 19.5,
-    "home_pts": 20.7,
-    "home_spread": -1.2,
-    "total": 40.2
+    "away_pts": 19.2,
+    "home_pts": 21.7,
+    "home_spread": -2.5,
+    "total": 40.8
    },
-   "edge": -0.7,
-   "move": -4.5,
-   "total_edge": -1.8,
-   "total_move": 0.5,
+   "edge": -7.0,
+   "move": 0.5,
+   "pick": "Miami +4.5",
+   "pick_side": "home",
+   "market": "against",
+   "total_edge": -1.7,
+   "total_move": 1.0,
    "blocked": true
   },
   {
@@ -440,57 +390,39 @@
    "home": "NO",
    "away_name": "Arizona",
    "home_name": "New Orleans",
-   "away_rank": 22,
-   "home_rank": 29,
+   "away_rank": 23,
+   "home_rank": 27,
    "neutral": false,
    "started": true,
    "away_qb": "Kedon Slovis",
    "home_qb": "Spencer Rattler",
-   "books": 7,
-   "mkt_spread": -21.5,
-   "mkt_total": 61.5,
-   "spread_src": "Pinnacle",
-   "best_home": {
-    "pt": -21.5,
-    "px": -140,
-    "book": "Pinnacle"
-   },
-   "best_away": {
-    "pt": 22.5,
-    "px": -225,
-    "book": "BetMGM"
-   },
-   "best_over": {
-    "pt": 54.5,
-    "px": 110,
-    "book": "FanDuel"
-   },
-   "best_under": {
-    "pt": 61.5,
-    "px": -124,
-    "book": "Pinnacle"
-   },
+   "books": 0,
+   "mkt_spread": -7.5,
+   "mkt_total": 44.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": -6.0,
    "open_total": 44.5,
    "flags": [
-    "Arizona: Slovis started 2 of 14",
-    "New Orleans: Rattler started 3 of 14"
+    "Arizona: Slovis started 3 of 15",
+    "New Orleans: Rattler started 4 of 15"
    ],
    "model": {
-    "away_pts": 22.0,
-    "home_pts": 21.2,
-    "home_spread": 0.7,
-    "total": 43.2
+    "away_pts": 21.7,
+    "home_pts": 22.9,
+    "home_spread": -1.1,
+    "total": 44.6
    },
-   "edge": 22.2,
-   "move": -15.5,
-   "pick": "Arizona +21.5",
+   "edge": 6.4,
+   "move": -1.5,
+   "pick": "Arizona +7.5",
    "pick_side": "away",
    "market": "against",
-   "total_edge": -18.3,
-   "total_move": 17.0,
-   "total_pick": "Under 61.5",
-   "total_side": "under",
+   "total_edge": 0.1,
+   "total_move": 0.0,
    "blocked": true
   },
   {
@@ -500,55 +432,36 @@
    "home": "NYJ",
    "away_name": "New England",
    "home_name": "NY Jets",
-   "away_rank": 8,
-   "home_rank": 10,
+   "away_rank": 12,
+   "home_rank": 8,
    "neutral": false,
    "started": true,
    "away_qb": "Tommy DeVito",
    "home_qb": "Geno Smith",
-   "books": 5,
-   "mkt_spread": -33.5,
-   "mkt_total": 34.5,
-   "spread_src": "median",
-   "best_home": {
-    "pt": -33.5,
-    "px": -190,
-    "book": "ESPN BET"
-   },
-   "best_away": {
-    "pt": 33.5,
-    "px": 1100,
-    "book": "BetMGM"
-   },
-   "best_over": {
-    "pt": 34.5,
-    "px": 1050,
-    "book": "BetMGM"
-   },
-   "best_under": {
-    "pt": 34.5,
-    "px": -120,
-    "book": "ESPN BET"
-   },
+   "books": 0,
+   "mkt_spread": -2.5,
+   "mkt_total": 41.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": -2.5,
    "open_total": 41.0,
    "flags": [
-    "New England: DeVito started 3 of 14"
+    "New England: DeVito started 4 of 15"
    ],
    "model": {
-    "away_pts": 23.0,
-    "home_pts": 23.9,
-    "home_spread": -1.0,
-    "total": 46.9
+    "away_pts": 21.9,
+    "home_pts": 24.5,
+    "home_spread": -2.5,
+    "total": 46.4
    },
-   "edge": 32.5,
-   "move": -31.0,
-   "pick": "New England +33.5",
-   "pick_side": "away",
-   "market": "against",
-   "total_edge": 12.4,
-   "total_move": -6.5,
-   "total_pick": "Over 34.5",
+   "edge": 0.0,
+   "move": 0.0,
+   "total_edge": 4.9,
+   "total_move": 0.5,
+   "total_pick": "Over 41.5",
    "total_side": "over",
    "blocked": true
   },
@@ -559,56 +472,35 @@
    "home": "PIT",
    "away_name": "Carolina",
    "home_name": "Pittsburgh",
-   "away_rank": 12,
+   "away_rank": 10,
    "home_rank": 20,
    "neutral": false,
    "started": true,
    "away_qb": "Bryce Young",
    "home_qb": "Will Howard",
-   "books": 5,
-   "mkt_spread": 9.5,
-   "mkt_total": 21.5,
-   "spread_src": "median",
-   "best_home": {
-    "pt": 10.5,
-    "px": -280,
-    "book": "FanDuel"
-   },
-   "best_away": {
-    "pt": -7.5,
-    "px": -400,
-    "book": "BetRivers"
-   },
-   "best_over": {
-    "pt": 21.5,
-    "px": -133,
-    "book": "Pinnacle"
-   },
-   "best_under": {
-    "pt": 25.5,
-    "px": -165,
-    "book": "BetMGM"
-   },
+   "books": 0,
+   "mkt_spread": 3.0,
+   "mkt_total": 42.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": 3.0,
    "open_total": 43.0,
    "flags": [
-    "Pittsburgh: Howard has no starts; rating is from Rodgers (10 of 14)"
+    "Pittsburgh: Howard started 1 of 15"
    ],
    "model": {
-    "away_pts": 23.5,
-    "home_pts": 22.7,
-    "home_spread": 0.8,
-    "total": 46.2
+    "away_pts": 22.6,
+    "home_pts": 21.8,
+    "home_spread": 0.7,
+    "total": 44.4
    },
-   "edge": -8.7,
-   "move": 6.5,
-   "pick": "Pittsburgh +9.5",
-   "pick_side": "home",
-   "market": "against",
-   "total_edge": 24.7,
-   "total_move": -21.5,
-   "total_pick": "Over 21.5",
-   "total_side": "over",
+   "edge": -2.3,
+   "move": 0.0,
+   "total_edge": 1.9,
+   "total_move": -0.5,
    "blocked": true
   },
   {
@@ -619,34 +511,34 @@
    "away_name": "Tennessee",
    "home_name": "Las Vegas",
    "away_rank": 31,
-   "home_rank": 27,
+   "home_rank": 29,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Cam Ward",
    "home_qb": "Fernando Mendoza",
-   "books": 8,
-   "mkt_spread": -2.5,
-   "mkt_total": 51.5,
+   "books": 7,
+   "mkt_spread": -13.0,
+   "mkt_total": 32.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -2.5,
+    "pt": -13.0,
     "px": -108,
     "book": "Pinnacle"
    },
    "best_away": {
-    "pt": 3.0,
-    "px": -121,
-    "book": "BetRivers"
+    "pt": 13.5,
+    "px": -115,
+    "book": "DraftKings"
    },
    "best_over": {
-    "pt": 51.5,
-    "px": -109,
-    "book": "BetRivers"
+    "pt": 32.5,
+    "px": -121,
+    "book": "Pinnacle"
    },
    "best_under": {
-    "pt": 52.5,
-    "px": -110,
-    "book": "ESPN BET"
+    "pt": 33.5,
+    "px": -135,
+    "book": "DraftKings"
    },
    "open_spread": -2.5,
    "open_total": 51.5,
@@ -654,15 +546,20 @@
     "Las Vegas: Mendoza started 5 of 14"
    ],
    "model": {
-    "away_pts": 23.6,
-    "home_pts": 28.2,
+    "away_pts": 23.7,
+    "home_pts": 28.3,
     "home_spread": -4.6,
-    "total": 51.8
+    "total": 52.0
    },
-   "edge": -2.1,
-   "move": 0.0,
-   "total_edge": 0.3,
-   "total_move": 0.0,
+   "edge": 8.4,
+   "move": -10.5,
+   "pick": "Tennessee +13",
+   "pick_side": "away",
+   "market": "against",
+   "total_edge": 19.5,
+   "total_move": -19.0,
+   "total_pick": "Over 32.5",
+   "total_side": "over",
    "blocked": true
   },
   {
@@ -673,49 +570,52 @@
    "away_name": "San Francisco",
    "home_name": "Kansas City",
    "away_rank": 1,
-   "home_rank": 3,
+   "home_rank": 2,
    "neutral": false,
-   "started": false,
+   "started": true,
    "away_qb": "Brock Purdy",
    "home_qb": "Patrick Mahomes",
-   "books": 8,
-   "mkt_spread": 2.5,
-   "mkt_total": 47.0,
+   "books": 7,
+   "mkt_spread": -3.0,
+   "mkt_total": 36.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 2.5,
-    "px": -118,
-    "book": "Pinnacle"
+    "pt": -2.5,
+    "px": -159,
+    "book": "DraftKings"
    },
    "best_away": {
-    "pt": -1.5,
-    "px": -110,
-    "book": "BetMGM"
+    "pt": 6.0,
+    "px": -120,
+    "book": "Bovada"
    },
    "best_over": {
-    "pt": 47.0,
-    "px": -107,
-    "book": "Pinnacle"
+    "pt": 35.5,
+    "px": -115,
+    "book": "Bovada"
    },
    "best_under": {
-    "pt": 47.5,
-    "px": -108,
-    "book": "BetOnline"
+    "pt": 36.5,
+    "px": -123,
+    "book": "Pinnacle"
    },
    "open_spread": 3.0,
    "open_total": 47.0,
    "flags": [],
    "model": {
-    "away_pts": 26.5,
+    "away_pts": 26.4,
     "home_pts": 25.7,
-    "home_spread": 0.8,
+    "home_spread": 0.7,
     "total": 52.2
    },
-   "edge": -1.7,
-   "move": -0.5,
-   "total_edge": 5.2,
-   "total_move": 0.0,
-   "total_pick": "Over 47",
+   "edge": 3.7,
+   "move": -6.0,
+   "pick": "San Francisco +3",
+   "pick_side": "away",
+   "market": "against",
+   "total_edge": 15.7,
+   "total_move": -10.5,
+   "total_pick": "Over 36.5",
    "total_side": "over",
    "blocked": false
   },
@@ -726,7 +626,7 @@
    "home": "DAL",
    "away_name": "Jacksonville",
    "home_name": "Dallas",
-   "away_rank": 16,
+   "away_rank": 17,
    "home_rank": 25,
    "neutral": false,
    "started": false,
@@ -738,36 +638,36 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": 3.5,
-    "px": -117,
-    "book": "BetRivers"
+    "px": -120,
+    "book": "FanDuel"
    },
    "best_away": {
     "pt": -3.0,
-    "px": -117,
+    "px": -112,
     "book": "Bovada"
    },
    "best_over": {
     "pt": 56.5,
-    "px": -108,
-    "book": "Pinnacle"
+    "px": -112,
+    "book": "BetRivers"
    },
    "best_under": {
-    "pt": 56.5,
-    "px": -104,
-    "book": "Pinnacle"
+    "pt": 57.5,
+    "px": -110,
+    "book": "ESPN BET"
    },
    "open_spread": 3.5,
    "open_total": 54.0,
    "flags": [],
    "model": {
-    "away_pts": 27.6,
-    "home_pts": 26.8,
-    "home_spread": 0.8,
-    "total": 54.4
+    "away_pts": 27.8,
+    "home_pts": 26.9,
+    "home_spread": 0.9,
+    "total": 54.7
    },
-   "edge": -2.7,
+   "edge": -2.6,
    "move": 0.0,
-   "total_edge": -2.1,
+   "total_edge": -1.8,
    "total_move": 2.5,
    "blocked": false
   },
@@ -778,7 +678,7 @@
    "home": "DET",
    "away_name": "NY Giants",
    "home_name": "Detroit",
-   "away_rank": 25,
+   "away_rank": 24,
    "home_rank": 4,
    "neutral": false,
    "started": false,
@@ -814,17 +714,17 @@
     "NY Giants: McCarthy started 8 of 14"
    ],
    "model": {
-    "away_pts": 18.9,
-    "home_pts": 29.4,
-    "home_spread": -10.5,
-    "total": 48.2
+    "away_pts": 18.8,
+    "home_pts": 29.5,
+    "home_spread": -10.6,
+    "total": 48.3
    },
-   "edge": -4.5,
+   "edge": -4.6,
    "move": -0.5,
    "pick": "Detroit -6",
    "pick_side": "home",
    "market": "agrees",
-   "total_edge": -1.8,
+   "total_edge": -1.7,
    "total_move": 0.0,
    "blocked": true
   }
@@ -838,11 +738,11 @@
    "off_ypp": 6.452,
    "def_ypp": 4.929,
    "raw": 1.524,
-   "O": 1.284,
-   "D": 0.351,
-   "adj": 1.635,
-   "sos_off": 0.167,
-   "sos_def": -0.058,
+   "O": 1.27,
+   "D": 0.335,
+   "adj": 1.605,
+   "sos_off": 0.142,
+   "sos_def": -0.064,
    "to_pg": 0.643,
    "margin_pg": 10.571,
    "opps": [
@@ -861,16 +761,16 @@
     "LA",
     "LAC"
    ],
-   "sos": 0.108,
+   "sos": 0.078,
    "rank": 1,
    "off_rank": 1,
-   "def_rank": 6,
+   "def_rank": 7,
    "sos_rank": 13,
    "sos_off_rank": 5,
-   "sos_def_rank": 19,
+   "sos_def_rank": 20,
    "prev_rank": 1,
-   "proj_pf": 30.7,
-   "proj_pa": 20.9,
+   "proj_pf": 30.6,
+   "proj_pa": 21.0,
    "qb_starts": [
     [
      "Brock Purdy",
@@ -883,6 +783,54 @@
    ]
   },
   {
+   "team": "KC",
+   "name": "Kansas City",
+   "games": 14,
+   "record": "9-5",
+   "off_ypp": 5.983,
+   "def_ypp": 4.736,
+   "raw": 1.247,
+   "O": 0.666,
+   "D": 0.573,
+   "adj": 1.239,
+   "sos_off": 0.008,
+   "sos_def": -0.02,
+   "to_pg": 0.357,
+   "margin_pg": 7.071,
+   "opps": [
+    "DEN",
+    "IND",
+    "MIA",
+    "LV",
+    "LAC",
+    "SEA",
+    "DEN",
+    "NYJ",
+    "ATL",
+    "ARI",
+    "BUF",
+    "LA",
+    "CIN",
+    "NE"
+   ],
+   "sos": -0.012,
+   "rank": 2,
+   "off_rank": 4,
+   "def_rank": 3,
+   "sos_rank": 18,
+   "sos_off_rank": 15,
+   "sos_def_rank": 17,
+   "prev_rank": 2,
+   "proj_pf": 27.0,
+   "proj_pa": 19.6,
+   "qb_starts": [
+    [
+     "Patrick Mahomes",
+     14
+    ]
+   ]
+  },
+  {
    "team": "SEA",
    "name": "Seattle",
    "games": 15,
@@ -890,11 +838,11 @@
    "off_ypp": 5.431,
    "def_ypp": 4.272,
    "raw": 1.159,
-   "O": 0.058,
-   "D": 1.22,
-   "adj": 1.278,
-   "sos_off": -0.038,
-   "sos_def": 0.155,
+   "O": 0.035,
+   "D": 1.196,
+   "adj": 1.231,
+   "sos_off": -0.072,
+   "sos_def": 0.141,
    "to_pg": 0.267,
    "margin_pg": 7.6,
    "opps": [
@@ -914,16 +862,16 @@
     "PHI",
     "LA"
    ],
-   "sos": 0.116,
-   "rank": 2,
-   "off_rank": 14,
+   "sos": 0.069,
+   "rank": 3,
+   "off_rank": 15,
    "def_rank": 1,
-   "sos_rank": 12,
-   "sos_off_rank": 19,
-   "sos_def_rank": 7,
+   "sos_rank": 14,
+   "sos_off_rank": 23,
+   "sos_def_rank": 5,
    "prev_rank": 2,
-   "proj_pf": 23.3,
-   "proj_pa": 15.7,
+   "proj_pf": 23.2,
+   "proj_pa": 15.8,
    "qb_starts": [
     [
      "Sam Darnold",
@@ -936,54 +884,6 @@
    ]
   },
   {
-   "team": "KC",
-   "name": "Kansas City",
-   "games": 14,
-   "record": "9-5",
-   "off_ypp": 5.983,
-   "def_ypp": 4.736,
-   "raw": 1.247,
-   "O": 0.675,
-   "D": 0.583,
-   "adj": 1.258,
-   "sos_off": 0.027,
-   "sos_def": -0.019,
-   "to_pg": 0.357,
-   "margin_pg": 7.071,
-   "opps": [
-    "DEN",
-    "IND",
-    "MIA",
-    "LV",
-    "LAC",
-    "SEA",
-    "DEN",
-    "NYJ",
-    "ATL",
-    "ARI",
-    "BUF",
-    "LA",
-    "CIN",
-    "NE"
-   ],
-   "sos": 0.008,
-   "rank": 3,
-   "off_rank": 4,
-   "def_rank": 3,
-   "sos_rank": 18,
-   "sos_off_rank": 13,
-   "sos_def_rank": 17,
-   "prev_rank": 2,
-   "proj_pf": 27.1,
-   "proj_pa": 19.5,
-   "qb_starts": [
-    [
-     "Patrick Mahomes",
-     14
-    ]
-   ]
-  },
-  {
    "team": "DET",
    "name": "Detroit",
    "games": 14,
@@ -991,11 +891,11 @@
    "off_ypp": 6.08,
    "def_ypp": 5.034,
    "raw": 1.046,
-   "O": 0.759,
-   "D": 0.247,
-   "adj": 1.006,
-   "sos_off": 0.015,
-   "sos_def": -0.057,
+   "O": 0.773,
+   "D": 0.251,
+   "adj": 1.024,
+   "sos_off": 0.017,
+   "sos_def": -0.042,
    "to_pg": 0.429,
    "margin_pg": 5.857,
    "opps": [
@@ -1014,13 +914,13 @@
     "TEN",
     "MIN"
    ],
-   "sos": -0.042,
+   "sos": -0.025,
    "rank": 4,
    "off_rank": 2,
-   "def_rank": 9,
+   "def_rank": 10,
    "sos_rank": 19,
-   "sos_off_rank": 15,
-   "sos_def_rank": 19,
+   "sos_off_rank": 14,
+   "sos_def_rank": 18,
    "prev_rank": 4,
    "proj_pf": 27.6,
    "proj_pa": 21.5,
@@ -1039,11 +939,11 @@
    "off_ypp": 5.624,
    "def_ypp": 4.864,
    "raw": 0.761,
-   "O": 0.265,
-   "D": 0.567,
-   "adj": 0.832,
-   "sos_off": -0.024,
-   "sos_def": 0.093,
+   "O": 0.286,
+   "D": 0.57,
+   "adj": 0.856,
+   "sos_off": -0.014,
+   "sos_def": 0.106,
    "to_pg": 0.4,
    "margin_pg": 1.4,
    "opps": [
@@ -1063,15 +963,15 @@
     "MIA",
     "CHI"
    ],
-   "sos": 0.069,
+   "sos": 0.092,
    "rank": 5,
-   "off_rank": 11,
-   "def_rank": 4,
-   "sos_rank": 14,
-   "sos_off_rank": 18,
-   "sos_def_rank": 11,
+   "off_rank": 9,
+   "def_rank": 3,
+   "sos_rank": 12,
+   "sos_off_rank": 17,
+   "sos_def_rank": 8,
    "prev_rank": 5,
-   "proj_pf": 24.6,
+   "proj_pf": 24.7,
    "proj_pa": 19.6,
    "qb_starts": [
     [
@@ -1088,11 +988,11 @@
    "off_ypp": 5.942,
    "def_ypp": 5.449,
    "raw": 0.493,
-   "O": 0.74,
-   "D": -0.043,
-   "adj": 0.697,
-   "sos_off": 0.133,
-   "sos_def": 0.068,
+   "O": 0.749,
+   "D": -0.059,
+   "adj": 0.69,
+   "sos_off": 0.131,
+   "sos_def": 0.063,
    "to_pg": -0.533,
    "margin_pg": 7.933,
    "opps": [
@@ -1112,16 +1012,16 @@
     "CHI",
     "DEN"
    ],
-   "sos": 0.201,
+   "sos": 0.194,
    "rank": 6,
    "off_rank": 3,
-   "def_rank": 18,
-   "sos_rank": 10,
+   "def_rank": 16,
+   "sos_rank": 11,
    "sos_off_rank": 6,
-   "sos_def_rank": 13,
+   "sos_def_rank": 12,
    "prev_rank": 6,
-   "proj_pf": 27.4,
-   "proj_pa": 23.3,
+   "proj_pf": 27.5,
+   "proj_pa": 23.4,
    "qb_starts": [
     [
      "Josh Allen",
@@ -1137,11 +1037,11 @@
    "off_ypp": 5.524,
    "def_ypp": 5.125,
    "raw": 0.399,
-   "O": 0.275,
-   "D": 0.379,
-   "adj": 0.655,
-   "sos_off": 0.086,
-   "sos_def": 0.166,
+   "O": 0.254,
+   "D": 0.361,
+   "adj": 0.615,
+   "sos_off": 0.054,
+   "sos_def": 0.159,
    "to_pg": -0.133,
    "margin_pg": 3.467,
    "opps": [
@@ -1161,16 +1061,16 @@
     "DAL",
     "SEA"
    ],
-   "sos": 0.253,
+   "sos": 0.212,
    "rank": 7,
    "off_rank": 10,
-   "def_rank": 5,
+   "def_rank": 6,
    "sos_rank": 7,
-   "sos_off_rank": 9,
+   "sos_off_rank": 11,
    "sos_def_rank": 3,
    "prev_rank": 7,
-   "proj_pf": 24.7,
-   "proj_pa": 20.7,
+   "proj_pf": 24.5,
+   "proj_pa": 20.8,
    "qb_starts": [
     [
      "Matthew Stafford",
@@ -1179,54 +1079,51 @@
    ]
   },
   {
-   "team": "NE",
-   "name": "New England",
-   "games": 14,
-   "record": "8-6",
-   "off_ypp": 5.449,
-   "def_ypp": 5.483,
-   "raw": -0.033,
-   "O": 0.298,
-   "D": -0.029,
-   "adj": 0.27,
-   "sos_off": 0.184,
-   "sos_def": 0.116,
-   "to_pg": -0.5,
-   "margin_pg": 0.571,
+   "team": "NYJ",
+   "name": "NY Jets",
+   "games": 15,
+   "record": "6-9",
+   "off_ypp": 5.39,
+   "def_ypp": 5.106,
+   "raw": 0.284,
+   "O": 0.048,
+   "D": 0.271,
+   "adj": 0.319,
+   "sos_off": -0.018,
+   "sos_def": 0.049,
+   "to_pg": 0.333,
+   "margin_pg": 0.467,
    "opps": [
-    "SEA",
-    "PIT",
-    "JAX",
-    "BUF",
-    "LV",
-    "NYJ",
-    "CHI",
-    "MIA",
+    "TEN",
     "GB",
     "DET",
-    "LAC",
+    "CHI",
+    "CLE",
+    "NE",
+    "MIA",
+    "LV",
+    "KC",
     "BUF",
-    "MIN",
-    "KC"
+    "LAC",
+    "MIA",
+    "DEN",
+    "ARI",
+    "NE"
    ],
-   "sos": 0.3,
+   "sos": 0.031,
    "rank": 8,
-   "off_rank": 9,
-   "def_rank": 16,
-   "sos_rank": 2,
-   "sos_off_rank": 3,
-   "sos_def_rank": 9,
-   "prev_rank": 9,
-   "proj_pf": 24.8,
-   "proj_pa": 23.2,
+   "off_rank": 13,
+   "def_rank": 9,
+   "sos_rank": 16,
+   "sos_off_rank": 19,
+   "sos_def_rank": 14,
+   "prev_rank": 10,
+   "proj_pf": 23.3,
+   "proj_pa": 21.4,
    "qb_starts": [
     [
-     "Drake Maye",
-     11
-    ],
-    [
-     "Tommy DeVito",
-     3
+     "Geno Smith",
+     15
     ]
    ]
   },
@@ -1238,11 +1135,11 @@
    "off_ypp": 4.887,
    "def_ypp": 4.838,
    "raw": 0.049,
-   "O": -0.439,
-   "D": 0.708,
-   "adj": 0.27,
-   "sos_off": 0.009,
-   "sos_def": 0.208,
+   "O": -0.424,
+   "D": 0.71,
+   "adj": 0.286,
+   "sos_off": 0.013,
+   "sos_def": 0.22,
    "to_pg": 0.2,
    "margin_pg": 2.867,
    "opps": [
@@ -1262,15 +1159,15 @@
     "DET",
     "WAS"
    ],
-   "sos": 0.218,
-   "rank": 8,
-   "off_rank": 26,
+   "sos": 0.233,
+   "rank": 9,
+   "off_rank": 27,
    "def_rank": 2,
-   "sos_rank": 9,
+   "sos_rank": 6,
    "sos_off_rank": 15,
-   "sos_def_rank": 2,
+   "sos_def_rank": 1,
    "prev_rank": 8,
-   "proj_pf": 20.4,
+   "proj_pf": 20.5,
    "proj_pa": 18.7,
    "qb_starts": [
     [
@@ -1288,128 +1185,20 @@
    ]
   },
   {
-   "team": "NYJ",
-   "name": "NY Jets",
-   "games": 14,
-   "record": "5-9",
-   "off_ypp": 5.342,
-   "def_ypp": 5.194,
-   "raw": 0.149,
-   "O": 0.004,
-   "D": 0.177,
-   "adj": 0.181,
-   "sos_off": -0.003,
-   "sos_def": 0.033,
-   "to_pg": 0.357,
-   "margin_pg": -1.929,
-   "opps": [
-    "TEN",
-    "GB",
-    "DET",
-    "CHI",
-    "CLE",
-    "NE",
-    "MIA",
-    "LV",
-    "KC",
-    "BUF",
-    "LAC",
-    "MIA",
-    "DEN",
-    "ARI"
-   ],
-   "sos": 0.029,
-   "rank": 10,
-   "off_rank": 17,
-   "def_rank": 10,
-   "sos_rank": 15,
-   "sos_off_rank": 17,
-   "sos_def_rank": 15,
-   "prev_rank": 10,
-   "proj_pf": 23.0,
-   "proj_pa": 21.9,
-   "qb_starts": [
-    [
-     "Geno Smith",
-     14
-    ]
-   ]
-  },
-  {
-   "team": "BAL",
-   "name": "Baltimore",
-   "games": 14,
-   "record": "4-9-1",
-   "off_ypp": 5.638,
-   "def_ypp": 5.133,
-   "raw": 0.506,
-   "O": 0.068,
-   "D": 0.111,
-   "adj": 0.178,
-   "sos_off": -0.236,
-   "sos_def": -0.095,
-   "to_pg": -0.571,
-   "margin_pg": -4.0,
-   "opps": [
-    "IND",
-    "NO",
-    "DAL",
-    "TEN",
-    "ATL",
-    "CLE",
-    "CIN",
-    "BUF",
-    "JAX",
-    "LAC",
-    "CAR",
-    "HOU",
-    "TB",
-    "PIT"
-   ],
-   "sos": -0.33,
-   "rank": 10,
-   "off_rank": 13,
-   "def_rank": 11,
-   "sos_rank": 30,
-   "sos_off_rank": 32,
-   "sos_def_rank": 21,
-   "prev_rank": 10,
-   "proj_pf": 23.4,
-   "proj_pa": 22.3,
-   "qb_starts": [
-    [
-     "Lamar Jackson",
-     5
-    ],
-    [
-     "Tyler Huntley",
-     4
-    ],
-    [
-     "Jacoby Brissett",
-     4
-    ],
-    [
-     "Joe Fagnano",
-     1
-    ]
-   ]
-  },
-  {
    "team": "CAR",
    "name": "Carolina",
-   "games": 14,
-   "record": "8-6",
-   "off_ypp": 5.847,
-   "def_ypp": 5.593,
-   "raw": 0.254,
-   "O": 0.534,
-   "D": -0.383,
-   "adj": 0.15,
-   "sos_off": 0.022,
-   "sos_def": -0.129,
-   "to_pg": 0.643,
-   "margin_pg": 2.286,
+   "games": 15,
+   "record": "9-6",
+   "off_ypp": 5.724,
+   "def_ypp": 5.489,
+   "raw": 0.235,
+   "O": 0.46,
+   "D": -0.299,
+   "adj": 0.161,
+   "sos_off": 0.06,
+   "sos_def": -0.138,
+   "to_pg": 0.733,
+   "margin_pg": 2.8,
    "opps": [
     "CHI",
     "ATL",
@@ -1424,82 +1213,137 @@
     "TB",
     "MIN",
     "NO",
-    "CIN"
+    "CIN",
+    "PIT"
    ],
-   "sos": -0.106,
-   "rank": 12,
-   "off_rank": 5,
+   "sos": -0.078,
+   "rank": 10,
+   "off_rank": 6,
    "def_rank": 26,
    "sos_rank": 20,
-   "sos_off_rank": 14,
-   "sos_def_rank": 24,
+   "sos_off_rank": 10,
+   "sos_def_rank": 27,
    "prev_rank": 12,
-   "proj_pf": 26.2,
-   "proj_pa": 25.3,
+   "proj_pf": 25.8,
+   "proj_pa": 24.8,
    "qb_starts": [
     [
      "Bryce Young",
-     14
+     15
     ]
    ]
   },
   {
-   "team": "ATL",
-   "name": "Atlanta",
-   "games": 14,
-   "record": "4-10",
-   "off_ypp": 5.419,
-   "def_ypp": 5.522,
-   "raw": -0.103,
-   "O": 0.165,
-   "D": -0.029,
-   "adj": 0.137,
-   "sos_off": 0.081,
-   "sos_def": 0.155,
-   "to_pg": -0.857,
-   "margin_pg": -6.571,
+   "team": "BAL",
+   "name": "Baltimore",
+   "games": 15,
+   "record": "5-9-1",
+   "off_ypp": 5.506,
+   "def_ypp": 5.047,
+   "raw": 0.459,
+   "O": -0.02,
+   "D": 0.179,
+   "adj": 0.16,
+   "sos_off": -0.202,
+   "sos_def": -0.101,
+   "to_pg": -0.667,
+   "margin_pg": -3.533,
    "opps": [
-    "PIT",
-    "CAR",
-    "GB",
+    "IND",
     "NO",
-    "BAL",
-    "CHI",
-    "SF",
-    "TB",
-    "CIN",
-    "KC",
-    "MIN",
-    "DET",
+    "DAL",
+    "TEN",
+    "ATL",
     "CLE",
-    "WAS"
+    "CIN",
+    "BUF",
+    "JAX",
+    "LAC",
+    "CAR",
+    "HOU",
+    "TB",
+    "PIT",
+    "CLE"
    ],
-   "sos": 0.237,
-   "rank": 13,
-   "off_rank": 12,
-   "def_rank": 16,
-   "sos_rank": 8,
-   "sos_off_rank": 10,
-   "sos_def_rank": 5,
-   "prev_rank": 13,
-   "proj_pf": 24.0,
-   "proj_pa": 23.2,
+   "sos": -0.303,
+   "rank": 10,
+   "off_rank": 17,
+   "def_rank": 11,
+   "sos_rank": 30,
+   "sos_off_rank": 31,
+   "sos_def_rank": 22,
+   "prev_rank": 10,
+   "proj_pf": 22.9,
+   "proj_pa": 21.9,
    "qb_starts": [
     [
-     "Michael Penix Jr.",
-     10
+     "Lamar Jackson",
+     5
     ],
     [
-     "Andy Dalton",
-     2
+     "Jacoby Brissett",
+     5
     ],
     [
-     "Cooper Rush",
+     "Tyler Huntley",
+     4
+    ],
+    [
+     "Joe Fagnano",
      1
+    ]
+   ]
+  },
+  {
+   "team": "NE",
+   "name": "New England",
+   "games": 15,
+   "record": "8-7",
+   "off_ypp": 5.351,
+   "def_ypp": 5.518,
+   "raw": -0.167,
+   "O": 0.22,
+   "D": -0.072,
+   "adj": 0.148,
+   "sos_off": 0.193,
+   "sos_def": 0.119,
+   "to_pg": -0.467,
+   "margin_pg": -1.733,
+   "opps": [
+    "SEA",
+    "PIT",
+    "JAX",
+    "BUF",
+    "LV",
+    "NYJ",
+    "CHI",
+    "MIA",
+    "GB",
+    "DET",
+    "LAC",
+    "BUF",
+    "MIN",
+    "KC",
+    "NYJ"
+   ],
+   "sos": 0.312,
+   "rank": 12,
+   "off_rank": 11,
+   "def_rank": 19,
+   "sos_rank": 2,
+   "sos_off_rank": 3,
+   "sos_def_rank": 6,
+   "prev_rank": 9,
+   "proj_pf": 24.3,
+   "proj_pa": 23.4,
+   "qb_starts": [
+    [
+     "Drake Maye",
+     11
     ],
     [
-     "Tua Tagovailoa",
-     1
+     "Tommy DeVito",
+     4
     ]
    ]
   },
@@ -1511,11 +1355,11 @@
    "off_ypp": 4.977,
    "def_ypp": 5.172,
    "raw": -0.194,
-   "O": -0.24,
-   "D": 0.338,
-   "adj": 0.097,
-   "sos_off": 0.117,
-   "sos_def": 0.171,
+   "O": -0.232,
+   "D": 0.32,
+   "adj": 0.088,
+   "sos_off": 0.114,
+   "sos_def": 0.164,
    "to_pg": 0.133,
    "margin_pg": 2.267,
    "opps": [
@@ -1535,20 +1379,85 @@
     "LV",
     "BUF"
    ],
-   "sos": 0.289,
-   "rank": 14,
-   "off_rank": 21,
-   "def_rank": 7,
-   "sos_rank": 4,
+   "sos": 0.279,
+   "rank": 13,
+   "off_rank": 19,
+   "def_rank": 8,
+   "sos_rank": 3,
    "sos_off_rank": 7,
    "sos_def_rank": 3,
    "prev_rank": 14,
    "proj_pf": 21.6,
-   "proj_pa": 21.0,
+   "proj_pa": 21.1,
    "qb_starts": [
     [
      "Bo Nix",
      15
+    ]
+   ]
+  },
+  {
+   "team": "ATL",
+   "name": "Atlanta",
+   "games": 15,
+   "record": "4-11",
+   "off_ypp": 5.369,
+   "def_ypp": 5.5,
+   "raw": -0.131,
+   "O": 0.137,
+   "D": -0.057,
+   "adj": 0.08,
+   "sos_off": 0.092,
+   "sos_def": 0.116,
+   "to_pg": -0.867,
+   "margin_pg": -7.267,
+   "opps": [
+    "PIT",
+    "CAR",
+    "GB",
+    "NO",
+    "BAL",
+    "CHI",
+    "SF",
+    "TB",
+    "CIN",
+    "KC",
+    "MIN",
+    "DET",
+    "CLE",
+    "WAS",
+    "TB"
+   ],
+   "sos": 0.208,
+   "rank": 14,
+   "off_rank": 12,
+   "def_rank": 16,
+   "sos_rank": 7,
+   "sos_off_rank": 9,
+   "sos_def_rank": 6,
+   "prev_rank": 13,
+   "proj_pf": 23.8,
+   "proj_pa": 23.3,
+   "qb_starts": [
+    [
+     "Michael Penix Jr.",
+     10
+    ],
+    [
+     "Andy Dalton",
+     2
+    ],
+    [
+     "Cooper Rush",
+     1
+    ],
+    [
+     "Tua Tagovailoa",
+     1
+    ],
+    [
+     "Daniel Jones",
+     1
     ]
    ]
   },
@@ -1560,11 +1469,11 @@
    "off_ypp": 5.397,
    "def_ypp": 5.26,
    "raw": 0.137,
-   "O": 0.019,
-   "D": -0.053,
-   "adj": -0.034,
-   "sos_off": -0.043,
-   "sos_def": -0.131,
+   "O": 0.008,
+   "D": -0.065,
+   "adj": -0.057,
+   "sos_off": -0.065,
+   "sos_def": -0.132,
    "to_pg": 0.867,
    "margin_pg": -0.867,
    "opps": [
@@ -1584,16 +1493,16 @@
     "ATL",
     "MIN"
    ],
-   "sos": -0.174,
+   "sos": -0.198,
    "rank": 15,
    "off_rank": 16,
-   "def_rank": 19,
+   "def_rank": 16,
    "sos_rank": 23,
-   "sos_off_rank": 19,
-   "sos_def_rank": 24,
+   "sos_off_rank": 23,
+   "sos_def_rank": 25,
    "prev_rank": 19,
-   "proj_pf": 23.1,
-   "proj_pa": 23.3,
+   "proj_pf": 23.0,
+   "proj_pa": 23.4,
    "qb_starts": [
     [
      "Jayden Daniels",
@@ -1606,6 +1515,59 @@
    ]
   },
   {
+   "team": "CLE",
+   "name": "Cleveland",
+   "games": 15,
+   "record": "8-7",
+   "off_ypp": 5.149,
+   "def_ypp": 5.019,
+   "raw": 0.13,
+   "O": -0.268,
+   "D": 0.177,
+   "adj": -0.091,
+   "sos_off": -0.093,
+   "sos_def": -0.131,
+   "to_pg": -0.067,
+   "margin_pg": -1.0,
+   "opps": [
+    "JAX",
+    "TB",
+    "CAR",
+    "PIT",
+    "NYJ",
+    "BAL",
+    "TEN",
+    "PIT",
+    "NO",
+    "HOU",
+    "LV",
+    "CIN",
+    "ATL",
+    "NYG",
+    "BAL"
+   ],
+   "sos": -0.225,
+   "rank": 16,
+   "off_rank": 21,
+   "def_rank": 11,
+   "sos_rank": 25,
+   "sos_off_rank": 25,
+   "sos_def_rank": 25,
+   "prev_rank": 18,
+   "proj_pf": 21.4,
+   "proj_pa": 21.9,
+   "qb_starts": [
+    [
+     "Deshaun Watson",
+     10
+    ],
+    [
+     "Shedeur Sanders",
+     5
+    ]
+   ]
+  },
+  {
    "team": "JAX",
    "name": "Jacksonville",
    "games": 14,
@@ -1613,11 +1575,11 @@
    "off_ypp": 5.463,
    "def_ypp": 5.154,
    "raw": 0.309,
-   "O": -0.041,
-   "D": -0.06,
-   "adj": -0.1,
-   "sos_off": -0.169,
-   "sos_def": -0.243,
+   "O": -0.024,
+   "D": -0.079,
+   "adj": -0.103,
+   "sos_off": -0.163,
+   "sos_def": -0.252,
    "to_pg": 0.357,
    "margin_pg": 10.214,
    "opps": [
@@ -1636,72 +1598,20 @@
     "PIT",
     "HOU"
    ],
-   "sos": -0.412,
-   "rank": 16,
-   "off_rank": 18,
+   "sos": -0.415,
+   "rank": 17,
+   "off_rank": 17,
    "def_rank": 20,
    "sos_rank": 32,
    "sos_off_rank": 28,
    "sos_def_rank": 32,
    "prev_rank": 17,
-   "proj_pf": 22.8,
-   "proj_pa": 23.4,
+   "proj_pf": 22.9,
+   "proj_pa": 23.5,
    "qb_starts": [
     [
      "Trevor Lawrence",
      14
-    ]
-   ]
-  },
-  {
-   "team": "CLE",
-   "name": "Cleveland",
-   "games": 14,
-   "record": "8-6",
-   "off_ypp": 5.247,
-   "def_ypp": 5.104,
-   "raw": 0.142,
-   "O": -0.227,
-   "D": 0.093,
-   "adj": -0.134,
-   "sos_off": -0.139,
-   "sos_def": -0.14,
-   "to_pg": -0.214,
-   "margin_pg": -0.857,
-   "opps": [
-    "JAX",
-    "TB",
-    "CAR",
-    "PIT",
-    "NYJ",
-    "BAL",
-    "TEN",
-    "PIT",
-    "NO",
-    "HOU",
-    "LV",
-    "CIN",
-    "ATL",
-    "NYG"
-   ],
-   "sos": -0.279,
-   "rank": 17,
-   "off_rank": 19,
-   "def_rank": 12,
-   "sos_rank": 27,
-   "sos_off_rank": 27,
-   "sos_def_rank": 26,
-   "prev_rank": 18,
-   "proj_pf": 21.6,
-   "proj_pa": 22.4,
-   "qb_starts": [
-    [
-     "Deshaun Watson",
-     10
-    ],
-    [
-     "Shedeur Sanders",
-     4
     ]
    ]
   },
@@ -1713,11 +1623,11 @@
    "off_ypp": 5.863,
    "def_ypp": 5.769,
    "raw": 0.094,
-   "O": 0.491,
-   "D": -0.632,
-   "adj": -0.141,
-   "sos_off": -0.037,
-   "sos_def": -0.2,
+   "O": 0.526,
+   "D": -0.644,
+   "adj": -0.118,
+   "sos_off": -0.012,
+   "sos_def": -0.202,
    "to_pg": 0.533,
    "margin_pg": 5.267,
    "opps": [
@@ -1737,16 +1647,16 @@
     "CAR",
     "IND"
    ],
-   "sos": -0.238,
+   "sos": -0.215,
    "rank": 18,
-   "off_rank": 6,
+   "off_rank": 5,
    "def_rank": 29,
-   "sos_rank": 25,
-   "sos_off_rank": 19,
+   "sos_rank": 24,
+   "sos_off_rank": 17,
    "sos_def_rank": 31,
    "prev_rank": 15,
-   "proj_pf": 25.9,
-   "proj_pa": 26.8,
+   "proj_pf": 26.2,
+   "proj_pa": 26.9,
    "qb_starts": [
     [
      "Joe Burrow",
@@ -1762,11 +1672,11 @@
    "off_ypp": 5.467,
    "def_ypp": 5.819,
    "raw": -0.352,
-   "O": 0.313,
-   "D": -0.475,
-   "adj": -0.162,
-   "sos_off": 0.182,
-   "sos_def": 0.006,
+   "O": 0.332,
+   "D": -0.471,
+   "adj": -0.14,
+   "sos_off": 0.189,
+   "sos_def": 0.02,
    "to_pg": 0.067,
    "margin_pg": 5.933,
    "opps": [
@@ -1786,16 +1696,16 @@
     "BUF",
     "GB"
    ],
-   "sos": 0.187,
+   "sos": 0.209,
    "rank": 19,
    "off_rank": 8,
    "def_rank": 27,
-   "sos_rank": 11,
+   "sos_rank": 7,
    "sos_off_rank": 3,
    "sos_def_rank": 16,
    "prev_rank": 16,
-   "proj_pf": 24.9,
-   "proj_pa": 25.9,
+   "proj_pf": 25.0,
+   "proj_pa": 25.8,
    "qb_starts": [
     [
      "Caleb Williams",
@@ -1814,18 +1724,18 @@
   {
    "team": "PIT",
    "name": "Pittsburgh",
-   "games": 14,
-   "record": "8-5-1",
-   "off_ypp": 4.89,
-   "def_ypp": 4.852,
-   "raw": 0.037,
-   "O": -0.562,
-   "D": 0.326,
-   "adj": -0.236,
-   "sos_off": -0.116,
-   "sos_def": -0.16,
-   "to_pg": 0.571,
-   "margin_pg": 1.429,
+   "games": 15,
+   "record": "8-6-1",
+   "off_ypp": 4.825,
+   "def_ypp": 4.803,
+   "raw": 0.022,
+   "O": -0.62,
+   "D": 0.409,
+   "adj": -0.211,
+   "sos_off": -0.121,
+   "sos_def": -0.115,
+   "to_pg": 0.4,
+   "margin_pg": 0.667,
    "opps": [
     "ATL",
     "NE",
@@ -1840,18 +1750,19 @@
     "DEN",
     "HOU",
     "JAX",
-    "BAL"
+    "BAL",
+    "CAR"
    ],
-   "sos": -0.276,
+   "sos": -0.236,
    "rank": 20,
-   "off_rank": 29,
-   "def_rank": 8,
+   "off_rank": 30,
+   "def_rank": 5,
    "sos_rank": 27,
-   "sos_off_rank": 26,
-   "sos_def_rank": 27,
+   "sos_off_rank": 27,
+   "sos_def_rank": 24,
    "prev_rank": 20,
-   "proj_pf": 19.6,
-   "proj_pa": 21.0,
+   "proj_pf": 19.3,
+   "proj_pa": 20.5,
    "qb_starts": [
     [
      "Aaron Rodgers",
@@ -1860,6 +1771,10 @@
     [
      "Mason Rudolph",
      4
+    ],
+    [
+     "Will Howard",
+     1
     ]
    ]
   },
@@ -1871,11 +1786,11 @@
    "off_ypp": 5.203,
    "def_ypp": 5.12,
    "raw": 0.083,
-   "O": -0.361,
-   "D": 0.047,
-   "adj": -0.314,
+   "O": -0.349,
+   "D": 0.03,
+   "adj": -0.319,
    "sos_off": -0.228,
-   "sos_def": -0.171,
+   "sos_def": -0.178,
    "to_pg": 0.133,
    "margin_pg": 2.133,
    "opps": [
@@ -1895,16 +1810,16 @@
     "JAX",
     "PHI"
    ],
-   "sos": -0.4,
+   "sos": -0.405,
    "rank": 21,
    "off_rank": 23,
    "def_rank": 14,
    "sos_rank": 31,
-   "sos_off_rank": 31,
+   "sos_off_rank": 32,
    "sos_def_rank": 28,
    "prev_rank": 21,
-   "proj_pf": 20.8,
-   "proj_pa": 22.7,
+   "proj_pf": 20.9,
+   "proj_pa": 22.8,
    "qb_starts": [
     [
      "C.J. Stroud",
@@ -1913,132 +1828,20 @@
    ]
   },
   {
-   "team": "ARI",
-   "name": "Arizona",
-   "games": 14,
-   "record": "4-10",
-   "off_ypp": 4.845,
-   "def_ypp": 5.569,
-   "raw": -0.724,
-   "O": -0.229,
-   "D": -0.089,
-   "adj": -0.318,
-   "sos_off": 0.261,
-   "sos_def": 0.142,
-   "to_pg": -0.429,
-   "margin_pg": -11.571,
-   "opps": [
-    "LAC",
-    "SEA",
-    "SF",
-    "NYG",
-    "DET",
-    "LA",
-    "DEN",
-    "DAL",
-    "SEA",
-    "LA",
-    "KC",
-    "WAS",
-    "PHI",
-    "NYJ"
-   ],
-   "sos": 0.403,
-   "rank": 22,
-   "off_rank": 19,
-   "def_rank": 22,
-   "sos_rank": 1,
-   "sos_off_rank": 1,
-   "sos_def_rank": 8,
-   "prev_rank": 22,
-   "proj_pf": 21.6,
-   "proj_pa": 23.5,
-   "qb_starts": [
-    [
-     "Jacoby Brissett",
-     8
-    ],
-    [
-     "Gardner Minshew",
-     2
-    ],
-    [
-     "Josh Johnson",
-     2
-    ],
-    [
-     "Kedon Slovis",
-     2
-    ]
-   ]
-  },
-  {
-   "team": "LAC",
-   "name": "LA Chargers",
-   "games": 14,
-   "record": "2-12",
-   "off_ypp": 4.853,
-   "def_ypp": 5.564,
-   "raw": -0.711,
-   "O": -0.367,
-   "D": -0.071,
-   "adj": -0.437,
-   "sos_off": 0.115,
-   "sos_def": 0.155,
-   "to_pg": -0.571,
-   "margin_pg": -8.429,
-   "opps": [
-    "ARI",
-    "LV",
-    "BUF",
-    "SEA",
-    "DEN",
-    "KC",
-    "LA",
-    "HOU",
-    "BAL",
-    "NYJ",
-    "NE",
-    "TB",
-    "LV",
-    "SF"
-   ],
-   "sos": 0.271,
-   "rank": 23,
-   "off_rank": 24,
-   "def_rank": 21,
-   "sos_rank": 6,
-   "sos_off_rank": 7,
-   "sos_def_rank": 5,
-   "prev_rank": 23,
-   "proj_pf": 20.8,
-   "proj_pa": 23.4,
-   "qb_starts": [
-    [
-     "Justin Herbert",
-     13
-    ],
-    [
-     "DJ Uiagalelei",
-     1
-    ]
-   ]
-  },
-  {
    "team": "MIA",
    "name": "Miami",
-   "games": 14,
-   "record": "1-13",
-   "off_ypp": 4.712,
-   "def_ypp": 5.496,
-   "raw": -0.784,
-   "O": -0.573,
-   "D": 0.092,
-   "adj": -0.481,
-   "sos_off": 0.05,
-   "sos_def": 0.25,
-   "to_pg": -0.071,
-   "margin_pg": -11.571,
+   "games": 15,
+   "record": "1-14",
+   "off_ypp": 4.787,
+   "def_ypp": 5.423,
+   "raw": -0.636,
+   "O": -0.495,
+   "D": 0.12,
+   "adj": -0.375,
+   "sos_off": 0.042,
+   "sos_def": 0.216,
+   "to_pg": -0.2,
+   "margin_pg": -10.933,
    "opps": [
     "LV",
     "SF",
@@ -2053,18 +1856,19 @@
     "NYJ",
     "DEN",
     "CHI",
-    "GB"
+    "GB",
+    "LAC"
    ],
-   "sos": 0.3,
-   "rank": 24,
-   "off_rank": 30,
-   "def_rank": 12,
-   "sos_rank": 2,
-   "sos_off_rank": 12,
+   "sos": 0.257,
+   "rank": 22,
+   "off_rank": 29,
+   "def_rank": 13,
+   "sos_rank": 5,
+   "sos_off_rank": 13,
    "sos_def_rank": 1,
    "prev_rank": 24,
-   "proj_pf": 19.6,
-   "proj_pa": 22.4,
+   "proj_pf": 20.0,
+   "proj_pa": 22.3,
    "qb_starts": [
     [
      "Malik Willis",
@@ -2072,7 +1876,68 @@
     ],
     [
      "Kyle McCord",
-     6
+     7
+    ]
+   ]
+  },
+  {
+   "team": "ARI",
+   "name": "Arizona",
+   "games": 15,
+   "record": "4-11",
+   "off_ypp": 4.843,
+   "def_ypp": 5.647,
+   "raw": -0.804,
+   "O": -0.26,
+   "D": -0.216,
+   "adj": -0.476,
+   "sos_off": 0.221,
+   "sos_def": 0.103,
+   "to_pg": -0.667,
+   "margin_pg": -12.467,
+   "opps": [
+    "LAC",
+    "SEA",
+    "SF",
+    "NYG",
+    "DET",
+    "LA",
+    "DEN",
+    "DAL",
+    "SEA",
+    "LA",
+    "KC",
+    "WAS",
+    "PHI",
+    "NYJ",
+    "NO"
+   ],
+   "sos": 0.324,
+   "rank": 23,
+   "off_rank": 20,
+   "def_rank": 25,
+   "sos_rank": 1,
+   "sos_off_rank": 1,
+   "sos_def_rank": 9,
+   "prev_rank": 22,
+   "proj_pf": 21.4,
+   "proj_pa": 24.3,
+   "qb_starts": [
+    [
+     "Jacoby Brissett",
+     8
+    ],
+    [
+     "Kedon Slovis",
+     3
+    ],
+    [
+     "Gardner Minshew",
+     2
+    ],
+    [
+     "Josh Johnson",
+     2
     ]
    ]
   },
@@ -2084,11 +1949,11 @@
    "off_ypp": 5.066,
    "def_ypp": 5.415,
    "raw": -0.35,
-   "O": -0.312,
-   "D": -0.174,
-   "adj": -0.486,
-   "sos_off": -0.042,
-   "sos_def": -0.096,
+   "O": -0.316,
+   "D": -0.18,
+   "adj": -0.496,
+   "sos_off": -0.058,
+   "sos_def": -0.092,
    "to_pg": -0.071,
    "margin_pg": -1.0,
    "opps": [
@@ -2107,16 +1972,16 @@
     "SEA",
     "CLE"
    ],
-   "sos": -0.139,
-   "rank": 25,
+   "sos": -0.15,
+   "rank": 24,
    "off_rank": 22,
-   "def_rank": 24,
+   "def_rank": 23,
    "sos_rank": 22,
-   "sos_off_rank": 19,
-   "sos_def_rank": 22,
+   "sos_off_rank": 22,
+   "sos_def_rank": 21,
    "prev_rank": 25,
    "proj_pf": 21.1,
-   "proj_pa": 24.0,
+   "proj_pa": 24.1,
    "qb_starts": [
     [
      "J.J. McCarthy",
@@ -2140,11 +2005,11 @@
    "off_ypp": 5.714,
    "def_ypp": 6.097,
    "raw": -0.383,
-   "O": 0.444,
-   "D": -0.934,
-   "adj": -0.49,
-   "sos_off": 0.065,
-   "sos_def": -0.175,
+   "O": 0.443,
+   "D": -0.949,
+   "adj": -0.506,
+   "sos_off": 0.053,
+   "sos_def": -0.18,
    "to_pg": -0.429,
    "margin_pg": -0.643,
    "opps": [
@@ -2163,20 +2028,179 @@
     "SEA",
     "LA"
    ],
-   "sos": -0.11,
+   "sos": -0.127,
    "rank": 25,
    "off_rank": 7,
    "def_rank": 32,
-   "sos_rank": 20,
+   "sos_rank": 21,
    "sos_off_rank": 11,
-   "sos_def_rank": 29,
+   "sos_def_rank": 28,
    "prev_rank": 25,
    "proj_pf": 25.7,
-   "proj_pa": 28.6,
+   "proj_pa": 28.7,
    "qb_starts": [
     [
      "Dak Prescott",
      14
+    ]
+   ]
+  },
+  {
+   "team": "TB",
+   "name": "Tampa Bay",
+   "games": 15,
+   "record": "6-9",
+   "off_ypp": 4.933,
+   "def_ypp": 5.506,
+   "raw": -0.573,
+   "O": -0.445,
+   "D": -0.08,
+   "adj": -0.525,
+   "sos_off": -0.054,
+   "sos_def": 0.098,
+   "to_pg": 0.333,
+   "margin_pg": 0.667,
+   "opps": [
+    "CIN",
+    "CLE",
+    "MIN",
+    "GB",
+    "DAL",
+    "PIT",
+    "CAR",
+    "ATL",
+    "CHI",
+    "DET",
+    "CAR",
+    "LAC",
+    "BAL",
+    "NO",
+    "ATL"
+   ],
+   "sos": 0.044,
+   "rank": 26,
+   "off_rank": 28,
+   "def_rank": 20,
+   "sos_rank": 15,
+   "sos_off_rank": 21,
+   "sos_def_rank": 9,
+   "prev_rank": 27,
+   "proj_pf": 20.3,
+   "proj_pa": 23.5,
+   "qb_starts": [
+    [
+     "Baker Mayfield",
+     12
+    ],
+    [
+     "Jalon Daniels",
+     3
+    ]
+   ]
+  },
+  {
+   "team": "LAC",
+   "name": "LA Chargers",
+   "games": 15,
+   "record": "3-12",
+   "off_ypp": 4.825,
+   "def_ypp": 5.578,
+   "raw": -0.753,
+   "O": -0.39,
+   "D": -0.147,
+   "adj": -0.537,
+   "sos_off": 0.109,
+   "sos_def": 0.103,
+   "to_pg": -0.4,
+   "margin_pg": -7.733,
+   "opps": [
+    "ARI",
+    "LV",
+    "BUF",
+    "SEA",
+    "DEN",
+    "KC",
+    "LA",
+    "HOU",
+    "BAL",
+    "NYJ",
+    "NE",
+    "TB",
+    "LV",
+    "SF",
+    "MIA"
+   ],
+   "sos": 0.212,
+   "rank": 27,
+   "off_rank": 25,
+   "def_rank": 22,
+   "sos_rank": 7,
+   "sos_off_rank": 7,
+   "sos_def_rank": 9,
+   "prev_rank": 23,
+   "proj_pf": 20.7,
+   "proj_pa": 23.9,
+   "qb_starts": [
+    [
+     "Justin Herbert",
+     14
+    ],
+    [
+     "DJ Uiagalelei",
+     1
+    ]
+   ]
+  },
+  {
+   "team": "NO",
+   "name": "New Orleans",
+   "games": 15,
+   "record": "5-10",
+   "off_ypp": 5.0,
+   "def_ypp": 5.548,
+   "raw": -0.548,
+   "O": -0.365,
+   "D": -0.176,
+   "adj": -0.541,
+   "sos_off": -0.041,
+   "sos_def": 0.045,
+   "to_pg": -0.333,
+   "margin_pg": -3.0,
+   "opps": [
+    "DET",
+    "BAL",
+    "LV",
+    "ATL",
+    "MIN",
+    "NYG",
+    "PIT",
+    "CLE",
+    "CAR",
+    "CHI",
+    "CIN",
+    "GB",
+    "CAR",
+    "TB",
+    "ARI"
+   ],
+   "sos": 0.004,
+   "rank": 27,
+   "off_rank": 24,
+   "def_rank": 23,
+   "sos_rank": 17,
+   "sos_off_rank": 20,
+   "sos_def_rank": 15,
+   "prev_rank": 29,
+   "proj_pf": 20.8,
+   "proj_pa": 24.1,
+   "qb_starts": [
+    [
+     "Tyler Shough",
+     11
+    ],
+    [
+     "Spencer Rattler",
+     4
     ]
    ]
   },
@@ -2188,11 +2212,11 @@
    "off_ypp": 5.156,
    "def_ypp": 6.049,
    "raw": -0.893,
-   "O": 0.048,
-   "D": -0.653,
-   "adj": -0.605,
-   "sos_off": 0.227,
-   "sos_def": 0.058,
+   "O": 0.051,
+   "D": -0.659,
+   "adj": -0.608,
+   "sos_off": 0.219,
+   "sos_def": 0.062,
    "to_pg": 0.429,
    "margin_pg": -5.214,
    "opps": [
@@ -2211,16 +2235,16 @@
     "LAC",
     "DEN"
    ],
-   "sos": 0.285,
-   "rank": 27,
-   "off_rank": 15,
+   "sos": 0.281,
+   "rank": 29,
+   "off_rank": 13,
    "def_rank": 30,
-   "sos_rank": 5,
-   "sos_off_rank": 2,
-   "sos_def_rank": 14,
+   "sos_rank": 3,
+   "sos_off_rank": 1,
+   "sos_def_rank": 12,
    "prev_rank": 28,
    "proj_pf": 23.3,
-   "proj_pa": 26.9,
+   "proj_pa": 27.0,
    "qb_starts": [
     [
      "Kirk Cousins",
@@ -2233,110 +2257,6 @@
    ]
   },
   {
-   "team": "TB",
-   "name": "Tampa Bay",
-   "games": 14,
-   "record": "5-9",
-   "off_ypp": 4.911,
-   "def_ypp": 5.566,
-   "raw": -0.655,
-   "O": -0.498,
-   "D": -0.123,
-   "adj": -0.621,
-   "sos_off": -0.074,
-   "sos_def": 0.105,
-   "to_pg": 0.286,
-   "margin_pg": -0.5,
-   "opps": [
-    "CIN",
-    "CLE",
-    "MIN",
-    "GB",
-    "DAL",
-    "PIT",
-    "CAR",
-    "ATL",
-    "CHI",
-    "DET",
-    "CAR",
-    "LAC",
-    "BAL",
-    "NO"
-   ],
-   "sos": 0.031,
-   "rank": 28,
-   "off_rank": 27,
-   "def_rank": 23,
-   "sos_rank": 15,
-   "sos_off_rank": 24,
-   "sos_def_rank": 10,
-   "prev_rank": 27,
-   "proj_pf": 20.0,
-   "proj_pa": 23.7,
-   "qb_starts": [
-    [
-     "Baker Mayfield",
-     11
-    ],
-    [
-     "Jalon Daniels",
-     3
-    ]
-   ]
-  },
-  {
-   "team": "NO",
-   "name": "New Orleans",
-   "games": 14,
-   "record": "4-10",
-   "off_ypp": 4.884,
-   "def_ypp": 5.6,
-   "raw": -0.716,
-   "O": -0.509,
-   "D": -0.18,
-   "adj": -0.689,
-   "sos_off": -0.057,
-   "sos_def": 0.081,
-   "to_pg": -0.643,
-   "margin_pg": -5.0,
-   "opps": [
-    "DET",
-    "BAL",
-    "LV",
-    "ATL",
-    "MIN",
-    "NYG",
-    "PIT",
-    "CLE",
-    "CAR",
-    "CHI",
-    "CIN",
-    "GB",
-    "CAR",
-    "TB"
-   ],
-   "sos": 0.024,
-   "rank": 29,
-   "off_rank": 28,
-   "def_rank": 25,
-   "sos_rank": 17,
-   "sos_off_rank": 23,
-   "sos_def_rank": 12,
-   "prev_rank": 29,
-   "proj_pf": 19.9,
-   "proj_pa": 24.1,
-   "qb_starts": [
-    [
-     "Tyler Shough",
-     11
-    ],
-    [
-     "Spencer Rattler",
-     3
-    ]
-   ]
-  },
-  {
    "team": "PHI",
    "name": "Philadelphia",
    "games": 15,
@@ -2344,11 +2264,11 @@
    "off_ypp": 4.555,
    "def_ypp": 5.31,
    "raw": -0.755,
-   "O": -0.946,
-   "D": -0.007,
-   "adj": -0.953,
-   "sos_off": -0.166,
-   "sos_def": -0.035,
+   "O": -0.943,
+   "D": -0.028,
+   "adj": -0.971,
+   "sos_off": -0.174,
+   "sos_def": -0.046,
    "to_pg": -0.533,
    "margin_pg": -7.267,
    "opps": [
@@ -2368,16 +2288,16 @@
     "SEA",
     "HOU"
    ],
-   "sos": -0.202,
+   "sos": -0.219,
    "rank": 30,
    "off_rank": 32,
    "def_rank": 15,
-   "sos_rank": 24,
-   "sos_off_rank": 28,
-   "sos_def_rank": 18,
+   "sos_rank": 25,
+   "sos_off_rank": 29,
+   "sos_def_rank": 19,
    "prev_rank": 30,
    "proj_pf": 17.3,
-   "proj_pa": 23.0,
+   "proj_pa": 23.2,
    "qb_starts": [
     [
      "Joe Milton III",
@@ -2401,11 +2321,11 @@
    "off_ypp": 5.078,
    "def_ypp": 5.923,
    "raw": -0.845,
-   "O": -0.434,
-   "D": -0.695,
-   "adj": -1.129,
-   "sos_off": -0.177,
-   "sos_def": -0.11,
+   "O": -0.415,
+   "D": -0.704,
+   "adj": -1.119,
+   "sos_off": -0.169,
+   "sos_def": -0.108,
    "to_pg": 0.0,
    "margin_pg": -7.429,
    "opps": [
@@ -2424,15 +2344,15 @@
     "DET",
     "IND"
    ],
-   "sos": -0.287,
+   "sos": -0.277,
    "rank": 31,
-   "off_rank": 25,
+   "off_rank": 26,
    "def_rank": 31,
    "sos_rank": 29,
-   "sos_off_rank": 30,
+   "sos_off_rank": 29,
    "sos_def_rank": 23,
    "prev_rank": 31,
-   "proj_pf": 20.4,
+   "proj_pf": 20.5,
    "proj_pa": 27.2,
    "qb_starts": [
     [
@@ -2449,11 +2369,11 @@
    "off_ypp": 4.724,
    "def_ypp": 5.768,
    "raw": -1.043,
-   "O": -0.7,
-   "D": -0.614,
-   "adj": -1.314,
-   "sos_off": -0.089,
-   "sos_def": -0.184,
+   "O": -0.686,
+   "D": -0.622,
+   "adj": -1.309,
+   "sos_off": -0.087,
+   "sos_def": -0.182,
    "to_pg": -1.133,
    "margin_pg": -5.8,
    "opps": [
@@ -2473,15 +2393,15 @@
     "TEN",
     "CIN"
    ],
-   "sos": -0.273,
+   "sos": -0.269,
    "rank": 32,
    "off_rank": 31,
    "def_rank": 28,
-   "sos_rank": 26,
+   "sos_rank": 28,
    "sos_off_rank": 25,
-   "sos_def_rank": 29,
+   "sos_def_rank": 28,
    "prev_rank": 32,
-   "proj_pf": 18.8,
+   "proj_pf": 18.9,
    "proj_pa": 26.7,
    "qb_starts": [
     [
@@ -3631,7 +3551,9 @@
     "pt": 47.0,
     "px": -117,
     "book": "Pinnacle"
-   }
+   },
+   "close": 47.0,
+   "clv": 0.0
   }
  ],
  "record": {
@@ -3651,7 +3573,7 @@
    "pct": 0.467,
    "picks": 16,
    "avg_clv": 0.0,
-   "beat_close": 0.4
+   "beat_close": 0.375
   },
   "agrees": {
    "w": 1,
@@ -3679,16 +3601,16 @@
     16
    ],
    "all_ats": {
-    "w": 96,
-    "l": 81,
-    "p": 4,
-    "pct": 0.542
+    "w": 97,
+    "l": 85,
+    "p": 5,
+    "pct": 0.533
    },
    "edge_ats": {
-    "w": 62,
-    "l": 47,
+    "w": 63,
+    "l": 49,
     "p": 3,
-    "pct": 0.569
+    "pct": 0.562
    },
    "edge_ats_clean": {
     "w": 32,
@@ -3697,28 +3619,28 @@
     "pct": 0.582
    },
    "edge_ats_flagged": {
-    "w": 30,
-    "l": 24,
+    "w": 31,
+    "l": 26,
     "p": 0,
-    "pct": 0.556
+    "pct": 0.544
    },
    "su": {
-    "w": 115,
-    "l": 64,
+    "w": 118,
+    "l": 67,
     "p": 0,
-    "pct": 0.642
+    "pct": 0.638
    },
    "all_ou": {
-    "w": 83,
-    "l": 96,
+    "w": 85,
+    "l": 100,
     "p": 0,
-    "pct": 0.464
+    "pct": 0.459
    },
    "edge_ou": {
     "w": 41,
-    "l": 38,
+    "l": 40,
     "p": 0,
-    "pct": 0.519
+    "pct": 0.506
    },
    "edge_ou_clean": {
     "w": 25,
@@ -3994,10 +3916,10 @@
       "pct": 1.0
      },
      "all": {
-      "w": 4,
-      "l": 2,
-      "p": 0,
-      "pct": 0.667
+      "w": 5,
+      "l": 6,
+      "p": 1,
+      "pct": 0.455
      }
     }
    ]
@@ -7460,6 +7382,120 @@
     "total_line": 41.5,
     "total_edge": -3.8,
     "ou": "W"
+   },
+   {
+    "week": 16,
+    "away": "TB",
+    "home": "ATL",
+    "model": -6.0,
+    "line": 3.0,
+    "edge": -9.0,
+    "final": [
+     26,
+     9
+    ],
+    "qb_flag": true,
+    "ats": "L",
+    "su": "L",
+    "model_total": 44.7,
+    "total_line": 40.5,
+    "total_edge": 4.2,
+    "ou": "L"
+   },
+   {
+    "week": 16,
+    "away": "CLE",
+    "home": "BAL",
+    "model": -3.3,
+    "line": -3.0,
+    "edge": -0.3,
+    "final": [
+     20,
+     23
+    ],
+    "qb_flag": true,
+    "ats": "P",
+    "su": "W",
+    "model_total": 43.7,
+    "total_line": 42.5,
+    "total_edge": 1.2,
+    "ou": "W"
+   },
+   {
+    "week": 16,
+    "away": "LAC",
+    "home": "MIA",
+    "model": -1.3,
+    "line": 4.5,
+    "edge": -5.8,
+    "final": [
+     22,
+     20
+    ],
+    "qb_flag": true,
+    "ats": "W",
+    "su": "L",
+    "model_total": 40.0,
+    "total_line": 42.5,
+    "total_edge": -2.5,
+    "ou": "W"
+   },
+   {
+    "week": 16,
+    "away": "ARI",
+    "home": "NO",
+    "model": 0.4,
+    "line": -7.5,
+    "edge": 7.9,
+    "final": [
+     16,
+     41
+    ],
+    "qb_flag": true,
+    "ats": "L",
+    "su": "L",
+    "model_total": 43.1,
+    "total_line": 44.5,
+    "total_edge": -1.4,
+    "ou": "L"
+   },
+   {
+    "week": 16,
+    "away": "NE",
+    "home": "NYJ",
+    "model": -0.9,
+    "line": -2.5,
+    "edge": 1.6,
+    "final": [
+     0,
+     34
+    ],
+    "qb_flag": true,
+    "ats": "L",
+    "su": "W",
+    "model_total": 46.7,
+    "total_line": 41.5,
+    "total_edge": 5.2,
+    "ou": "L"
+   },
+   {
+    "week": 16,
+    "away": "CAR",
+    "home": "PIT",
+    "model": 0.9,
+    "line": 3.0,
+    "edge": -2.1,
+    "final": [
+     16,
+     6
+    ],
+    "qb_flag": true,
+    "ats": "L",
+    "su": "W",
+    "model_total": 45.8,
+    "total_line": 42.5,
+    "total_edge": 3.3,
+    "ou": "L"
    }
   ]
  }
