@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T12:46:16.312736+00:00",
- "mode": "open",
+ "generated_at": "2026-12-28T15:46:37.216301+00:00",
+ "mode": "picks",
  "ratings": {
   "status": "fresh",
   "updated": "2026-12-28T12:46:16.424104+00:00",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 16,
-  "credits_remaining": "30"
+  "credits_remaining": "26"
  },
  "settings": {
   "hfa": 3.0,
@@ -34,17 +34,17 @@
    "neutral_src": null,
    "books": 7,
    "mkt_spread": -12.5,
-   "mkt_total": 144.5,
-   "spread_src": "median",
+   "mkt_total": 146.0,
+   "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -12.5,
-    "px": -105,
-    "book": "DraftKings"
+    "pt": -11.5,
+    "px": -115,
+    "book": "BetRivers"
    },
    "best_away": {
     "pt": 12.5,
-    "px": -107,
-    "book": "BetRivers"
+    "px": -110,
+    "book": "DraftKings"
    },
    "open_spread": -13.5,
    "open_total": 144.5,
@@ -70,7 +70,7 @@
    "flags": [],
    "edge": 0.2,
    "move": 1.0,
-   "total_edge": -4.7,
+   "total_edge": -6.2,
    "sc_spread": -14.2,
    "sc_edge": -1.7
   },
@@ -85,18 +85,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 7,
-   "mkt_spread": -30.5,
+   "mkt_spread": -29.5,
    "mkt_total": 146.5,
-   "spread_src": "median",
+   "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -30.5,
-    "px": -110,
-    "book": "DraftKings"
+    "pt": -29.5,
+    "px": -117,
+    "book": "Pinnacle"
    },
    "best_away": {
-    "pt": 31.5,
-    "px": -117,
-    "book": "BetRivers"
+    "pt": 30.5,
+    "px": -110,
+    "book": "BetMGM"
    },
    "open_spread": -30.5,
    "open_total": 147.5,
@@ -118,20 +118,16 @@
    },
    "hw_away_rank": 338,
    "hw_home_rank": 41,
-   "hw_edge": 4.8,
+   "hw_edge": 3.8,
    "flags": [],
-   "edge": 3.9,
-   "move": 0.0,
+   "edge": 2.9,
+   "move": 1.0,
    "total_edge": 1.6,
-   "pick": "Gardner Webb +30.5",
-   "pick_side": "away",
-   "market": "flat",
-   "both_models": true,
    "sc_spread": -31.3,
-   "sc_edge": -0.8,
-   "hw_pick": "Gardner Webb +30.5",
+   "sc_edge": -1.8,
+   "hw_pick": "Gardner Webb +29.5",
    "hw_pick_side": "away",
-   "hw_market": "flat"
+   "hw_market": "agrees"
   },
   {
    "event_id": "1c01d567fb86e496895ccc9337c1f16f",
@@ -144,18 +140,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 7,
-   "mkt_spread": -34.5,
-   "mkt_total": 141.5,
-   "spread_src": "median",
+   "mkt_spread": -33.5,
+   "mkt_total": 140.0,
+   "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -34.5,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -33.5,
+    "px": -108,
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": 34.5,
-    "px": -109,
-    "book": "DraftKings"
+    "px": -118,
+    "book": "BetRivers"
    },
    "open_spread": -34.5,
    "open_total": 142.5,
@@ -177,17 +173,17 @@
    },
    "hw_away_rank": 335,
    "hw_home_rank": 16,
-   "hw_edge": 0.5,
+   "hw_edge": -0.5,
    "flags": [],
-   "edge": 6.1,
-   "move": 0.0,
-   "total_edge": 3.2,
-   "pick": "Jackson St. +34.5",
+   "edge": 5.1,
+   "move": 1.0,
+   "total_edge": 4.7,
+   "pick": "Jackson St. +33.5",
    "pick_side": "away",
-   "market": "flat",
+   "market": "agrees",
    "both_models": false,
    "sc_spread": -33.5,
-   "sc_edge": 1.0
+   "sc_edge": 0.0
   },
   {
    "event_id": "a356d27c94681d440ff9b7d7b815acdf",
@@ -200,18 +196,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 7,
-   "mkt_spread": -14.5,
-   "mkt_total": 156.5,
-   "spread_src": "median",
+   "mkt_spread": -14.0,
+   "mkt_total": 157.5,
+   "spread_src": "Pinnacle",
    "best_home": {
     "pt": -13.5,
-    "px": -120,
-    "book": "FanDuel"
+    "px": -116,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 14.5,
-    "px": -110,
-    "book": "BetMGM"
+    "px": -114,
+    "book": "BetRivers"
    },
    "open_spread": -14.0,
    "open_total": 156.5,
@@ -233,13 +229,13 @@
    },
    "hw_away_rank": 310,
    "hw_home_rank": 132,
-   "hw_edge": -0.4,
+   "hw_edge": -0.9,
    "flags": [],
-   "edge": 2.8,
-   "move": -0.5,
-   "total_edge": -1.2,
+   "edge": 2.3,
+   "move": 0.0,
+   "total_edge": -2.2,
    "sc_spread": -13.4,
-   "sc_edge": 1.1
+   "sc_edge": 0.6
   },
   {
    "event_id": "6e25088f50cd8557f2fbf145a870ad55",
@@ -251,19 +247,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 8,
+   "books": 7,
    "mkt_spread": -18.5,
    "mkt_total": 153.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -18.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -18.5,
+    "px": -105,
+    "book": "ESPN BET"
    },
    "best_away": {
-    "pt": 18.5,
-    "px": -108,
-    "book": "Pinnacle"
+    "pt": 19.5,
+    "px": -114,
+    "book": "BetRivers"
    },
    "open_spread": -16.5,
    "open_total": 153.5,
@@ -311,18 +307,18 @@
    "neutral": false,
    "neutral_src": null,
    "books": 7,
-   "mkt_spread": -37.5,
-   "mkt_total": 133.5,
-   "spread_src": "median",
+   "mkt_spread": -38.0,
+   "mkt_total": 132.5,
+   "spread_src": "Pinnacle",
    "best_home": {
     "pt": -37.5,
-    "px": -105,
-    "book": "ESPN BET"
+    "px": -107,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": 38.5,
-    "px": -115,
-    "book": "BetOnline"
+    "px": -118,
+    "book": "BetRivers"
    },
    "open_spread": -36.5,
    "open_total": 135.5,
@@ -340,19 +336,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 8,
-   "mkt_spread": -21.0,
+   "books": 7,
+   "mkt_spread": -19.5,
    "mkt_total": 152.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -20.5,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -19.5,
+    "px": -105,
+    "book": "Bovada"
    },
    "best_away": {
-    "pt": 21.0,
-    "px": -113,
-    "book": "Pinnacle"
+    "pt": 19.5,
+    "px": -102,
+    "book": "FanDuel"
    },
    "open_spread": -20.5,
    "open_total": 152.5,
@@ -374,13 +370,13 @@
    },
    "hw_away_rank": 172,
    "hw_home_rank": 21,
-   "hw_edge": -0.6,
+   "hw_edge": -2.1,
    "flags": [],
-   "edge": 2.2,
-   "move": -0.5,
+   "edge": 0.7,
+   "move": 1.0,
    "total_edge": 0.1,
    "sc_spread": -22.0,
-   "sc_edge": -1.0
+   "sc_edge": -2.5
   },
   {
    "event_id": "7fefbb55e86ca0d1c686e91830da7017",
@@ -392,19 +388,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 8,
+   "books": 7,
    "mkt_spread": -27.5,
-   "mkt_total": 142.0,
+   "mkt_total": 143.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -27.0,
-    "px": -110,
-    "book": "Bovada"
+    "pt": -27.5,
+    "px": -104,
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": 27.5,
     "px": -110,
-    "book": "BetOnline"
+    "book": "BetMGM"
    },
    "open_spread": -25.5,
    "open_total": 144.5,
@@ -430,7 +426,7 @@
    "flags": [],
    "edge": 8.4,
    "move": -2.0,
-   "total_edge": -2.7,
+   "total_edge": -4.2,
    "pick": "Louisiana Monroe +27.5",
    "pick_side": "away",
    "market": "against",
@@ -454,19 +450,19 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 6,
-   "mkt_spread": -7.5,
-   "mkt_total": 142.75,
-   "spread_src": "median",
+   "books": 7,
+   "mkt_spread": -9.0,
+   "mkt_total": 141.0,
+   "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -7.5,
-    "px": -108,
-    "book": "BetRivers"
+    "pt": -8.5,
+    "px": -110,
+    "book": "ESPN BET"
    },
    "best_away": {
-    "pt": 8.0,
-    "px": -117,
-    "book": "BetOnline"
+    "pt": 9.5,
+    "px": -132,
+    "book": "BetRivers"
    },
    "open_spread": -7.5,
    "open_total": 143.5,
@@ -488,20 +484,20 @@
    },
    "hw_away_rank": 327,
    "hw_home_rank": 247,
-   "hw_edge": -0.9,
+   "hw_edge": 0.6,
    "flags": [],
-   "edge": -4.5,
-   "move": 0.0,
-   "total_edge": -1.2,
-   "pick": "Tarleton St. -7.5",
+   "edge": -3.0,
+   "move": -1.5,
+   "total_edge": 0.6,
+   "pick": "Tarleton St. -9",
    "pick_side": "home",
-   "market": "flat",
+   "market": "agrees",
    "both_models": false,
    "sc_spread": -13.8,
-   "sc_edge": -6.3,
-   "sc_pick": "Tarleton St. -7.5",
+   "sc_edge": -4.8,
+   "sc_pick": "Tarleton St. -9",
    "sc_pick_side": "home",
-   "sc_market": "flat"
+   "sc_market": "agrees"
   },
   {
    "event_id": "d98dd78f86ea6c6296b9191a1f193391",
@@ -515,17 +511,17 @@
    "neutral_src": null,
    "books": 7,
    "mkt_spread": -36.5,
-   "mkt_total": 151.5,
-   "spread_src": "median",
+   "mkt_total": 152.5,
+   "spread_src": "Pinnacle",
    "best_home": {
     "pt": -36.5,
     "px": -110,
     "book": "DraftKings"
    },
    "best_away": {
-    "pt": 37.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": 36.5,
+    "px": -105,
+    "book": "BetMGM"
    },
    "open_spread": -36.5,
    "open_total": 149.5,
@@ -551,7 +547,7 @@
    "flags": [],
    "edge": 2.9,
    "move": 0.0,
-   "total_edge": 0.0,
+   "total_edge": -1.0,
    "sc_spread": -39.7,
    "sc_edge": -3.2,
    "sc_pick": "Arizona -36.5",
@@ -568,18 +564,18 @@
    "started": false,
    "neutral": false,
    "neutral_src": null,
-   "books": 8,
-   "mkt_spread": -14.5,
-   "mkt_total": 159.0,
+   "books": 7,
+   "mkt_spread": -15.5,
+   "mkt_total": 161.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -14.5,
-    "px": -106,
+    "px": -120,
     "book": "FanDuel"
    },
    "best_away": {
-    "pt": 14.5,
-    "px": -103,
+    "pt": 15.5,
+    "px": -108,
     "book": "Pinnacle"
    },
    "open_spread": -13.5,
@@ -602,14 +598,18 @@
    },
    "hw_away_rank": 179,
    "hw_home_rank": 110,
-   "hw_edge": 6.0,
+   "hw_edge": 7.0,
    "flags": [],
-   "edge": 2.7,
-   "move": -1.0,
-   "total_edge": 1.7,
+   "edge": 3.7,
+   "move": -2.0,
+   "total_edge": -0.3,
+   "pick": "Cornell +15.5",
+   "pick_side": "away",
+   "market": "against",
+   "both_models": true,
    "sc_spread": -13.6,
-   "sc_edge": 0.9,
-   "hw_pick": "Cornell +14.5",
+   "sc_edge": 1.9,
+   "hw_pick": "Cornell +15.5",
    "hw_pick_side": "away",
    "hw_market": "against"
   },
@@ -629,8 +629,8 @@
    "spread_src": "median",
    "best_home": {
     "pt": 10.5,
-    "px": -104,
-    "book": "FanDuel"
+    "px": -109,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": -10.5,
@@ -741,7 +741,7 @@
    },
    "best_away": {
     "pt": 10.5,
-    "px": -107,
+    "px": -110,
     "book": "DraftKings"
    },
    "open_spread": -10.5,
@@ -861,171 +861,6 @@
   "UCLA Bruins": "UCLA"
  },
  "picks": [
-  {
-   "event_id": "ddc3ef044186595d77a5f09f7080fc9e",
-   "date": "2026-12-13",
-   "tip": "2026-12-13T17:00:00Z",
-   "away": "Western Carolina",
-   "home": "Virginia",
-   "side": "away",
-   "pick": "Western Carolina +27.5",
-   "line": -27.5,
-   "model_spread": -23.3,
-   "edge": 4.2,
-   "market": "agrees",
-   "move_at_pick": 1.0,
-   "best": {
-    "pt": 27.5,
-    "px": -110,
-    "book": "FanDuel"
-   },
-   "hardwood_spread": -21.8,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-13T15:46:12.706420+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    54,
-    92
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": -27.5,
-   "clv": 0.0
-  },
-  {
-   "event_id": "da7ae31152cbc6d9a88325ad0448a070",
-   "date": "2026-12-13",
-   "tip": "2026-12-13T19:00:00Z",
-   "away": "Alabama A&M",
-   "home": "Georgia",
-   "side": "away",
-   "pick": "Alabama A&M +30",
-   "line": -30.0,
-   "model_spread": -19.6,
-   "edge": 10.4,
-   "market": "against",
-   "move_at_pick": -0.5,
-   "best": {
-    "pt": 30.0,
-    "px": -119,
-    "book": "Pinnacle"
-   },
-   "hardwood_spread": -17.4,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-13T15:46:12.706420+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    56,
-    92
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": -30.0,
-   "clv": 0.0
-  },
-  {
-   "event_id": "ca17eab887577e9a72fef49efa359014",
-   "date": "2026-12-13",
-   "tip": "2026-12-13T20:00:00Z",
-   "away": "Coppin St.",
-   "home": "West Virginia",
-   "side": "away",
-   "pick": "Coppin St. +38.5",
-   "line": -38.5,
-   "model_spread": -29.8,
-   "edge": 8.7,
-   "market": "agrees",
-   "move_at_pick": 1.0,
-   "best": {
-    "pt": 38.5,
-    "px": -104,
-    "book": "FanDuel"
-   },
-   "hardwood_spread": -31.6,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-13T15:46:12.706420+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    47,
-    89
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": -38.5,
-   "clv": 0.0
-  },
-  {
-   "event_id": "79c8ce953235b2ba32ba0901d2cf0c05",
-   "date": "2026-12-13",
-   "tip": "2026-12-13T21:00:00Z",
-   "away": "Alabama St.",
-   "home": "Auburn",
-   "side": "away",
-   "pick": "Alabama St. +36",
-   "line": -36.0,
-   "model_spread": -24.6,
-   "edge": 11.4,
-   "market": "agrees",
-   "move_at_pick": 0.5,
-   "best": {
-    "pt": 36.5,
-    "px": -110,
-    "book": "BetOnline"
-   },
-   "hardwood_spread": -29.0,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-13T15:46:12.706420+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    44,
-    88
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": -36.0,
-   "clv": 0.0
-  },
-  {
-   "event_id": "c5977464cc1eb141d7571e1e3c0e8662",
-   "date": "2026-12-13",
-   "tip": "2026-12-13T22:00:00Z",
-   "away": "UT Arlington",
-   "home": "Arkansas",
-   "side": "away",
-   "pick": "UT Arlington +24.5",
-   "line": -24.5,
-   "model_spread": -19.0,
-   "edge": 5.5,
-   "market": "against",
-   "move_at_pick": -1.0,
-   "best": {
-    "pt": 24.5,
-    "px": -111,
-    "book": "Pinnacle"
-   },
-   "hardwood_spread": -15.0,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-13T15:46:12.706420+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "close": -24.5,
-   "clv": 0.0,
-   "final": [
-    71,
-    101
-   ],
-   "result": "L",
-   "final_src": "espn"
-  },
   {
    "event_id": "b06ff280e727f7dceae029e4d2de49bf",
    "date": "2026-12-13",
@@ -5810,6 +5645,131 @@
    "final_src": "espn",
    "close": 8.0,
    "clv": -0.5
+  },
+  {
+   "event_id": "1c01d567fb86e496895ccc9337c1f16f",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T00:00:00Z",
+   "away": "Jackson St.",
+   "home": "Mississippi",
+   "side": "away",
+   "pick": "Jackson St. +33.5",
+   "line": -33.5,
+   "model_spread": -28.4,
+   "edge": 5.1,
+   "market": "agrees",
+   "move_at_pick": 1.0,
+   "best": {
+    "pt": 34.5,
+    "px": -118,
+    "book": "BetRivers"
+   },
+   "hardwood_spread": -34.0,
+   "both_models": false,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "6e25088f50cd8557f2fbf145a870ad55",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T00:30:00Z",
+   "away": "Campbell",
+   "home": "Mississippi St.",
+   "side": "away",
+   "pick": "Campbell +18.5",
+   "line": -18.5,
+   "model_spread": -14.6,
+   "edge": 3.9,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 19.5,
+    "px": -114,
+    "book": "BetRivers"
+   },
+   "hardwood_spread": -14.8,
+   "both_models": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "7fefbb55e86ca0d1c686e91830da7017",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T01:00:00Z",
+   "away": "Louisiana Monroe",
+   "home": "Oklahoma",
+   "side": "away",
+   "pick": "Louisiana Monroe +27.5",
+   "line": -27.5,
+   "model_spread": -19.1,
+   "edge": 8.4,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 27.5,
+    "px": -110,
+    "book": "BetMGM"
+   },
+   "hardwood_spread": -18.8,
+   "both_models": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "187caecaf091f8458d10647c13cb7c38",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T01:00:00Z",
+   "away": "West Florida",
+   "home": "Tarleton St.",
+   "side": "home",
+   "pick": "Tarleton St. -9",
+   "line": -9.0,
+   "model_spread": -12.0,
+   "edge": -3.0,
+   "market": "agrees",
+   "move_at_pick": -1.5,
+   "best": {
+    "pt": -8.5,
+    "px": -110,
+    "book": "ESPN BET"
+   },
+   "hardwood_spread": -8.4,
+   "both_models": false,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "05df94b23600bcb58539bac252393ba0",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T03:00:00Z",
+   "away": "Cornell",
+   "home": "Washington",
+   "side": "away",
+   "pick": "Cornell +15.5",
+   "line": -15.5,
+   "model_spread": -11.8,
+   "edge": 3.7,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 15.5,
+    "px": -108,
+    "book": "Pinnacle"
+   },
+   "hardwood_spread": -8.5,
+   "both_models": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
   }
  ],
  "record": {
@@ -5817,7 +5777,7 @@
    "w": 360,
    "l": 325,
    "p": 12,
-   "picks": 698,
+   "picks": 703,
    "avg_clv": 0.27,
    "beat_close": 0.328
   },
@@ -5825,7 +5785,7 @@
    "w": 89,
    "l": 86,
    "p": 7,
-   "picks": 182,
+   "picks": 184,
    "avg_clv": 0.13,
    "beat_close": 0.236
   },
@@ -5833,7 +5793,7 @@
    "w": 150,
    "l": 154,
    "p": 3,
-   "picks": 308,
+   "picks": 311,
    "avg_clv": 0.23,
    "beat_close": 0.299
   },
@@ -5847,138 +5807,6 @@
   }
  },
  "picks_hardwood": [
-  {
-   "event_id": "2bdfc1df763ab3de1015eb73a2a46619",
-   "date": "2026-12-15",
-   "tip": "2026-12-16T01:00:00Z",
-   "away": "UC San Diego",
-   "home": "St. Thomas",
-   "side": "home",
-   "pick": "St. Thomas -6",
-   "line": -6.0,
-   "model_spread": -10.6,
-   "edge": -4.6,
-   "market": "against",
-   "move_at_pick": 0.2,
-   "best": {
-    "pt": -5.5,
-    "px": -117,
-    "book": "BetRivers"
-   },
-   "torvik_spread": -6.0,
-   "both_models": false,
-   "neutral": false,
-   "logged": "2026-12-15T15:46:21.845692+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    63,
-    81
-   ],
-   "result": "W",
-   "final_src": "espn",
-   "close": -6.5,
-   "clv": 0.5
-  },
-  {
-   "event_id": "d77a9b6856a0d33536b4cfb5969965fb",
-   "date": "2026-12-15",
-   "tip": "2026-12-16T01:45:00Z",
-   "away": "Sam Houston St.",
-   "home": "Nebraska Omaha",
-   "side": "away",
-   "pick": "Sam Houston St. -5.5",
-   "line": 5.5,
-   "model_spread": 10.1,
-   "edge": 4.6,
-   "market": "agrees",
-   "move_at_pick": 1.2,
-   "best": {
-    "pt": -4.5,
-    "px": -115,
-    "book": "ESPN BET"
-   },
-   "torvik_spread": 6.9,
-   "both_models": false,
-   "neutral": false,
-   "logged": "2026-12-15T15:46:21.845692+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    71,
-    67
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": 6.5,
-   "clv": 1.0
-  },
-  {
-   "event_id": "209154332d1c0df3ed55c27ad984a9aa",
-   "date": "2026-12-15",
-   "tip": "2026-12-16T02:00:00Z",
-   "away": "Weber St.",
-   "home": "BYU",
-   "side": "away",
-   "pick": "Weber St. +34",
-   "line": -34.0,
-   "model_spread": -30.0,
-   "edge": 4.0,
-   "market": "agrees",
-   "move_at_pick": 0.5,
-   "best": {
-    "pt": 35.0,
-    "px": -112,
-    "book": "BetOnline"
-   },
-   "torvik_spread": -29.7,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-15T15:46:21.845692+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    57,
-    106
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": -34.0,
-   "clv": 0.0
-  },
-  {
-   "event_id": "93772b9ef8e11718afa06c8ebe601e92",
-   "date": "2026-12-15",
-   "tip": "2026-12-16T02:00:00Z",
-   "away": "Clemson",
-   "home": "South Carolina",
-   "side": "home",
-   "pick": "South Carolina -3",
-   "line": -3.0,
-   "model_spread": -8.3,
-   "edge": -5.3,
-   "market": "against",
-   "move_at_pick": 1.2,
-   "best": {
-    "pt": -2.5,
-    "px": -112,
-    "book": "BetRivers"
-   },
-   "torvik_spread": -6.1,
-   "both_models": true,
-   "neutral": false,
-   "logged": "2026-12-15T15:46:21.845692+00:00",
-   "site_neutral": false,
-   "neutral_missed": false,
-   "final": [
-    66,
-    57
-   ],
-   "result": "L",
-   "final_src": "espn",
-   "close": -3.5,
-   "clv": 0.5
-  },
   {
    "event_id": "9ef939efe3d8e3a1a3737a40f4c353de",
    "date": "2026-12-15",
@@ -10796,6 +10624,106 @@
    "final_src": "espn",
    "close": 8.0,
    "clv": -0.5
+  },
+  {
+   "event_id": "d326057374497f1602ae8d72ef618254",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T00:00:00Z",
+   "away": "Gardner Webb",
+   "home": "Kentucky",
+   "side": "away",
+   "pick": "Gardner Webb +29.5",
+   "line": -29.5,
+   "model_spread": -25.7,
+   "edge": 3.8,
+   "market": "agrees",
+   "move_at_pick": 1.0,
+   "best": {
+    "pt": 30.5,
+    "px": -110,
+    "book": "BetMGM"
+   },
+   "torvik_spread": -26.6,
+   "both_models": false,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "6e25088f50cd8557f2fbf145a870ad55",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T00:30:00Z",
+   "away": "Campbell",
+   "home": "Mississippi St.",
+   "side": "away",
+   "pick": "Campbell +18.5",
+   "line": -18.5,
+   "model_spread": -14.8,
+   "edge": 3.7,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 19.5,
+    "px": -114,
+    "book": "BetRivers"
+   },
+   "torvik_spread": -14.6,
+   "both_models": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "7fefbb55e86ca0d1c686e91830da7017",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T01:00:00Z",
+   "away": "Louisiana Monroe",
+   "home": "Oklahoma",
+   "side": "away",
+   "pick": "Louisiana Monroe +27.5",
+   "line": -27.5,
+   "model_spread": -18.8,
+   "edge": 8.7,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 27.5,
+    "px": -110,
+    "book": "BetMGM"
+   },
+   "torvik_spread": -19.1,
+   "both_models": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "05df94b23600bcb58539bac252393ba0",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T03:00:00Z",
+   "away": "Cornell",
+   "home": "Washington",
+   "side": "away",
+   "pick": "Cornell +15.5",
+   "line": -15.5,
+   "model_spread": -8.5,
+   "edge": 7.0,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 15.5,
+    "px": -108,
+    "book": "Pinnacle"
+   },
+   "torvik_spread": -11.8,
+   "both_models": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
   }
  ],
  "record_hardwood": {
@@ -10804,7 +10732,7 @@
     "w": 416,
     "l": 404,
     "p": 16,
-    "picks": 836,
+    "picks": 840,
     "avg_clv": 0.13,
     "beat_close": 0.256
    },
@@ -10812,7 +10740,7 @@
     "w": 118,
     "l": 143,
     "p": 9,
-    "picks": 270,
+    "picks": 271,
     "avg_clv": 0.08,
     "beat_close": 0.219
    },
@@ -10820,7 +10748,7 @@
     "w": 170,
     "l": 169,
     "p": 6,
-    "picks": 345,
+    "picks": 348,
     "avg_clv": 0.16,
     "beat_close": 0.252
    },
@@ -10838,7 +10766,7 @@
     "w": 193,
     "l": 160,
     "p": 7,
-    "picks": 360,
+    "picks": 363,
     "avg_clv": 0.34,
     "beat_close": 0.322
    },
@@ -10854,7 +10782,7 @@
     "w": 77,
     "l": 80,
     "p": 0,
-    "picks": 157,
+    "picks": 160,
     "avg_clv": 0.39,
     "beat_close": 0.344
    },
@@ -10872,7 +10800,7 @@
     "w": 223,
     "l": 244,
     "p": 9,
-    "picks": 476,
+    "picks": 477,
     "avg_clv": -0.03,
     "beat_close": 0.206
    },
@@ -10880,7 +10808,7 @@
     "w": 58,
     "l": 85,
     "p": 3,
-    "picks": 146,
+    "picks": 147,
     "avg_clv": 0.02,
     "beat_close": 0.212
    },
@@ -14822,6 +14750,87 @@
    "final_src": "espn",
    "close": -21.0,
    "clv": 0.5
+  },
+  {
+   "event_id": "7fefbb55e86ca0d1c686e91830da7017",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T01:00:00Z",
+   "away": "Louisiana Monroe",
+   "home": "Oklahoma",
+   "side": "away",
+   "pick": "Louisiana Monroe +27.5",
+   "line": -27.5,
+   "model_spread": -22.3,
+   "edge": 5.2,
+   "market": "against",
+   "move_at_pick": -2.0,
+   "best": {
+    "pt": 27.5,
+    "px": -110,
+    "book": "BetMGM"
+   },
+   "torvik_spread": -19.1,
+   "scale": 1.2,
+   "torvik_pick": true,
+   "dog": true,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "187caecaf091f8458d10647c13cb7c38",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T01:00:00Z",
+   "away": "West Florida",
+   "home": "Tarleton St.",
+   "side": "home",
+   "pick": "Tarleton St. -9",
+   "line": -9.0,
+   "model_spread": -13.8,
+   "edge": -4.8,
+   "market": "agrees",
+   "move_at_pick": -1.5,
+   "best": {
+    "pt": -8.5,
+    "px": -110,
+    "book": "ESPN BET"
+   },
+   "torvik_spread": -12.0,
+   "scale": 1.2,
+   "torvik_pick": true,
+   "dog": false,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
+  },
+  {
+   "event_id": "d98dd78f86ea6c6296b9191a1f193391",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T02:00:00Z",
+   "away": "Incarnate Word",
+   "home": "Arizona",
+   "side": "home",
+   "pick": "Arizona -36.5",
+   "line": -36.5,
+   "model_spread": -39.7,
+   "edge": -3.2,
+   "market": "flat",
+   "move_at_pick": 0.0,
+   "best": {
+    "pt": -36.5,
+    "px": -110,
+    "book": "DraftKings"
+   },
+   "torvik_spread": -33.6,
+   "scale": 1.2,
+   "torvik_pick": false,
+   "dog": false,
+   "neutral": false,
+   "logged": "2026-12-28T15:46:37.216301+00:00",
+   "site_neutral": false,
+   "neutral_missed": false
   }
  ],
  "record_scaled": {
@@ -14829,7 +14838,7 @@
    "w": 53,
    "l": 55,
    "p": 4,
-   "picks": 112,
+   "picks": 115,
    "avg_clv": 0.01,
    "beat_close": 0.143
   },
@@ -14837,7 +14846,7 @@
    "w": 12,
    "l": 14,
    "p": 2,
-   "picks": 28,
+   "picks": 29,
    "avg_clv": 0.09,
    "beat_close": 0.179
   },
@@ -14845,7 +14854,7 @@
    "w": 29,
    "l": 32,
    "p": 1,
-   "picks": 62,
+   "picks": 63,
    "avg_clv": -0.04,
    "beat_close": 0.113
   },
@@ -14853,7 +14862,7 @@
    "w": 12,
    "l": 9,
    "p": 1,
-   "picks": 22,
+   "picks": 23,
    "avg_clv": 0.07,
    "beat_close": 0.182
   },
@@ -14861,7 +14870,7 @@
    "w": 32,
    "l": 31,
    "p": 4,
-   "picks": 67,
+   "picks": 68,
    "avg_clv": 0.04,
    "beat_close": 0.179
   },
@@ -14869,7 +14878,7 @@
    "w": 21,
    "l": 24,
    "p": 0,
-   "picks": 45,
+   "picks": 47,
    "avg_clv": -0.02,
    "beat_close": 0.089
   }
