@@ -18960,5 +18960,17 @@
   "hardwood_live": 3.8,
   "torvik_total": 142.4,
   "hardwood_total_live": 139.3
+ },
+ "b0d271e9ede8a6cbda8abe843811259f": {
+  "date": "2026-12-28",
+  "away": "Charleston Southern",
+  "home": "Old Dominion",
+  "neutral": false,
+  "close": -12.5,
+  "total": 146.0,
+  "torvik": -12.3,
+  "hardwood_live": -12.6,
+  "torvik_total": 139.8,
+  "hardwood_total_live": 140.4
  }
 }
