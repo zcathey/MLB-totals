@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:21:06.609699+00:00",
+ "generated_at": "2026-12-28T23:16:58.508659+00:00",
  "mode": "picks",
  "season": 2026,
  "week": 16,
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 17,
-  "credits_remaining": "18"
+  "credits_remaining": "14"
  },
  "settings": {
   "points_base": 23.0,
@@ -637,17 +637,17 @@
    },
    "best_away": {
     "pt": 7.5,
-    "px": -117,
+    "px": -115,
     "book": "Pinnacle"
    },
    "best_over": {
     "pt": 50.5,
-    "px": -105,
-    "book": "FanDuel"
+    "px": -108,
+    "book": "BetRivers"
    },
    "best_under": {
     "pt": 50.5,
-    "px": -105,
+    "px": -101,
     "book": "Pinnacle"
    },
    "open_spread": -5.5,
