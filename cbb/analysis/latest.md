@@ -4,7 +4,7 @@
 
 **Best bet: Bethune-Cookman +23.5 at Cincinnati (BetRivers −117; +22.5 elsewhere), 5:00 PM ET.** Torvik (CIN −16.7), Hardwood (−15.8) and the Torvik ×1.2 shadow log all have it as a pick, the line has moved 2 points toward B-CU, and I found no injury news that explains the move. It's tied for the smallest spread on a card with only 20+ road dogs. Best-bet record: **17-17-2** ([ledger](best_bets.md)).
 
-*Every pick is still a paper trade. Torvik's preseason priors should be washed out by now, but the "agrees" bucket we play is 46-59-7 in December, and that record doesn't support real money. Ratings are fresh (uploaded 8:14 AM ET today). The picks run [finished cleanly](https://github.com/zcathey/MLB-totals/actions/runs/52555904858). **Odds API: only 6 credits left**, so tonight's 6:15 PM run may get no lines (see Notes).*
+*Every pick is still a paper trade. Torvik's preseason priors should be washed out by now, but the "agrees" bucket we play is 46-59-7 in December, and that record doesn't support real money. Ratings are fresh (uploaded 8:14 AM ET today). The picks run [finished cleanly](https://github.com/zcathey/MLB-totals/actions/runs/52555904858). **Odds API: only 2 credits left**, so tonight's 6:15 PM run will almost certainly get no lines (see Notes).*
 
 ---
 
@@ -76,11 +76,11 @@ I couldn't find game-day availability reports for any of these teams. Treat "no 
 
 ## Notes
 
-- **Odds API: 6 credits left** (22 at yesterday's picks run). A run uses about 6-7, so tonight's 6:15 PM late run may come back with no lines. If it does, evening games (including the best bet's 5 PM tip, plus UTRGV and Samford) will close at the 10:45 AM snapshot, and CLV will read 0 for them. Tomorrow's open and picks runs will have no lines unless the key is topped up.
+- **Odds API: 2 credits left** (22 at yesterday's picks run). A run uses about 4-7, so tonight's 6:15 PM late run will almost certainly come back with no lines. If it does, evening games (including the best bet's 5 PM tip, plus UTRGV and Samford) will close at the 10:45 AM snapshot, and CLV will read 0 for them. Tomorrow's open and picks runs will have no lines unless the key is topped up.
 - **Unmatched teams (no projection):**
   - `Miss Valley St Delta Devils` (at Baylor). Suggested alias for `ALIASES` in `generate_cbb.py`: `'miss valley st': 'Mississippi Valley St.'`.
   - `Mt. St. Mary's Mountaineers` (vs Marist). Suggested alias: `'mt st marys': "Mount St. Mary's"`.
   - I didn't edit the script.
 - **Neutral sites:** None today. All six "agrees" games are on campus. No changes to `neutral.json`.
-- **Data runs:** Only one picks run fired today (no duplicate).
+- **Duplicate picks run again.** A second `picks` run fired 57 seconds after this task's run ([run 1](https://github.com/zcathey/MLB-totals/actions/runs/52555904858), [run 2](https://github.com/zcathey/MLB-totals/actions/runs/52556081717)). It changed no picks but used 4 of the last 6 credits. Some other scheduled task is still dispatching at 10:45. Turning it off would save credits once the key is topped up.
 - **Totals (tracking only):** Yale at San Francisco has Torvik 126.4 and Hardwood 127.9 against a market of 135.5. Both models are 7.5+ under, with a 6-point spread and no tempo flag. That's an unusually large gap. Syracuse at Florida St. has both models at 159.0 against 152.5 (6.5 over). Neither is a pick.
