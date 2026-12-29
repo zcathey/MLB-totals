@@ -2,7 +2,7 @@
 
 The one play the daily write-up rates highest. Paper trades until about mid-December. The line is the number at write-up time. "Close" is the closing home spread from `data/closers.json`. Nov 12 and Nov 17 are backfilled from the write-ups that named a top play.
 
-**Record: 17-16-2**
+**Record: 17-17-2**
 
 | Date | Best bet | Line (book) | Final | Close | Result |
 |---|---|---|---|---|---|
@@ -41,4 +41,5 @@ The one play the daily write-up rates highest. Paper trades until about mid-Dece
 | 2026-12-21 | Merrimack at Maine | Maine +6.5 (Pinnacle −103) | 72-56 | MAINE +6.5 | L |
 | 2026-12-22 | Fairfield at New Hampshire | New Hampshire +4.5 (FanDuel −120) | 70-66 | UNH +4 | W |
 | 2026-12-23 | Southeastern Louisiana at Dayton | Southeastern Louisiana +17 (Pinnacle −106) | 54-71 | DAY −16.5 | P |
-| 2026-12-28 | West Florida at Tarleton St. | Tarleton St. −8.5 (ESPN BET −110) |  |  | pending |
+| 2026-12-28 | West Florida at Tarleton St. | Tarleton St. −8.5 (ESPN BET −110) | 70-77 | TAR −7.5 | L |
+| 2026-12-29 | Bethune-Cookman at Cincinnati | Bethune-Cookman +23.5 (BetRivers −117) |  |  | pending |
