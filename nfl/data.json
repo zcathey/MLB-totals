@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T23:16:58.508659+00:00",
- "mode": "picks",
+ "generated_at": "2026-12-29T04:57:42.597757+00:00",
+ "mode": "late",
  "season": 2026,
- "week": 16,
+ "week": 17,
  "through_week": 16,
  "nflverse": {
   "schedule": "fresh",
@@ -10,8 +10,8 @@
  },
  "lines": {
   "status": "ok",
-  "events": 17,
-  "credits_remaining": "14"
+  "events": 16,
+  "credits_remaining": "12"
  },
  "settings": {
   "points_base": 23.0,
@@ -25,650 +25,894 @@
  },
  "games": [
   {
-   "game_id": "2026_16_HOU_PHI",
-   "kickoff": "2026-12-25T01:15:00+00:00",
-   "away": "HOU",
-   "home": "PHI",
-   "away_name": "Houston",
-   "home_name": "Philadelphia",
-   "away_rank": 21,
-   "home_rank": 30,
+   "game_id": "2026_17_BAL_CIN",
+   "kickoff": "2027-01-01T01:15:00+00:00",
+   "away": "BAL",
+   "home": "CIN",
+   "away_name": "Baltimore",
+   "home_name": "Cincinnati",
+   "away_rank": 11,
+   "home_rank": 17,
    "neutral": false,
-   "started": true,
-   "away_qb": "C.J. Stroud",
-   "home_qb": "Joe Milton III",
-   "books": 0,
-   "mkt_spread": 6.5,
-   "mkt_total": 35.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 7.5,
-   "open_total": 36.5,
+   "started": false,
+   "away_qb": "Jacoby Brissett",
+   "home_qb": "Joe Burrow",
+   "books": 8,
+   "mkt_spread": -10.0,
+   "mkt_total": 51.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": -7.5,
+    "px": -115,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": 10.0,
+    "px": -124,
+    "book": "Pinnacle"
+   },
+   "best_over": {
+    "pt": 51.5,
+    "px": -112,
+    "book": "BetRivers"
+   },
+   "best_under": {
+    "pt": 52.5,
+    "px": -115,
+    "book": "ESPN BET"
+   },
+   "open_spread": -10.0,
+   "open_total": 51.5,
    "flags": [
-    "Philadelphia: Milton started 7 of 15"
+    "Baltimore: Brissett started 5 of 15"
    ],
    "model": {
-    "away_pts": 20.5,
-    "home_pts": 18.1,
-    "home_spread": 2.4,
-    "total": 38.6
+    "away_pts": 26.2,
+    "home_pts": 26.0,
+    "home_spread": 0.2,
+    "total": 52.2
    },
-   "edge": -4.1,
-   "move": -1.0,
-   "pick": "Philadelphia +6.5",
-   "pick_side": "home",
-   "market": "agrees",
-   "total_edge": 3.1,
-   "total_move": -1.0,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_GB_CHI",
-   "kickoff": "2026-12-25T18:00:00+00:00",
-   "away": "GB",
-   "home": "CHI",
-   "away_name": "Green Bay",
-   "home_name": "Chicago",
-   "away_rank": 5,
-   "home_rank": 18,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Jordan Love",
-   "home_qb": "Caleb Williams",
-   "books": 0,
-   "mkt_spread": -3.5,
-   "mkt_total": 47.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -3.5,
-   "open_total": 48.5,
-   "flags": [],
-   "model": {
-    "away_pts": 26.9,
-    "home_pts": 22.4,
-    "home_spread": 4.5,
-    "total": 49.3
-   },
-   "edge": 8.0,
+   "edge": 10.2,
    "move": 0.0,
-   "pick": "Green Bay +3.5",
+   "pick": "Baltimore +10",
    "pick_side": "away",
    "market": "flat",
-   "total_edge": 1.8,
-   "total_move": -1.0,
-   "blocked": false
-  },
-  {
-   "game_id": "2026_16_BUF_DEN",
-   "kickoff": "2026-12-25T21:30:00+00:00",
-   "away": "BUF",
-   "home": "DEN",
-   "away_name": "Buffalo",
-   "home_name": "Denver",
-   "away_rank": 6,
-   "home_rank": 13,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Josh Allen",
-   "home_qb": "Bo Nix",
-   "books": 0,
-   "mkt_spread": 3.0,
-   "mkt_total": 53.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 3.0,
-   "open_total": 52.5,
-   "flags": [],
-   "model": {
-    "away_pts": 25.1,
-    "home_pts": 23.0,
-    "home_spread": 2.1,
-    "total": 48.0
-   },
-   "edge": -0.9,
-   "move": 0.0,
-   "total_edge": -5.5,
-   "total_move": 1.0,
-   "total_pick": "Under 53.5",
-   "total_side": "under",
-   "blocked": false
-  },
-  {
-   "game_id": "2026_16_LA_SEA",
-   "kickoff": "2026-12-26T01:15:00+00:00",
-   "away": "LA",
-   "home": "SEA",
-   "away_name": "LA Rams",
-   "home_name": "Seattle",
-   "away_rank": 7,
-   "home_rank": 3,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Matthew Stafford",
-   "home_qb": "Sam Darnold",
-   "books": 0,
-   "mkt_spread": -3.5,
-   "mkt_total": 38.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -3.5,
-   "open_total": 40.5,
-   "flags": [],
-   "model": {
-    "away_pts": 16.9,
-    "home_pts": 22.1,
-    "home_spread": -5.2,
-    "total": 39.0
-   },
-   "edge": -1.7,
-   "move": 0.0,
-   "total_edge": 0.5,
-   "total_move": -2.0,
-   "blocked": false
-  },
-  {
-   "game_id": "2026_16_CIN_IND",
-   "kickoff": "2026-12-26T21:30:00+00:00",
-   "away": "CIN",
-   "home": "IND",
-   "away_name": "Cincinnati",
-   "home_name": "Indianapolis",
-   "away_rank": 17,
-   "home_rank": 32,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Joe Burrow",
-   "home_qb": "Anthony Richardson",
-   "books": 0,
-   "mkt_spread": 9.5,
-   "mkt_total": 53.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 7.5,
-   "open_total": 53.5,
-   "flags": [
-    "Indianapolis: Richardson started 4 of 15"
-   ],
-   "model": {
-    "away_pts": 29.4,
-    "home_pts": 23.7,
-    "home_spread": 5.6,
-    "total": 53.1
-   },
-   "edge": -3.9,
-   "move": 2.0,
-   "pick": "Indianapolis +9.5",
-   "pick_side": "home",
-   "market": "against",
-   "total_edge": -0.4,
+   "total_edge": 0.7,
    "total_move": 0.0,
    "blocked": true
   },
   {
-   "game_id": "2026_16_WAS_MIN",
-   "kickoff": "2026-12-27T01:00:00+00:00",
+   "game_id": "2026_17_WAS_JAX",
+   "kickoff": "2027-01-02T21:30:00+00:00",
    "away": "WAS",
-   "home": "MIN",
+   "home": "JAX",
    "away_name": "Washington",
-   "home_name": "Minnesota",
+   "home_name": "Jacksonville",
    "away_rank": 15,
-   "home_rank": 9,
+   "home_rank": 19,
    "neutral": false,
-   "started": true,
+   "started": false,
    "away_qb": "Jayden Daniels",
-   "home_qb": "Kirk Cousins",
-   "books": 0,
+   "home_qb": "Trevor Lawrence",
+   "books": 8,
    "mkt_spread": -7.0,
-   "mkt_total": 41.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -7.0,
-   "open_total": 41.5,
-   "flags": [
-    "Minnesota: Cousins started 7 of 15"
-   ],
-   "model": {
-    "away_pts": 18.1,
-    "home_pts": 21.7,
-    "home_spread": -3.6,
-    "total": 39.9
+   "mkt_total": 45.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": -6.5,
+    "px": -112,
+    "book": "Bovada"
    },
-   "edge": 3.4,
+   "best_away": {
+    "pt": 7.0,
+    "px": -108,
+    "book": "BetRivers"
+   },
+   "best_over": {
+    "pt": 45.5,
+    "px": -108,
+    "book": "Pinnacle"
+   },
+   "best_under": {
+    "pt": 46.0,
+    "px": -110,
+    "book": "BetMGM"
+   },
+   "open_spread": -7.0,
+   "open_total": 45.5,
+   "flags": [],
+   "model": {
+    "away_pts": 22.8,
+    "home_pts": 23.6,
+    "home_spread": -0.8,
+    "total": 46.4
+   },
+   "edge": 6.2,
    "move": 0.0,
    "pick": "Washington +7",
    "pick_side": "away",
    "market": "flat",
-   "total_edge": -1.6,
+   "total_edge": 0.9,
    "total_move": 0.0,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_TB_ATL",
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "away": "TB",
-   "home": "ATL",
-   "away_name": "Tampa Bay",
-   "home_name": "Atlanta",
-   "away_rank": 26,
-   "home_rank": 14,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Baker Mayfield",
-   "home_qb": "Daniel Jones",
-   "books": 0,
-   "mkt_spread": 3.0,
-   "mkt_total": 40.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 3.0,
-   "open_total": 42.5,
-   "flags": [
-    "Atlanta: Jones started 1 of 15"
-   ],
-   "model": {
-    "away_pts": 20.1,
-    "home_pts": 25.2,
-    "home_spread": -5.1,
-    "total": 45.3
-   },
-   "edge": -8.1,
-   "move": 0.0,
-   "pick": "Atlanta +3",
-   "pick_side": "home",
-   "market": "flat",
-   "total_edge": 4.8,
-   "total_move": -2.0,
-   "total_pick": "Over 40.5",
-   "total_side": "over",
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_CLE_BAL",
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "away": "CLE",
-   "home": "BAL",
-   "away_name": "Cleveland",
-   "home_name": "Baltimore",
-   "away_rank": 16,
-   "home_rank": 11,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Shedeur Sanders",
-   "home_qb": "Jacoby Brissett",
-   "books": 0,
-   "mkt_spread": -3.0,
-   "mkt_total": 42.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -2.5,
-   "open_total": 40.5,
-   "flags": [
-    "Cleveland: Sanders started 5 of 15",
-    "Baltimore: Brissett started 5 of 15"
-   ],
-   "model": {
-    "away_pts": 19.7,
-    "home_pts": 22.7,
-    "home_spread": -3.0,
-    "total": 42.4
-   },
-   "edge": 0.0,
-   "move": -0.5,
-   "total_edge": -0.1,
-   "total_move": 2.0,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_LAC_MIA",
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "away": "LAC",
-   "home": "MIA",
-   "away_name": "LA Chargers",
-   "home_name": "Miami",
-   "away_rank": 27,
-   "home_rank": 22,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Justin Herbert",
-   "home_qb": "Kyle McCord",
-   "books": 0,
-   "mkt_spread": 4.5,
-   "mkt_total": 42.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 4.0,
-   "open_total": 41.5,
-   "flags": [
-    "Miami: McCord started 7 of 15"
-   ],
-   "model": {
-    "away_pts": 19.4,
-    "home_pts": 21.9,
-    "home_spread": -2.5,
-    "total": 41.3
-   },
-   "edge": -7.0,
-   "move": 0.5,
-   "pick": "Miami +4.5",
-   "pick_side": "home",
-   "market": "against",
-   "total_edge": -1.2,
-   "total_move": 1.0,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_ARI_NO",
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "away": "ARI",
-   "home": "NO",
-   "away_name": "Arizona",
-   "home_name": "New Orleans",
-   "away_rank": 24,
-   "home_rank": 28,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Kedon Slovis",
-   "home_qb": "Spencer Rattler",
-   "books": 0,
-   "mkt_spread": -7.5,
-   "mkt_total": 44.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -6.0,
-   "open_total": 44.5,
-   "flags": [
-    "Arizona: Slovis started 3 of 15",
-    "New Orleans: Rattler started 4 of 15"
-   ],
-   "model": {
-    "away_pts": 21.9,
-    "home_pts": 22.9,
-    "home_spread": -1.1,
-    "total": 44.8
-   },
-   "edge": 6.4,
-   "move": -1.5,
-   "pick": "Arizona +7.5",
-   "pick_side": "away",
-   "market": "against",
-   "total_edge": 0.3,
-   "total_move": 0.0,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_NE_NYJ",
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "away": "NE",
-   "home": "NYJ",
-   "away_name": "New England",
-   "home_name": "NY Jets",
-   "away_rank": 11,
-   "home_rank": 8,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Tommy DeVito",
-   "home_qb": "Geno Smith",
-   "books": 0,
-   "mkt_spread": -2.5,
-   "mkt_total": 41.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -2.5,
-   "open_total": 41.0,
-   "flags": [
-    "New England: DeVito started 4 of 15"
-   ],
-   "model": {
-    "away_pts": 22.1,
-    "home_pts": 24.7,
-    "home_spread": -2.5,
-    "total": 46.8
-   },
-   "edge": 0.0,
-   "move": 0.0,
-   "total_edge": 5.3,
-   "total_move": 0.5,
-   "total_pick": "Over 41.5",
-   "total_side": "over",
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_CAR_PIT",
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "away": "CAR",
-   "home": "PIT",
-   "away_name": "Carolina",
-   "home_name": "Pittsburgh",
-   "away_rank": 10,
-   "home_rank": 20,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Bryce Young",
-   "home_qb": "Will Howard",
-   "books": 0,
-   "mkt_spread": 3.0,
-   "mkt_total": 42.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 3.0,
-   "open_total": 43.0,
-   "flags": [
-    "Pittsburgh: Howard started 1 of 15"
-   ],
-   "model": {
-    "away_pts": 22.6,
-    "home_pts": 21.8,
-    "home_spread": 0.8,
-    "total": 44.4
-   },
-   "edge": -2.2,
-   "move": 0.0,
-   "total_edge": 1.9,
-   "total_move": -0.5,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_TEN_LV",
-   "kickoff": "2026-12-27T21:05:00+00:00",
-   "away": "TEN",
-   "home": "LV",
-   "away_name": "Tennessee",
-   "home_name": "Las Vegas",
-   "away_rank": 31,
-   "home_rank": 29,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Cam Ward",
-   "home_qb": "Fernando Mendoza",
-   "books": 0,
-   "mkt_spread": -2.5,
-   "mkt_total": 52.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": -2.5,
-   "open_total": 51.5,
-   "flags": [
-    "Las Vegas: Mendoza started 6 of 15"
-   ],
-   "model": {
-    "away_pts": 22.9,
-    "home_pts": 27.9,
-    "home_spread": -5.0,
-    "total": 50.8
-   },
-   "edge": -2.5,
-   "move": 0.0,
-   "total_edge": -1.7,
-   "total_move": 1.0,
-   "blocked": true
-  },
-  {
-   "game_id": "2026_16_SF_KC",
-   "kickoff": "2026-12-27T21:25:00+00:00",
-   "away": "SF",
-   "home": "KC",
-   "away_name": "San Francisco",
-   "home_name": "Kansas City",
-   "away_rank": 1,
-   "home_rank": 2,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Brock Purdy",
-   "home_qb": "Patrick Mahomes",
-   "books": 0,
-   "mkt_spread": 1.5,
-   "mkt_total": 47.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 3.0,
-   "open_total": 47.0,
-   "flags": [],
-   "model": {
-    "away_pts": 25.3,
-    "home_pts": 24.8,
-    "home_spread": 0.5,
-    "total": 50.1
-   },
-   "edge": -1.0,
-   "move": -1.5,
-   "total_edge": 2.6,
-   "total_move": 0.5,
    "blocked": false
   },
   {
-   "game_id": "2026_16_JAX_DAL",
-   "kickoff": "2026-12-28T01:20:00+00:00",
-   "away": "JAX",
-   "home": "DAL",
-   "away_name": "Jacksonville",
-   "home_name": "Dallas",
-   "away_rank": 19,
-   "home_rank": 23,
-   "neutral": false,
-   "started": true,
-   "away_qb": "Trevor Lawrence",
-   "home_qb": "Dak Prescott",
-   "books": 0,
-   "mkt_spread": 3.0,
-   "mkt_total": 57.5,
-   "spread_src": "nflverse",
-   "best_home": null,
-   "best_away": null,
-   "best_over": null,
-   "best_under": null,
-   "open_spread": 3.5,
-   "open_total": 54.0,
-   "flags": [],
-   "model": {
-    "away_pts": 26.9,
-    "home_pts": 26.8,
-    "home_spread": 0.1,
-    "total": 53.7
-   },
-   "edge": -2.9,
-   "move": -0.5,
-   "total_edge": -3.8,
-   "total_move": 3.5,
-   "blocked": false
-  },
-  {
-   "game_id": "2026_16_NYG_DET",
-   "kickoff": "2026-12-29T01:15:00+00:00",
-   "away": "NYG",
-   "home": "DET",
-   "away_name": "NY Giants",
-   "home_name": "Detroit",
-   "away_rank": 25,
-   "home_rank": 4,
+   "game_id": "2026_17_KC_LAC",
+   "kickoff": "2027-01-03T01:00:00+00:00",
+   "away": "KC",
+   "home": "LAC",
+   "away_name": "Kansas City",
+   "home_name": "LA Chargers",
+   "away_rank": 2,
+   "home_rank": 27,
    "neutral": false,
    "started": false,
-   "away_qb": "J.J. McCarthy",
-   "home_qb": "Jared Goff",
+   "away_qb": "Patrick Mahomes",
+   "home_qb": "Justin Herbert",
    "books": 8,
-   "mkt_spread": -7.5,
-   "mkt_total": 50.5,
+   "mkt_spread": 7.0,
+   "mkt_total": 44.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": -7.0,
-    "px": -104,
+    "pt": 7.0,
+    "px": -108,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": -6.5,
+    "px": -117,
+    "book": "Bovada"
+   },
+   "best_over": {
+    "pt": 43.5,
+    "px": -105,
+    "book": "BetOnline"
+   },
+   "best_under": {
+    "pt": 44.0,
+    "px": -113,
+    "book": "Pinnacle"
+   },
+   "open_spread": 7.0,
+   "open_total": 44.0,
+   "flags": [],
+   "model": {
+    "away_pts": 26.7,
+    "home_pts": 17.4,
+    "home_spread": 9.3,
+    "total": 44.2
+   },
+   "edge": 2.3,
+   "move": 0.0,
+   "total_edge": 0.2,
+   "total_move": 0.0,
+   "blocked": false
+  },
+  {
+   "game_id": "2026_17_NO_ATL",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "NO",
+   "home": "ATL",
+   "away_name": "New Orleans",
+   "home_name": "Atlanta",
+   "away_rank": 28,
+   "home_rank": 14,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Spencer Rattler",
+   "home_qb": "Daniel Jones",
+   "books": 8,
+   "mkt_spread": 2.5,
+   "mkt_total": 45.0,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 3.0,
+    "px": -109,
     "book": "BetRivers"
    },
    "best_away": {
-    "pt": 7.5,
-    "px": -115,
+    "pt": -2.5,
+    "px": -123,
     "book": "Pinnacle"
    },
    "best_over": {
-    "pt": 50.5,
+    "pt": 44.5,
+    "px": -110,
+    "book": "BetRivers"
+   },
+   "best_under": {
+    "pt": 45.0,
+    "px": -109,
+    "book": "Pinnacle"
+   },
+   "open_spread": 2.5,
+   "open_total": 45.0,
+   "flags": [
+    "New Orleans: Rattler started 4 of 15",
+    "Atlanta: Jones started 1 of 15"
+   ],
+   "model": {
+    "away_pts": 20.5,
+    "home_pts": 25.8,
+    "home_spread": -5.2,
+    "total": 46.3
+   },
+   "edge": -7.7,
+   "move": 0.0,
+   "pick": "Atlanta +2.5",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": 1.3,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_SEA_CAR",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "SEA",
+   "home": "CAR",
+   "away_name": "Seattle",
+   "home_name": "Carolina",
+   "away_rank": 3,
+   "home_rank": 10,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Sam Darnold",
+   "home_qb": "Bryce Young",
+   "books": 8,
+   "mkt_spread": 3.5,
+   "mkt_total": 45.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 3.5,
+    "px": -120,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": -3.0,
+    "px": -117,
+    "book": "Bovada"
+   },
+   "best_over": {
+    "pt": 45.0,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_under": {
+    "pt": 45.5,
+    "px": -109,
+    "book": "Pinnacle"
+   },
+   "open_spread": 3.5,
+   "open_total": 45.5,
+   "flags": [],
+   "model": {
+    "away_pts": 24.5,
+    "home_pts": 19.5,
+    "home_spread": 5.0,
+    "total": 43.9
+   },
+   "edge": 1.5,
+   "move": 0.0,
+   "total_edge": -1.6,
+   "total_move": 0.0,
+   "blocked": false
+  },
+  {
+   "game_id": "2026_17_IND_CLE",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "IND",
+   "home": "CLE",
+   "away_name": "Indianapolis",
+   "home_name": "Cleveland",
+   "away_rank": 32,
+   "home_rank": 16,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Anthony Richardson",
+   "home_qb": "Shedeur Sanders",
+   "books": 8,
+   "mkt_spread": -4.5,
+   "mkt_total": 40.0,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": -4.0,
+    "px": -110,
+    "book": "ESPN BET"
+   },
+   "best_away": {
+    "pt": 5.0,
+    "px": -110,
+    "book": "BetRivers"
+   },
+   "best_over": {
+    "pt": 39.5,
     "px": -108,
     "book": "BetRivers"
    },
    "best_under": {
-    "pt": 50.5,
-    "px": -101,
-    "book": "Pinnacle"
+    "pt": 40.5,
+    "px": 100,
+    "book": "ESPN BET"
    },
-   "open_spread": -5.5,
-   "open_total": 50.0,
+   "open_spread": -4.5,
+   "open_total": 40.0,
+   "flags": [
+    "Indianapolis: Richardson started 4 of 15",
+    "Cleveland: Sanders started 5 of 15"
+   ],
+   "model": {
+    "away_pts": 17.3,
+    "home_pts": 26.1,
+    "home_spread": -8.8,
+    "total": 43.4
+   },
+   "edge": -4.3,
+   "move": 0.0,
+   "pick": "Cleveland -4.5",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": 3.4,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_NYG_DAL",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "NYG",
+   "home": "DAL",
+   "away_name": "NY Giants",
+   "home_name": "Dallas",
+   "away_rank": 25,
+   "home_rank": 23,
+   "neutral": false,
+   "started": false,
+   "away_qb": "J.J. McCarthy",
+   "home_qb": "Dak Prescott",
+   "books": 4,
+   "mkt_spread": -3.0,
+   "mkt_total": 53.5,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -3.0,
+    "px": -108,
+    "book": "BetMGM"
+   },
+   "best_away": {
+    "pt": 3.0,
+    "px": -109,
+    "book": "DraftKings"
+   },
+   "best_over": {
+    "pt": 52.5,
+    "px": -115,
+    "book": "FanDuel"
+   },
+   "best_under": {
+    "pt": 53.5,
+    "px": -107,
+    "book": "DraftKings"
+   },
+   "open_spread": -3.0,
+   "open_total": 53.5,
    "flags": [
     "NY Giants: McCarthy started 8 of 14"
    ],
    "model": {
-    "away_pts": 19.0,
-    "home_pts": 29.6,
-    "home_spread": -10.7,
-    "total": 48.6
+    "away_pts": 25.7,
+    "home_pts": 27.5,
+    "home_spread": -1.8,
+    "total": 53.3
    },
-   "edge": -3.2,
-   "move": -2.0,
-   "pick": "Detroit -7.5",
-   "pick_side": "home",
-   "market": "agrees",
-   "total_edge": -1.9,
-   "total_move": 0.5,
+   "edge": 1.2,
+   "move": 0.0,
+   "total_edge": -0.2,
+   "total_move": 0.0,
    "blocked": true
+  },
+  {
+   "game_id": "2026_17_BUF_MIA",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "BUF",
+   "home": "MIA",
+   "away_name": "Buffalo",
+   "home_name": "Miami",
+   "away_rank": 6,
+   "home_rank": 22,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Josh Allen",
+   "home_qb": "Kyle McCord",
+   "books": 8,
+   "mkt_spread": 17.0,
+   "mkt_total": 44.0,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 17.5,
+    "px": -120,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": -16.0,
+    "px": -112,
+    "book": "BetRivers"
+   },
+   "best_over": {
+    "pt": 43.5,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_under": {
+    "pt": 44.5,
+    "px": -112,
+    "book": "BetRivers"
+   },
+   "open_spread": 17.0,
+   "open_total": 44.0,
+   "flags": [
+    "Miami: McCord started 7 of 15"
+   ],
+   "model": {
+    "away_pts": 26.2,
+    "home_pts": 21.3,
+    "home_spread": 4.9,
+    "total": 47.5
+   },
+   "edge": -12.1,
+   "move": 0.0,
+   "pick": "Miami +17",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": 3.5,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_MIN_NYJ",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "MIN",
+   "home": "NYJ",
+   "away_name": "Minnesota",
+   "home_name": "NY Jets",
+   "away_rank": 9,
+   "home_rank": 8,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Kirk Cousins",
+   "home_qb": "Geno Smith",
+   "books": 8,
+   "mkt_spread": 4.5,
+   "mkt_total": 37.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 4.5,
+    "px": -106,
+    "book": "Pinnacle"
+   },
+   "best_away": {
+    "pt": -4.5,
+    "px": -106,
+    "book": "Pinnacle"
+   },
+   "best_over": {
+    "pt": 37.5,
+    "px": -105,
+    "book": "ESPN BET"
+   },
+   "best_under": {
+    "pt": 37.5,
+    "px": -106,
+    "book": "Pinnacle"
+   },
+   "open_spread": 4.5,
+   "open_total": 37.5,
+   "flags": [
+    "Minnesota: Cousins started 7 of 15"
+   ],
+   "model": {
+    "away_pts": 18.2,
+    "home_pts": 19.9,
+    "home_spread": -1.7,
+    "total": 38.1
+   },
+   "edge": -6.2,
+   "move": 0.0,
+   "pick": "NY Jets +4.5",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": 0.6,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_LA_TB",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "LA",
+   "home": "TB",
+   "away_name": "LA Rams",
+   "home_name": "Tampa Bay",
+   "away_rank": 7,
+   "home_rank": 26,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Matthew Stafford",
+   "home_qb": "Baker Mayfield",
+   "books": 8,
+   "mkt_spread": 3.5,
+   "mkt_total": 40.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 4.0,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": -3.5,
+    "px": -111,
+    "book": "Pinnacle"
+   },
+   "best_over": {
+    "pt": 40.0,
+    "px": -112,
+    "book": "Bovada"
+   },
+   "best_under": {
+    "pt": 40.5,
+    "px": -105,
+    "book": "FanDuel"
+   },
+   "open_spread": 3.5,
+   "open_total": 40.5,
+   "flags": [],
+   "model": {
+    "away_pts": 24.5,
+    "home_pts": 19.1,
+    "home_spread": 5.4,
+    "total": 43.5
+   },
+   "edge": 1.9,
+   "move": 0.0,
+   "total_edge": 3.0,
+   "total_move": 0.0,
+   "blocked": false
+  },
+  {
+   "game_id": "2026_17_PIT_TEN",
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "away": "PIT",
+   "home": "TEN",
+   "away_name": "Pittsburgh",
+   "home_name": "Tennessee",
+   "away_rank": 20,
+   "home_rank": 31,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Will Howard",
+   "home_qb": "Cam Ward",
+   "books": 8,
+   "mkt_spread": 1.0,
+   "mkt_total": 38.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 1.5,
+    "px": -108,
+    "book": "BetOnline"
+   },
+   "best_away": {
+    "pt": -1.0,
+    "px": -114,
+    "book": "Pinnacle"
+   },
+   "best_over": {
+    "pt": 37.5,
+    "px": -105,
+    "book": "BetOnline"
+   },
+   "best_under": {
+    "pt": 38.5,
+    "px": -115,
+    "book": "FanDuel"
+   },
+   "open_spread": 1.0,
+   "open_total": 38.5,
+   "flags": [
+    "Pittsburgh: Howard started 1 of 15"
+   ],
+   "model": {
+    "away_pts": 22.5,
+    "home_pts": 18.4,
+    "home_spread": 4.1,
+    "total": 41.0
+   },
+   "edge": 3.1,
+   "move": 0.0,
+   "pick": "Pittsburgh -1",
+   "pick_side": "away",
+   "market": "flat",
+   "total_edge": 2.5,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_LV_ARI",
+   "kickoff": "2027-01-03T21:05:00+00:00",
+   "away": "LV",
+   "home": "ARI",
+   "away_name": "Las Vegas",
+   "home_name": "Arizona",
+   "away_rank": 29,
+   "home_rank": 24,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Fernando Mendoza",
+   "home_qb": "Kedon Slovis",
+   "books": 8,
+   "mkt_spread": 5.5,
+   "mkt_total": 46.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 6.0,
+    "px": -114,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "pt": -5.5,
+    "px": -105,
+    "book": "Pinnacle"
+   },
+   "best_over": {
+    "pt": 46.5,
+    "px": -108,
+    "book": "FanDuel"
+   },
+   "best_under": {
+    "pt": 47.0,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "open_spread": 5.5,
+   "open_total": 46.5,
+   "flags": [
+    "Las Vegas: Mendoza started 6 of 15",
+    "Arizona: Slovis started 3 of 15"
+   ],
+   "model": {
+    "away_pts": 23.7,
+    "home_pts": 25.9,
+    "home_spread": -2.2,
+    "total": 49.6
+   },
+   "edge": -7.7,
+   "move": 0.0,
+   "pick": "Arizona +5.5",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": 3.1,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_DET_CHI",
+   "kickoff": "2027-01-03T21:25:00+00:00",
+   "away": "DET",
+   "home": "CHI",
+   "away_name": "Detroit",
+   "home_name": "Chicago",
+   "away_rank": 4,
+   "home_rank": 18,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Jared Goff",
+   "home_qb": "Caleb Williams",
+   "books": 3,
+   "mkt_spread": -4.5,
+   "mkt_total": 51.0,
+   "spread_src": "median",
+   "best_home": {
+    "pt": -4.5,
+    "px": -105,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": 4.5,
+    "px": -107,
+    "book": "DraftKings"
+   },
+   "best_over": {
+    "pt": 50.5,
+    "px": -119,
+    "book": "DraftKings"
+   },
+   "best_under": {
+    "pt": 51.5,
+    "px": -115,
+    "book": "FanDuel"
+   },
+   "open_spread": -4.5,
+   "open_total": 51.0,
+   "flags": [],
+   "model": {
+    "away_pts": 29.8,
+    "home_pts": 24.3,
+    "home_spread": 5.5,
+    "total": 54.1
+   },
+   "edge": 10.0,
+   "move": 0.0,
+   "pick": "Detroit +4.5",
+   "pick_side": "away",
+   "market": "flat",
+   "total_edge": 3.1,
+   "total_move": 0.0,
+   "blocked": false
+  },
+  {
+   "game_id": "2026_17_PHI_SF",
+   "kickoff": "2027-01-03T21:25:00+00:00",
+   "away": "PHI",
+   "home": "SF",
+   "away_name": "Philadelphia",
+   "home_name": "San Francisco",
+   "away_rank": 30,
+   "home_rank": 1,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Joe Milton III",
+   "home_qb": "Brock Purdy",
+   "books": 8,
+   "mkt_spread": -17.5,
+   "mkt_total": 42.0,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": -17.0,
+    "px": -110,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "pt": 17.5,
+    "px": -116,
+    "book": "DraftKings"
+   },
+   "best_over": {
+    "pt": 41.5,
+    "px": 100,
+    "book": "ESPN BET"
+   },
+   "best_under": {
+    "pt": 42.5,
+    "px": -109,
+    "book": "BetRivers"
+   },
+   "open_spread": -17.5,
+   "open_total": 42.0,
+   "flags": [
+    "Philadelphia: Milton started 7 of 15"
+   ],
+   "model": {
+    "away_pts": 14.2,
+    "home_pts": 31.1,
+    "home_spread": -17.0,
+    "total": 45.3
+   },
+   "edge": 0.5,
+   "move": 0.0,
+   "total_edge": 3.3,
+   "total_move": 0.0,
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_DEN_NE",
+   "kickoff": "2027-01-04T01:20:00+00:00",
+   "away": "DEN",
+   "home": "NE",
+   "away_name": "Denver",
+   "home_name": "New England",
+   "away_rank": 13,
+   "home_rank": 11,
+   "neutral": false,
+   "started": false,
+   "away_qb": "Bo Nix",
+   "home_qb": "Tommy DeVito",
+   "books": 8,
+   "mkt_spread": 3.0,
+   "mkt_total": 38.5,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": 3.0,
+    "px": -105,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "pt": -3.0,
+    "px": -102,
+    "book": "Pinnacle"
+   },
+   "best_over": {
+    "pt": 38.0,
+    "px": -110,
+    "book": "BetOnline"
+   },
+   "best_under": {
+    "pt": 38.5,
+    "px": -105,
+    "book": "FanDuel"
+   },
+   "open_spread": 3.0,
+   "open_total": 38.5,
+   "flags": [
+    "New England: DeVito started 4 of 15"
+   ],
+   "model": {
+    "away_pts": 21.6,
+    "home_pts": 23.4,
+    "home_spread": -1.8,
+    "total": 45.0
+   },
+   "edge": -4.8,
+   "move": 0.0,
+   "pick": "New England +3",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": 6.5,
+   "total_move": 0.0,
+   "total_pick": "Over 38.5",
+   "total_side": "over",
+   "blocked": true
+  },
+  {
+   "game_id": "2026_17_HOU_GB",
+   "kickoff": "2027-01-05T01:15:00+00:00",
+   "away": "HOU",
+   "home": "GB",
+   "away_name": "Houston",
+   "home_name": "Green Bay",
+   "away_rank": 21,
+   "home_rank": 5,
+   "neutral": false,
+   "started": false,
+   "away_qb": "C.J. Stroud",
+   "home_qb": "Jordan Love",
+   "books": 8,
+   "mkt_spread": -3.5,
+   "mkt_total": 43.0,
+   "spread_src": "Pinnacle",
+   "best_home": {
+    "pt": -3.5,
+    "px": -102,
+    "book": "Pinnacle"
+   },
+   "best_away": {
+    "pt": 3.5,
+    "px": -108,
+    "book": "DraftKings"
+   },
+   "best_over": {
+    "pt": 43.0,
+    "px": -108,
+    "book": "Pinnacle"
+   },
+   "best_under": {
+    "pt": 43.5,
+    "px": -110,
+    "book": "BetRivers"
+   },
+   "open_spread": -3.5,
+   "open_total": 43.0,
+   "flags": [],
+   "model": {
+    "away_pts": 16.8,
+    "home_pts": 25.5,
+    "home_spread": -8.7,
+    "total": 42.2
+   },
+   "edge": -5.2,
+   "move": 0.0,
+   "pick": "Green Bay -3.5",
+   "pick_side": "home",
+   "market": "flat",
+   "total_edge": -0.8,
+   "total_move": 0.0,
+   "blocked": false
   }
  ],
  "teams": [
@@ -3556,13 +3800,13 @@
    "all_ats": {
     "w": 99,
     "l": 86,
-    "p": 5,
+    "p": 6,
     "pct": 0.535
    },
    "edge_ats": {
     "w": 63,
     "l": 49,
-    "p": 3,
+    "p": 4,
     "pct": 0.562
    },
    "edge_ats_clean": {
@@ -3574,20 +3818,20 @@
    "edge_ats_flagged": {
     "w": 31,
     "l": 26,
-    "p": 0,
+    "p": 1,
     "pct": 0.544
    },
    "su": {
-    "w": 120,
+    "w": 121,
     "l": 68,
     "p": 0,
-    "pct": 0.638
+    "pct": 0.64
    },
    "all_ou": {
-    "w": 87,
+    "w": 88,
     "l": 101,
     "p": 0,
-    "pct": 0.463
+    "pct": 0.466
    },
    "edge_ou": {
     "w": 41,
@@ -3871,7 +4115,7 @@
      "all": {
       "w": 7,
       "l": 7,
-      "p": 1,
+      "p": 2,
       "pct": 0.5
      }
     }
@@ -7505,6 +7749,25 @@
     "model_total": 53.9,
     "total_line": 57.5,
     "total_edge": -3.6,
+    "ou": "W"
+   },
+   {
+    "week": 16,
+    "away": "NYG",
+    "home": "DET",
+    "model": -10.8,
+    "line": -7.0,
+    "edge": -3.8,
+    "final": [
+     10,
+     17
+    ],
+    "qb_flag": true,
+    "ats": "P",
+    "su": "W",
+    "model_total": 48.3,
+    "total_line": 50.5,
+    "total_edge": -2.2,
     "ou": "W"
    }
   ]
