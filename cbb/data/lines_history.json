@@ -18972,5 +18972,113 @@
   "hardwood_live": -12.6,
   "torvik_total": 139.8,
   "hardwood_total_live": 140.4
+ },
+ "d326057374497f1602ae8d72ef618254": {
+  "date": "2026-12-28",
+  "away": "Gardner Webb",
+  "home": "Kentucky",
+  "neutral": false,
+  "close": -29.5,
+  "total": 145.5,
+  "torvik": -26.6,
+  "hardwood_live": -25.7,
+  "torvik_total": 148.1,
+  "hardwood_total_live": 143.4
+ },
+ "1c01d567fb86e496895ccc9337c1f16f": {
+  "date": "2026-12-28",
+  "away": "Jackson St.",
+  "home": "Mississippi",
+  "neutral": false,
+  "close": -33.5,
+  "total": 141.0,
+  "torvik": -28.4,
+  "hardwood_live": -34.0,
+  "torvik_total": 144.7,
+  "hardwood_total_live": 139.3
+ },
+ "6e25088f50cd8557f2fbf145a870ad55": {
+  "date": "2026-12-28",
+  "away": "Campbell",
+  "home": "Mississippi St.",
+  "neutral": false,
+  "close": -18.5,
+  "total": 153.0,
+  "torvik": -14.6,
+  "hardwood_live": -14.8,
+  "torvik_total": 150.4,
+  "hardwood_total_live": 152.3
+ },
+ "a356d27c94681d440ff9b7d7b815acdf": {
+  "date": "2026-12-28",
+  "away": "Stetson",
+  "home": "Central Arkansas",
+  "neutral": false,
+  "close": -14.0,
+  "total": 156.5,
+  "torvik": -11.7,
+  "hardwood_live": -14.9,
+  "torvik_total": 155.3,
+  "hardwood_total_live": 155.4
+ },
+ "5842eba937740ae02ed257b67881dc26": {
+  "date": "2026-12-28",
+  "away": "Washington St.",
+  "home": "LSU",
+  "neutral": false,
+  "close": -19.5,
+  "total": 151.5,
+  "torvik": -18.8,
+  "hardwood_live": -21.6,
+  "torvik_total": 152.6,
+  "hardwood_total_live": 153.4
+ },
+ "7fefbb55e86ca0d1c686e91830da7017": {
+  "date": "2026-12-28",
+  "away": "Louisiana Monroe",
+  "home": "Oklahoma",
+  "neutral": false,
+  "close": -27.5,
+  "total": 143.5,
+  "torvik": -19.1,
+  "hardwood_live": -18.8,
+  "torvik_total": 139.3,
+  "hardwood_total_live": 140.1
+ },
+ "187caecaf091f8458d10647c13cb7c38": {
+  "date": "2026-12-28",
+  "away": "West Florida",
+  "home": "Tarleton St.",
+  "neutral": false,
+  "close": -7.5,
+  "total": 139.5,
+  "torvik": -12.0,
+  "hardwood_live": -8.4,
+  "torvik_total": 141.6,
+  "hardwood_total_live": 147.0
+ },
+ "d98dd78f86ea6c6296b9191a1f193391": {
+  "date": "2026-12-28",
+  "away": "Incarnate Word",
+  "home": "Arizona",
+  "neutral": false,
+  "close": -36.5,
+  "total": 153.5,
+  "torvik": -33.6,
+  "hardwood_live": -35.7,
+  "torvik_total": 151.5,
+  "hardwood_total_live": 151.1
+ },
+ "05df94b23600bcb58539bac252393ba0": {
+  "date": "2026-12-28",
+  "away": "Cornell",
+  "home": "Washington",
+  "neutral": false,
+  "close": -16.5,
+  "total": 162.0,
+  "torvik": -11.8,
+  "hardwood_live": -8.5,
+  "torvik_total": 160.7,
+  "hardwood_total_live": 157.3
  }
 }

@@ -280,5 +280,119 @@
   "total": 134.5,
   "seen": "2026-12-28T23:16:21.257667+00:00",
   "home": "San Francisco"
+ },
+ "789fc672a7e1bc02e67870a13c325d88": {
+  "home_spread": -9.5,
+  "total": 135.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Brown"
+ },
+ "2e3854e1509bb52a433c352e3d493560": {
+  "home_spread": -5.5,
+  "total": 136.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "UMBC"
+ },
+ "35931a43d787307ffa531a7a3e48c54f": {
+  "home_spread": -28.5,
+  "total": 149.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Rutgers"
+ },
+ "869b6bd4addbc48bf1444c216ccffe09": {
+  "home_spread": 7.5,
+  "total": 146.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Albany"
+ },
+ "ad3fc7deb612309e97a2a69a9e70594c": {
+  "home_spread": -21.5,
+  "total": 144.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Maryland"
+ },
+ "6688e77371778ceffe39287aae615527": {
+  "home_spread": -38.5,
+  "total": 146.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Baylor"
+ },
+ "59ef96d3af11c50b6dfdba375bd716e2": {
+  "home_spread": -25.5,
+  "total": 144.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Villanova"
+ },
+ "e4a173ceedb6f9421a2c066a9df5c45b": {
+  "home_spread": -25.5,
+  "total": 167.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Georgia"
+ },
+ "ea1d74f219cf53aeb9855223398917da": {
+  "home_spread": -30.5,
+  "total": 140.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Tennessee"
+ },
+ "6998c04998d58c1929b3cff6a1dbad12": {
+  "home_spread": -7.5,
+  "total": 138.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Stephen F. Austin"
+ },
+ "6332da9069a03e48cf5ccd9ef72bd637": {
+  "home_spread": -49.5,
+  "total": 166.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Vanderbilt"
+ },
+ "e7c861bc2c867ccd818b687adefd750a": {
+  "home_spread": -23.5,
+  "total": 144.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Arkansas"
+ },
+ "ffb6d22da2bad13c50717a891e342c18": {
+  "home_spread": -15.5,
+  "total": 134.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Northwestern"
+ },
+ "a39adefe93f22a2750778176831ff38c": {
+  "home_spread": -36.5,
+  "total": 155.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Texas"
+ },
+ "37782b5beb6c3ce4ecaa24dda5ef13e2": {
+  "home_spread": -36.5,
+  "total": 135.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Iowa St."
+ },
+ "a6ce7034f83b9b72c2b06ff9f9d9ab76": {
+  "home_spread": -37.5,
+  "total": 157.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Kansas"
+ },
+ "023c8d59ffc66e982c5b9e1f58fa5c03": {
+  "home_spread": -36.5,
+  "total": 162.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Texas A&M"
+ },
+ "4e86110c5347ddc8124884803f79cfdd": {
+  "home_spread": -39.5,
+  "total": 155.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Auburn"
+ },
+ "f12b83cd3cfcf3896bc121d2f1996b2e": {
+  "home_spread": -18.5,
+  "total": 170.5,
+  "seen": "2026-12-29T12:45:50.827396+00:00",
+  "home": "Boise St."
  }
 }
