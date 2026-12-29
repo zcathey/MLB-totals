@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:46:18.118540+00:00",
+ "generated_at": "2026-12-29T15:47:11.984669+00:00",
  "mode": "picks",
  "ratings": {
   "status": "fresh",
@@ -11,7 +11,7 @@
  "lines": {
   "status": "ok",
   "events": 56,
-  "credits_remaining": "6"
+  "credits_remaining": "2"
  },
  "settings": {
   "hfa": 3.0,
@@ -2902,8 +2902,8 @@
    },
    "best_away": {
     "pt": 6.0,
-    "px": -115,
-    "book": "Pinnacle"
+    "px": -110,
+    "book": "Bovada"
    },
    "open_spread": -6.5,
    "open_total": 134.5,
