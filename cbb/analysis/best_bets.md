@@ -43,3 +43,4 @@ The one play the daily write-up rates highest. Paper trades until about mid-Dece
 | 2026-12-23 | Southeastern Louisiana at Dayton | Southeastern Louisiana +17 (Pinnacle −106) | 54-71 | DAY −16.5 | P |
 | 2026-12-28 | West Florida at Tarleton St. | Tarleton St. −8.5 (ESPN BET −110) | 70-77 | TAR −7.5 | L |
 | 2026-12-29 | Bethune-Cookman at Cincinnati | Bethune-Cookman +23.5 (BetRivers −117) | 59-94 | CIN −22.5 | L |
+| 2026-12-30 | New Haven at Nebraska | New Haven +37.5 (Bookmaker; lines from Maddux screenshot) |  |  | pending |
