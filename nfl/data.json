@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:09:16.561593+00:00",
+ "generated_at": "2026-12-31T20:28:13.733816+00:00",
  "mode": "picks",
  "season": 2026,
  "week": 17,
@@ -119,7 +119,7 @@
    "home_qb": "Justin Herbert",
    "books": 0,
    "mkt_spread": 7.5,
-   "mkt_total": 43.5,
+   "mkt_total": 44.5,
    "spread_src": "nflverse",
    "best_home": null,
    "best_away": null,
@@ -136,8 +136,8 @@
    },
    "edge": 1.8,
    "move": 0.5,
-   "total_edge": 0.7,
-   "total_move": -0.5,
+   "total_edge": -0.3,
+   "total_move": 0.5,
    "blocked": false
   },
   {
@@ -155,7 +155,7 @@
    "home_qb": "Daniel Jones",
    "books": 0,
    "mkt_spread": 2.5,
-   "mkt_total": 44.5,
+   "mkt_total": 45.5,
    "spread_src": "nflverse",
    "best_home": null,
    "best_away": null,
@@ -178,8 +178,8 @@
    "pick": "Atlanta +2.5",
    "pick_side": "home",
    "market": "flat",
-   "total_edge": 1.9,
-   "total_move": -0.5,
+   "total_edge": 0.9,
+   "total_move": 0.5,
    "blocked": true
   },
   {
@@ -232,8 +232,8 @@
    "away_qb": "Anthony Richardson",
    "home_qb": "Shedeur Sanders",
    "books": 0,
-   "mkt_spread": -5.5,
-   "mkt_total": 40.5,
+   "mkt_spread": -6.5,
+   "mkt_total": 41.5,
    "spread_src": "nflverse",
    "best_home": null,
    "best_away": null,
@@ -251,13 +251,10 @@
     "home_spread": -8.8,
     "total": 43.4
    },
-   "edge": -3.3,
-   "move": -1.0,
-   "pick": "Cleveland -5.5",
-   "pick_side": "home",
-   "market": "agrees",
-   "total_edge": 2.9,
-   "total_move": 0.5,
+   "edge": -2.3,
+   "move": -2.0,
+   "total_edge": 1.9,
+   "total_move": 1.5,
    "blocked": true
   },
   {
@@ -310,7 +307,7 @@
    "away_qb": "Josh Allen",
    "home_qb": "Kyle McCord",
    "books": 0,
-   "mkt_spread": 15.5,
+   "mkt_spread": 16.5,
    "mkt_total": 43.5,
    "spread_src": "nflverse",
    "best_home": null,
@@ -328,9 +325,9 @@
     "home_spread": 4.9,
     "total": 47.5
    },
-   "edge": -10.6,
-   "move": -1.5,
-   "pick": "Miami +15.5",
+   "edge": -11.6,
+   "move": -0.5,
+   "pick": "Miami +16.5",
    "pick_side": "home",
    "market": "agrees",
    "total_edge": 4.0,
@@ -353,7 +350,7 @@
    "away_qb": "Kirk Cousins",
    "home_qb": "Geno Smith",
    "books": 0,
-   "mkt_spread": 4.5,
+   "mkt_spread": 3.5,
    "mkt_total": 38.5,
    "spread_src": "nflverse",
    "best_home": null,
@@ -371,11 +368,11 @@
     "home_spread": -1.7,
     "total": 38.2
    },
-   "edge": -6.2,
-   "move": 0.0,
-   "pick": "NY Jets +4.5",
+   "edge": -5.2,
+   "move": -1.0,
+   "pick": "NY Jets +3.5",
    "pick_side": "home",
-   "market": "flat",
+   "market": "agrees",
    "total_edge": -0.3,
    "total_move": 1.0,
    "blocked": true
@@ -633,7 +630,7 @@
    "home_qb": "Jordan Love",
    "books": 0,
    "mkt_spread": -3.5,
-   "mkt_total": 41.5,
+   "mkt_total": 40.5,
    "spread_src": "nflverse",
    "best_home": null,
    "best_away": null,
@@ -653,8 +650,8 @@
    "pick": "Green Bay -3.5",
    "pick_side": "home",
    "market": "flat",
-   "total_edge": 0.8,
-   "total_move": -1.5,
+   "total_edge": 1.8,
+   "total_move": -2.5,
    "blocked": false
   }
  ],
@@ -3289,8 +3286,8 @@
     "px": -115,
     "book": "BetRivers"
    },
-   "close": -3.5,
-   "clv": 0.0,
+   "close": -3.0,
+   "clv": -0.5,
    "final": [
     28,
     34
@@ -3347,8 +3344,8 @@
     "px": -109,
     "book": "BetRivers"
    },
-   "close": -4.0,
-   "clv": 0.0,
+   "close": -3.5,
+   "clv": 0.5,
    "final": [
     16,
     10
@@ -3506,7 +3503,7 @@
    "pct": 0.625,
    "picks": 24,
    "avg_clv": -0.06,
-   "beat_close": 0.083
+   "beat_close": 0.125
   },
   "totals": {
    "w": 7,
@@ -3523,7 +3520,7 @@
    "p": 0,
    "pct": 0.2,
    "picks": 5,
-   "avg_clv": -0.2,
+   "avg_clv": -0.3,
    "beat_close": 0.0
   },
   "against": {
@@ -3532,8 +3529,8 @@
    "p": 0,
    "pct": 0.8,
    "picks": 5,
-   "avg_clv": 0.0,
-   "beat_close": 0.0
+   "avg_clv": 0.1,
+   "beat_close": 0.2
   }
  },
  "backtest": {

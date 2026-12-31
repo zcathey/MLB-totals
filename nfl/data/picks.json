@@ -935,8 +935,8 @@
    "px": -115,
    "book": "BetRivers"
   },
-  "close": -3.5,
-  "clv": 0.0,
+  "close": -3.0,
+  "clv": -0.5,
   "final": [
    28,
    34
@@ -993,8 +993,8 @@
    "px": -109,
    "book": "BetRivers"
   },
-  "close": -4.0,
-  "clv": 0.0,
+  "close": -3.5,
+  "clv": 0.5,
   "final": [
    16,
    10
