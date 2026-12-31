@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T12:45:52.929617+00:00",
- "mode": "open",
+ "generated_at": "2026-12-31T15:46:25.858824+00:00",
+ "mode": "picks",
  "ratings": {
   "status": "fresh",
   "updated": "2026-12-30T14:13:35+00:00",
@@ -18171,7 +18171,7 @@
  "hardwood": {
   "status": "ok",
   "games": 2330,
-  "new_games": 32,
+  "new_games": 0,
   "avg_eff": 106.99,
   "avg_tempo": 69.03,
   "prior_games": 2.0
