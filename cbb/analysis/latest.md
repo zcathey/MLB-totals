@@ -4,7 +4,7 @@
 
 **Best bet: none today.** There's no play where the model and the market agree. Best-bet record: **17-20-2** ([ledger](best_bets.md)).
 
-*The Odds API is back: `lines.status` is "ok" with 488 credits left, and today's picks run ([run 53160912817](https://github.com/zcathey/MLB-totals/actions/runs/53160912817)) succeeded and logged both picks. ⚠️ **The ratings are about 50 hours old.** The CSV was uploaded 9:13 AM ET Dec 30 (`ratings.updated`), so a fresh Torvik upload would help before tomorrow's bigger Saturday slate. Every pick is still a paper trade.*
+*The Odds API is back: `lines.status` is "ok" with 488 credits left, and today's picks run ([run 53160912817](https://github.com/zcathey/MLB-totals/actions/runs/53160912817)) succeeded and logged both picks. ⚠️ **The ratings are about 50 hours old.** The CSV was uploaded 9:13 AM ET Dec 30 (`ratings.updated`), so a fresh Torvik upload would help before tomorrow's bigger Saturday slate. **Update 1:40 PM ET:** Zach uploaded fresh ratings (through Dec 31 games). I re-projected today's slate with them, and nothing changes: the same two picks, with edges within 0.1 point, and no new plays. Every pick is still a paper trade.*
 
 ---
 
