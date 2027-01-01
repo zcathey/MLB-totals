@@ -1,72 +1,65 @@
-# CBB — Thursday, Dec 31, 2026
+# CBB — Friday, Jan 1, 2027
 
-**Card (1):** Cornell +32.5 at Gonzaga. *The lines come from ESPN's odds page, as it stood at 8:43 PM ET last night, because the Odds API is still out of credits.*
+**No plays today.** Torvik logged 2 picks on a 12-game New Year's Day slate, and the line has moved against both.
 
-**Best bet: Cornell +32.5 at Gonzaga (ESPN BET; price not shown), 8:00 PM ET.** Torvik (edge 7.2) and Hardwood (10.2) both pick it, and the line moved a point toward Cornell from the open. But it's a 32.5-point road dog in a stale snapshot, so check the current number first. Best-bet record: **17-19-2** ([ledger](best_bets.md)).
+**Best bet: none today.** There's no play where the model and the market agree. Best-bet record: **17-20-2** ([ledger](best_bets.md)).
 
-*⚠️ **The Odds API is still down** (`lines.status` "error 401", 0 credits). Today's picks run ([run](https://github.com/zcathey/MLB-totals/actions/runs/52993368819)) succeeded but logged nothing. I projected the card by hand from [ESPN's odds page](https://espn.com/mens-college-basketball/odds). It lists 34 of today's games, with ESPN BET's open and its line as of 8:43 PM ET Dec 30. That's about 14 hours before this write-up, and other books aren't shown. The "move" in this write-up is ESPN BET's open to that snapshot, not our own openers. **None of today's games are in `picks.json`**, so they won't get CLV or grades. Ratings were uploaded 9:13 AM ET yesterday (about 26 hours old now, about 35 hours by the late tips). Every pick is still a paper trade.*
+*The Odds API is back: `lines.status` is "ok" with 488 credits left, and today's picks run ([run 53160912817](https://github.com/zcathey/MLB-totals/actions/runs/53160912817)) succeeded and logged both picks. ⚠️ **The ratings are about 50 hours old.** The CSV was uploaded 9:13 AM ET Dec 30 (`ratings.updated`), so a fresh Torvik upload would help before tomorrow's bigger Saturday slate. Every pick is still a paper trade.*
 
 ---
 
-## Yesterday (Dec 30)
+## Yesterday (Dec 31)
 
-**Best bet: New Haven +37.5 at Nebraska, L.** Nebraska won 93-53, by 40, so it missed the cover by 2.5. That's another 37+ road dog run over. Best-bet record is now **17-19-2**.
+**Best bet: Cornell +32.5 at Gonzaga, L.** Gonzaga won **112-66**, by 46, so it missed the cover by 13.5. There's no closing line because the API was down. Best-bet record is now **17-20-2**. Best bets of 20+ points are now 10-11-1, and the last three (Bethune-Cookman, New Haven, Cornell) all lost by 35 or more. That's the weak spot the rules already warn about, and it keeps showing up.
 
-**Logged picks: none.** With no lines, nothing entered the log on Dec 30. The four "market against" passes from yesterday's write-up weren't logged either.
+**Logged picks: none.** The Odds API was out of credits on Dec 31, so nothing entered the log. For reference, the unlogged passes from yesterday's write-up, using ESPN finals:
 
-**Late grade from Dec 29:** New Orleans +38 at Kansas finished **93-58**, a Kansas win by 35 ([CBS](https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261229_NORL@KANSAS/)). That's a **cover (W)** on a market-against pass. It's still ungraded in `picks.json`. The reason is in Notes: ESPN now calls the school "LSU New Orleans".
+| Game | Pass/lean | Final | Would've |
+|---|---|---|---|
+| Marquette +1.5 at Creighton | market against | CREI 91-81 | L (pass helped) |
+| UL Monroe +15.5 at ODU | market against | ODU 68-61 | W (pass cost) |
+| James Madison −3.5 | near miss | JMU 96-93 | L by 0.5 |
+| UCSB −8.5 at Cal Baptist | Hardwood only | UCSB 64-57 | L |
 
-**Running record (Torvik log, unchanged since Dec 29)**
+**Late grade:** New Orleans +38 at Kansas (Dec 29, market against) is now graded **W** from the Odds API scores feed. That moved "against" to 156-162-3.
+
+**Running record (Torvik log)**
 
 | Bucket | W-L-P | Avg CLV | Beat close |
 |---|---|---|---|
-| All | 372-341-12 | +0.26 | 31.5% |
+| All | 373-341-12 | +0.26 | 31.5% |
 | Agrees | 92-91-7 | +0.12 | 22.6% |
-| Against | 155-162-3 | +0.22 | 28.6% |
+| Against | 156-162-3 | +0.22 | 28.6% |
 | Flat | 125-88-2 | +0.44 | 43.7% |
 
-In December, "agrees" is 49-62-7, "against" is 64-72-2 and "flat" is 31-31-1. The bucket we play is below break-even this month. Side logs: Hardwood 429-421-16 (+0.12 CLV), Torvik ×1.2 57-64-4 (+0.00).
+In December, "agrees" went 49-62-7, "against" 65-72-2 and "flat" 31-31-1. The bucket we actually play ran below break-even for the month, and its CLV is the weakest of the three. Side logs: Hardwood 429-421-16 (+0.12 CLV), where picks both models share are 203-172-7 (+0.32). Torvik ×1.2 is 57-65-4 (+0.00).
 
 ---
 
 ## Today's card
 
-Torvik has 3 picks among the 34 games: one "agrees" and two "against".
+No plays. Both Torvik picks have the market moving against them:
 
-| Pick | Line (ESPN BET) | Tip (ET) | Torvik | Hardwood | Move |
-|---|---|---|---|---|---|
-| **Cornell +32.5** | +32.5 | 8:00 PM | GONZ −25.3 | −22.3 | −33.5 → −32.5 |
-
-- **Cornell +32.5 (best bet).** Gonzaga is 7-5 and Torvik #16, but all five losses came against good teams (LSU, UCLA, Creighton twice, Michigan St.). Cornell is 8-6 and Torvik #213. It's a campus game at McCarthey Athletic Center, not a neutral site ([Spokesman-Review](https://www.spokesman.com/stories/2026/dec/23/gonzaga-taking-balanced-approach-to-longest-holida/)). Cornell is on the second stop of a Pacific Northwest trip and lost 85-64 at Washington on Monday after missing its first 13 shots ([FingerLakes1](https://www.fingerlakes1.com/2026/12/29/cornell-men-miss-their-first-13-shots-in-85-64-loss-at-washington/)).
-- **Injuries:** I found nothing current for either team. The Spokesman's Dec 23 piece mentions only Braden Huff's knee injury, which healed in August. That means none found, not confirmed healthy.
-- **Why it's a small play:** the 1-point move is modest, and it's ESPN BET's own number from last night. If the line is back to 33.5 or more this afternoon, the market isn't confirming any more and this becomes a pass. The Torvik ×1.2 shadow model has the edge at only 2.7, so it isn't a pick there. Best bets of 20+ points are 10-10-1 in the ledger, and the last three 20+ road dogs all lost by 35 or more. It's the only play, so it's the best bet by default.
+| Pick | Best line | Tip (ET) | Torvik / HW edge | Move |
+|---|---|---|---|---|
+| Canisius +13.5 at Marist | +13.5 (DraftKings −113) | 2:00 PM | 4.2 / 1.8 | MAR −12.5 → −13.5 |
+| Belmont +2 vs UIC | +2 (Pinnacle −118) | 5:00 PM | 3.9 / 4.4 | +1 → +2 |
 
 ---
 
 ## Logged but passing
 
-These aren't actually in the log, because there was no data run with lines.
-
-**Market against (2):**
-
-| Pick | Edge (Torvik / HW) | Move | Tip (ET) |
-|---|---|---|---|
-| Marquette +1.5 at Creighton | 3.5 / 6.1 | MARQ −1.5 → CREI −1.5 | 5:00 PM |
-| UL Monroe +15.5 at Old Dominion | 3.4 / 1.4 | −14.5 → −15.5 | 2:00 PM |
-
-- **Marquette:** both models pick it, but the line has swung 3 points or more toward Creighton. [Sportbusy](https://www.sportbusy.com/games/ncaam/14526498-marquette-golden-eagles-at-creighton-bluejays-2026-12-31/) has Marquette opening −2 and Creighton now −2.5, a 4.5-point swing. A possible reason: Marquette guard Nigel James Jr. hurt his hand in practice on Dec 21, and Marquette's Dec 28 release doesn't say whether he's back ([Marquette release](https://urbanmilwaukee.com/pressrelease/mubb-travels-to-creighton-for-new-years-eve-matchup/)). A move that size with possible injury news is exactly what the pass rule is for.
-- **Near miss (both models, line moving their way):** James Madison −3.5 vs Arkansas St. (Torvik 2.4, HW 2.9; the line moved from −2.5).
-- **Hardwood-only "agrees":** UC Santa Barbara −8.5 at Cal Baptist (HW 5.0, Torvik 1.0; the line moved from −7.5).
-- **Tempo flags:** none on these 34 games.
+- **Belmont +2 vs Illinois Chicago.** Both models have Belmont a small favorite (Torvik −1.9, Hardwood −2.4), but the market opened Belmont +1 and drifted to +2. It's logged as "against" in both the Torvik and Hardwood logs. It's an MVC game at Belmont, not a neutral site. I found no current injury news for either team. That means none found, not confirmed healthy. The move is only a point, so this is close to "flat". But under the rules it's a pass, and the Torvik ×1.2 shadow model also shows only 3.7.
+- **Canisius +13.5 at Marist.** It's a Torvik-only edge (Hardwood has Marist −11.7, much closer to the market), and the line moved a point toward Marist. Canisius is Torvik #359 of 365, so the model is projecting near the bottom of the ratings. I found no current injury news. Pass.
+- **Near misses:** UNC Asheville at USC Upstate (Torvik 2.2, line moved half a point toward Torvik's side), Charleston Southern at Longwood (Torvik 2.6, flat). Neither is a play.
+- **Tempo flags:** Iona at Siena (Siena tempo outlier, 78). No edge there anyway.
 
 ---
 
 ## Notes
 
-- **The Odds API key is still out of credits (HTTP 401, 0 remaining), for the second straight day.** Until the `ODDS_API_KEY` secret is topped up, there are no lines, picks, openers, closers or CLV. A manual `mode=picks` dispatch before tonight's tips would still log today's slate.
-- **Suggested alias:** ESPN now lists New Orleans as **"LSU New Orleans"**. It's in `games.json` → `unmatched` with 19 games. As a result, Hardwood has no rating for New Orleans, and the Dec 29 Kansas pick can't grade from ESPN. Suggested fix: add `'lsu new orleans': 'New Orleans'` to `ALIASES` in `generate_cbb.py`. The other unmatched ESPN names are non-D1 schools.
-- **Duplicate picks run again:** a second `picks` run started at 10:47 AM ET ([run 52993484551](https://github.com/zcathey/MLB-totals/actions/runs/52993484551)), 47 seconds after this task's run. It cost nothing today, but once the key has credits it will burn a few extra every day. Another scheduled task is still dispatching at 10:45.
-- **Unmatched teams (today's lines):** none. All 68 teams matched Torvik names.
-- **Neutral sites:** none. Every game on the list is on campus, including Gonzaga (McCarthey) and Creighton (CHI Health Center). No changes to `neutral.json`.
-- **Coverage gap:** ESPN's page doesn't list every game today. Sportsbook Review shows Eastern Kentucky at West Florida (5 PM ET), and ESPN's list doesn't have it. Games missing from the list weren't projected.
-- **Totals (tracking only):** nothing unusually large where the models agree. The biggest gaps (Troy-App St. under by Torvik, CSUN-Sacramento St. under by Hardwood) are each one model only, with the other near the market.
+- **⚠️ WVU at Kansas tomorrow is being projected as a neutral-site game, and it isn't.** It's at [Allen Fieldhouse](https://www.sportbusy.com/games/ncaam/14526561-west-virginia-mountaineers-at-kansas-jayhawks-2027-01-02/) (1:30 PM ET Jan 2). The flag comes from `neutral.json`: their November tournament meeting (`["Kansas", "West Virginia"]` under 2026-11-20) matches **any** Kansas–WVU game, because `neutral_pairs` in `generate_cbb.py` ignores the date key. As a result, the page shows WVU +8.5 as a 4.7-point Torvik edge (7.3 for Hardwood). With 3 points of home court it's about 1.7, so it's not a pick. **If this isn't fixed before tomorrow's 10:45 picks run, that run will log WVU +8.5 as a pick.** Suggested fix: build `neutral_pairs` as `(date, away, home)` and compare against the game's ET date (and the day before, like the ESPN check). I didn't edit the script or remove the November entry. No past logged pick was affected (I checked both logs). Other November pairings will come up again in conference play, so this matters beyond tomorrow.
+- **Duplicate picks run again:** a second `picks` run started at 10:47 AM ET ([run 53161041903](https://github.com/zcathey/MLB-totals/actions/runs/53161041903)), a minute after this task's run. With the key working again, that burns about 4 extra credits a day. Another scheduled task still seems to be dispatching at 10:45.
+- **Suggested alias (still open):** ESPN lists New Orleans as **"LSU New Orleans"** (19 games in `games.json` → `unmatched`). Add `'lsu new orleans': 'New Orleans'` to `ALIASES` in `generate_cbb.py` so Hardwood can rate New Orleans and its games can grade from ESPN. The other unmatched ESPN names are non-D1 schools. Today's lines had no unmatched teams.
+- **Neutral sites:** none on today's slate. No changes to `neutral.json`.
+- **Totals (tracking only):** **Niagara at Sacred Heart** stands out. The market total is 154, Torvik has 160.8 and Hardwood 165.6, so both models are 6.8+ over, with no tempo flag and a 6-point spread. That's a large gap for both models at once, worth watching in the BOTH AGREE tracker, but it isn't a pick.

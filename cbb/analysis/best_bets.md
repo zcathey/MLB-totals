@@ -2,7 +2,7 @@
 
 The one play the daily write-up rates highest. Paper trades until about mid-December. The line is the number at write-up time. "Close" is the closing home spread from `data/closers.json`. Nov 12 and Nov 17 are backfilled from the write-ups that named a top play.
 
-**Record: 17-19-2**
+**Record: 17-20-2**
 
 | Date | Best bet | Line (book) | Final | Close | Result |
 |---|---|---|---|---|---|
@@ -44,4 +44,4 @@ The one play the daily write-up rates highest. Paper trades until about mid-Dece
 | 2026-12-28 | West Florida at Tarleton St. | Tarleton St. −8.5 (ESPN BET −110) | 70-77 | TAR −7.5 | L |
 | 2026-12-29 | Bethune-Cookman at Cincinnati | Bethune-Cookman +23.5 (BetRivers −117) | 59-94 | CIN −22.5 | L |
 | 2026-12-30 | New Haven at Nebraska | New Haven +37.5 (Bookmaker; lines from Maddux screenshot) | 53-93 | n/a (no API lines) | L |
-| 2026-12-31 | Cornell at Gonzaga | Cornell +32.5 (ESPN BET, price not shown; ESPN odds snapshot 8:43 PM ET Dec 30) |  |  | pending |
+| 2026-12-31 | Cornell at Gonzaga | Cornell +32.5 (ESPN BET, price not shown; ESPN odds snapshot 8:43 PM ET Dec 30) | 66-112 | n/a (no API lines) | L |
