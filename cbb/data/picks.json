@@ -23547,7 +23547,15 @@
   "neutral": false,
   "logged": "2027-01-01T15:46:35.447138+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "final": [
+   54,
+   82
+  ],
+  "result": "L",
+  "final_src": "espn",
+  "close": -13.5,
+  "clv": 0.0
  },
  {
   "event_id": "be0c477711bf07b464662259c000e141",
@@ -23572,6 +23580,8 @@
   "neutral": false,
   "logged": "2027-01-01T15:46:35.447138+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": 2.0,
+  "clv": 0.0
  }
 ]

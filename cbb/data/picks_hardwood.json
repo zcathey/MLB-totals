@@ -28940,6 +28940,8 @@
   "neutral": false,
   "logged": "2027-01-01T15:46:35.447138+00:00",
   "site_neutral": false,
-  "neutral_missed": false
+  "neutral_missed": false,
+  "close": 2.0,
+  "clv": 0.0
  }
 ]

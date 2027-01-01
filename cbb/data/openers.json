@@ -466,5 +466,473 @@
   "total": 142.5,
   "seen": "2027-01-01T15:46:35.447138+00:00",
   "home": "Seattle"
+ },
+ "316c4961586b5dde357ac8f18e0b3703": {
+  "home_spread": -15.5,
+  "total": 154.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Baylor"
+ },
+ "af1e6d5a721eed6166795064118e8faa": {
+  "home_spread": -1.5,
+  "total": 139.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Campbell"
+ },
+ "374c5029567a4f56a3141cb34e564bb6": {
+  "home_spread": -16.5,
+  "total": 149.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Syracuse"
+ },
+ "85f375e17d4bfc1dfc027094c97ffb32": {
+  "home_spread": -3.5,
+  "total": 140.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Iowa"
+ },
+ "35789e9ee7a023ad37b0402edfd5369a": {
+  "home_spread": -8.5,
+  "total": 151.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Purdue"
+ },
+ "09ef376782057816e748d9eeb6a8bf58": {
+  "home_spread": -7.5,
+  "total": 140.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Xavier"
+ },
+ "d49279669b2b5b78b0cf974c3efb4647": {
+  "home_spread": -14.5,
+  "total": 142.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "VCU"
+ },
+ "c614a41e308002b27a03636bff985481": {
+  "home_spread": -5.5,
+  "total": 134.75,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Appalachian St."
+ },
+ "ef86d7c11444fd9f5964423ccc9c941d": {
+  "home_spread": 7.5,
+  "total": 144.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "The Citadel"
+ },
+ "b90d3916e51cb36fb3c4bb793e03ed5e": {
+  "home_spread": -7.5,
+  "total": 137.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "N.C. State"
+ },
+ "97a1698e91f15b685657466d098fb963": {
+  "home_spread": -9.5,
+  "total": 146.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Coastal Carolina"
+ },
+ "8554dc4cf599ef421e009e7db2f1ff72": {
+  "home_spread": -5.5,
+  "total": 130.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Georgia St."
+ },
+ "028454d213edee2b6b27d57d00d4b057": {
+  "home_spread": -7.75,
+  "total": 147.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Western Carolina"
+ },
+ "f40edfb2c2a5ddf6368f8396f055e866": {
+  "home_spread": -9.5,
+  "total": 147.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Akron"
+ },
+ "6c50092b8a9b76bbb903f836c090ba56": {
+  "home_spread": -8.75,
+  "total": 145.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Massachusetts"
+ },
+ "5c724c72cb1e898a75fc56d94394522f": {
+  "home_spread": -1.5,
+  "total": 162.25,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Bowling Green"
+ },
+ "12c396b861e66d52ee80721c28a293d6": {
+  "home_spread": -7.5,
+  "total": 143.25,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Kent St."
+ },
+ "b14c5a3b46e119078f8ef2183fa16b35": {
+  "home_spread": -1.5,
+  "total": 140.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "DePaul"
+ },
+ "173a84e6f67f564af2ca24b5b628b3b3": {
+  "home_spread": 1.5,
+  "total": 135.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Hampton"
+ },
+ "5a4acfc1abe1c8e883fc17ef44f6baed": {
+  "home_spread": -6.5,
+  "total": 150.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "UAB"
+ },
+ "7b528599a75118f917f35b41fec53640": {
+  "home_spread": -7.5,
+  "total": 144.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Miami OH"
+ },
+ "e3b4d08bf1a4008d6d0cb267f9046c40": {
+  "home_spread": -9.25,
+  "total": 161.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "William & Mary"
+ },
+ "9230f2d2af656a9d9bfac4dd44ff3030": {
+  "home_spread": -5.5,
+  "total": 148.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Northern Iowa"
+ },
+ "0e03968bc01703c40b1022fdc5727071": {
+  "home_spread": 3.5,
+  "total": 128.75,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Hofstra"
+ },
+ "31e5468435ec8e5209dd8aca5673a482": {
+  "home_spread": -11.25,
+  "total": 144.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "James Madison"
+ },
+ "30a059557a50285df549ecb3548a7b92": {
+  "home_spread": -4.5,
+  "total": 147.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Kennesaw St."
+ },
+ "46acbc467562b749027c2b9790ea7333": {
+  "home_spread": -2.5,
+  "total": 132.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Old Dominion"
+ },
+ "dd4c69807089784556c3138f4d80c32f": {
+  "home_spread": 6.0,
+  "total": 151.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Pittsburgh"
+ },
+ "40691a8b116eff5b082934bd7a5dbe18": {
+  "home_spread": -11.5,
+  "total": 161.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Michigan"
+ },
+ "7c9760bc3e0e0dfa4a30398154cd1f58": {
+  "home_spread": 2.5,
+  "total": 154.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Penn St."
+ },
+ "039c792c1441d6699e59dfb56e26f3f8": {
+  "home_spread": -11.5,
+  "total": 151.75,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Temple"
+ },
+ "b2b8391bc85864f828c1e503ca1953e8": {
+  "home_spread": 0.0,
+  "total": 150.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "UNC Greensboro"
+ },
+ "7997e9c222b145c841ff19c2c23b3e7b": {
+  "home_spread": -16.5,
+  "total": 145.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Duke"
+ },
+ "43a86cff0e52568723c063b52ae4f333": {
+  "home_spread": -5.5,
+  "total": 139.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Davidson"
+ },
+ "cb42a92a5efce2a17859599bb1e7d286": {
+  "home_spread": 3.5,
+  "total": 155.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Central Michigan"
+ },
+ "3356b4e25003c55ff4b8f4cd2e2c35c5": {
+  "home_spread": -3.5,
+  "total": 160.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Georgia Southern"
+ },
+ "7a21a9d39d03082657c11ad3cad0d315": {
+  "home_spread": -5.5,
+  "total": 156.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Valparaiso"
+ },
+ "9a8189937c0e36b3af5dc2bebefcbd48": {
+  "home_spread": -2.5,
+  "total": 165.25,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Sam Houston St."
+ },
+ "87d77c9f6714e930e3b453e245a6a4a1": {
+  "home_spread": -1.5,
+  "total": 149.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Wake Forest"
+ },
+ "9462bb29f21cdab13bebea22ef84f355": {
+  "home_spread": -7.5,
+  "total": 152.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Arkansas"
+ },
+ "f8344c618f85ddf11ceeec6c23487848": {
+  "home_spread": 1.25,
+  "total": 168.75,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Marshall"
+ },
+ "1fe7d025f68b899e68bafe98caa4b716": {
+  "home_spread": 1.5,
+  "total": 144.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Boston College"
+ },
+ "b9a0b2f114df51dbac13f7a26ca9afd5": {
+  "home_spread": -3.5,
+  "total": 160.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Utah Valley"
+ },
+ "fe8048f45c0310f3101015b0016a55f3": {
+  "home_spread": -11.0,
+  "total": 157.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Charleston"
+ },
+ "8409556354a5692c7f3e24c857a6bdbe": {
+  "home_spread": 4.5,
+  "total": 145.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "La Salle"
+ },
+ "cce30d6272f8559cd2b4334939bb005f": {
+  "home_spread": -0.75,
+  "total": 172.75,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Furman"
+ },
+ "32faa680ca94e0008fc7bd9dfd522aa6": {
+  "home_spread": -8.25,
+  "total": 146.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "George Washington"
+ },
+ "2365f5b3d396ce5c8b12ee4e0fd47c36": {
+  "home_spread": 1.5,
+  "total": 142.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Oklahoma"
+ },
+ "2bf5f163b152db34b4285b684e0bc5a1": {
+  "home_spread": -9.5,
+  "total": 135.25,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "New Mexico St."
+ },
+ "0c77b5646c774c6fc67f4f25781e0083": {
+  "home_spread": 1.5,
+  "total": 145.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Montana"
+ },
+ "187130ec418704ee20464c2cd6610faf": {
+  "home_spread": -10.25,
+  "total": 151.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Saint Louis"
+ },
+ "49e12550230f4a583c3896c73f071953": {
+  "home_spread": 7.5,
+  "total": 142.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "UC Riverside"
+ },
+ "0a4d6932b73ea2ae57dbcce1bf3e66cd": {
+  "home_spread": 11.5,
+  "total": 145.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Eastern Illinois"
+ },
+ "4dbd4049db9479015beaeae5308ddae1": {
+  "home_spread": 4.5,
+  "total": 138.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Rhode Island"
+ },
+ "1245f5a1b7951a9ed1de1621cf9dd63e": {
+  "home_spread": 7.0,
+  "total": 145.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Lindenwood"
+ },
+ "67bbb84a0b08bb0bfd95135f9e562cc2": {
+  "home_spread": -8.5,
+  "total": 147.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Southeast Missouri St."
+ },
+ "2d81daa3af207f0c14bb9a0eb76a7bdc": {
+  "home_spread": 6.5,
+  "total": 133.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Western Illinois"
+ },
+ "45de3fb04f92f1f867218ad27512ce82": {
+  "home_spread": 1.0,
+  "total": 144.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Samford"
+ },
+ "5877031b6e3f752d4d5208a6561a66cc": {
+  "home_spread": -4.5,
+  "total": 162.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Eastern Washington"
+ },
+ "0efd92f2b73699430fb881f4e35d91f2": {
+  "home_spread": -2.5,
+  "total": 145.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "San Jose St."
+ },
+ "6656cd9a44507fa1902fb85a73a1d36e": {
+  "home_spread": -9.5,
+  "total": 151.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Idaho"
+ },
+ "d5ade82e60437376af72703131eb51cd": {
+  "home_spread": -12.0,
+  "total": 144.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Illinois St."
+ },
+ "e22c5f703c4020cb1d9ae108c08aa282": {
+  "home_spread": 7.5,
+  "total": 146.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Jacksonville St."
+ },
+ "6dd9eda7b8e0bc029998c72044ab9fcf": {
+  "home_spread": -11.0,
+  "total": 142.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Liberty"
+ },
+ "813132f3a79fa52528a0820191b6fbad": {
+  "home_spread": 2.0,
+  "total": 146.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Idaho St."
+ },
+ "aac5de0752db9e44754b1d923ec2ac6f": {
+  "home_spread": -11.5,
+  "total": 139.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Louisville"
+ },
+ "f306f9bd4c9031f3034e131e372da8f0": {
+  "home_spread": 1.0,
+  "total": 148.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Richmond"
+ },
+ "e144b91f0f0dead74eea7de88215275e": {
+  "home_spread": 4.5,
+  "total": 146.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Maryland"
+ },
+ "d26e3e111bc725e8c13489f67d564f90": {
+  "home_spread": -14.0,
+  "total": 148.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Virginia"
+ },
+ "0d3840ec5394278159ce1badaf5ffe9d": {
+  "home_spread": 6.0,
+  "total": 157.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Cal St. Fullerton"
+ },
+ "f646962dbe759efa127c0b2820675c68": {
+  "home_spread": -10.0,
+  "total": 140.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "San Francisco"
+ },
+ "e5191981b3b81d5d05f188fbe603d593": {
+  "home_spread": -12.5,
+  "total": 154.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "UNC Wilmington"
+ },
+ "60d511e98eaf4dc9be9e7525d5397841": {
+  "home_spread": 7.5,
+  "total": 153.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Pacific"
+ },
+ "456bb0877daa3aa8d29f99a0192c5f62": {
+  "home_spread": -12.5,
+  "total": 155.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Oklahoma St."
+ },
+ "9b0a93c59de918b4b9abf3cc2fb7aeba": {
+  "home_spread": 13.5,
+  "total": 166.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Wisconsin"
+ },
+ "67651421024ad0cffcddfb6d4aed3084": {
+  "home_spread": 5.0,
+  "total": 154.0,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Portland"
+ },
+ "1ac26b28f70f9f479999a3212edfe283": {
+  "home_spread": -2.5,
+  "total": 155.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Sacramento St."
+ },
+ "da0d9cea49ca019f2b1e1cb7e6c111bb": {
+  "home_spread": -10.5,
+  "total": 152.5,
+  "seen": "2027-01-01T23:16:05.543273+00:00",
+  "home": "Saint Mary's"
  }
 }
