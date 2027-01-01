@@ -23523,5 +23523,55 @@
   "final_src": "espn",
   "close": -18.0,
   "clv": 0.0
+ },
+ {
+  "event_id": "8c4029dc5c2b1627434fddf5d274ec73",
+  "date": "2027-01-01",
+  "tip": "2027-01-01T19:00:00Z",
+  "away": "Canisius",
+  "home": "Marist",
+  "side": "away",
+  "pick": "Canisius +13.5",
+  "line": -13.5,
+  "model_spread": -9.3,
+  "edge": 4.2,
+  "market": "against",
+  "move_at_pick": -1.0,
+  "best": {
+   "pt": 13.5,
+   "px": -113,
+   "book": "DraftKings"
+  },
+  "hardwood_spread": -11.7,
+  "both_models": false,
+  "neutral": false,
+  "logged": "2027-01-01T15:46:35.447138+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
+ },
+ {
+  "event_id": "be0c477711bf07b464662259c000e141",
+  "date": "2027-01-01",
+  "tip": "2027-01-01T22:00:00Z",
+  "away": "Illinois Chicago",
+  "home": "Belmont",
+  "side": "home",
+  "pick": "Belmont +2",
+  "line": 2.0,
+  "model_spread": -1.9,
+  "edge": -3.9,
+  "market": "against",
+  "move_at_pick": 1.0,
+  "best": {
+   "pt": 2.0,
+   "px": -118,
+   "book": "Pinnacle"
+  },
+  "hardwood_spread": -2.4,
+  "both_models": true,
+  "neutral": false,
+  "logged": "2027-01-01T15:46:35.447138+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]

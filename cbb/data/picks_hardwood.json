@@ -28916,5 +28916,30 @@
   "final_src": "espn",
   "close": -14.5,
   "clv": 0.0
+ },
+ {
+  "event_id": "be0c477711bf07b464662259c000e141",
+  "date": "2027-01-01",
+  "tip": "2027-01-01T22:00:00Z",
+  "away": "Illinois Chicago",
+  "home": "Belmont",
+  "side": "home",
+  "pick": "Belmont +2",
+  "line": 2.0,
+  "model_spread": -2.4,
+  "edge": -4.4,
+  "market": "against",
+  "move_at_pick": 1.0,
+  "best": {
+   "pt": 2.0,
+   "px": -118,
+   "book": "Pinnacle"
+  },
+  "torvik_spread": -1.9,
+  "both_models": true,
+  "neutral": false,
+  "logged": "2027-01-01T15:46:35.447138+00:00",
+  "site_neutral": false,
+  "neutral_missed": false
  }
 ]
