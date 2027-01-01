@@ -4261,7 +4261,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -38.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   58,
+   93
+  ],
+  "final_src": "odds_api",
+  "result": "L"
  },
  {
   "event_id": "c4b75d40451085981ea3c9761d263944",

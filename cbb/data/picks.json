@@ -23186,7 +23186,13 @@
   "site_neutral": false,
   "neutral_missed": false,
   "close": -38.0,
-  "clv": 0.0
+  "clv": 0.0,
+  "final": [
+   58,
+   93
+  ],
+  "final_src": "odds_api",
+  "result": "W"
  },
  {
   "event_id": "4e5bd174a173b9eb136d3ee68fb68c7c",

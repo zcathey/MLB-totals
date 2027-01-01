@@ -328,5 +328,77 @@
   "total": 170.5,
   "seen": "2026-12-29T12:45:50.827396+00:00",
   "home": "Boise St."
+ },
+ "8c4029dc5c2b1627434fddf5d274ec73": {
+  "home_spread": -12.5,
+  "total": 131.0,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Marist"
+ },
+ "7368957faaec1b4bf8524ebfb168a02f": {
+  "home_spread": -5.5,
+  "total": 156.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Winthrop"
+ },
+ "7d65fa032a7a74195bb104295a1f07c5": {
+  "home_spread": 4.0,
+  "total": 134.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Manhattan"
+ },
+ "8ac5a8398bd1a495f71ebd50357ecf93": {
+  "home_spread": -5.5,
+  "total": 154.0,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Sacred Heart"
+ },
+ "f46cf046471187472bcfddb6cfd70b0b": {
+  "home_spread": -3.5,
+  "total": 131.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Quinnipiac"
+ },
+ "306adbec2cbf01e7840bccf442acfb2d": {
+  "home_spread": -1.5,
+  "total": 143.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "USC Upstate"
+ },
+ "706ddd597f8bd6c7e362ef0d510b126f": {
+  "home_spread": -8.0,
+  "total": 162.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Siena"
+ },
+ "9eb85c17dc63339be5ac93ef340d328c": {
+  "home_spread": -16.5,
+  "total": 154.0,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Murray St."
+ },
+ "68af42c668fabc145b027991b4bf6b3b": {
+  "home_spread": -1.5,
+  "total": 139.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Radford"
+ },
+ "be0c477711bf07b464662259c000e141": {
+  "home_spread": 1.0,
+  "total": 136.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Belmont"
+ },
+ "02b88c739a71904e3d56b4d8a114e37d": {
+  "home_spread": -3.5,
+  "total": 161.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Longwood"
+ },
+ "ccf526641364c7061383bd004a3f12f7": {
+  "home_spread": 9.5,
+  "total": 139.5,
+  "seen": "2027-01-01T12:45:51.944090+00:00",
+  "home": "Rider"
  }
 }
