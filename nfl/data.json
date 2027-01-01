@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-01T04:41:31.125601+00:00",
- "mode": "late",
+ "generated_at": "2027-01-01T20:46:09.964209+00:00",
+ "mode": "picks",
  "season": 2026,
  "week": 17,
- "through_week": 16,
+ "through_week": 17,
  "nflverse": {
   "schedule": "fresh",
   "stats": "fresh"
  },
  "lines": {
   "status": "ok",
-  "events": 16,
-  "credits_remaining": "498"
+  "events": 15,
+  "credits_remaining": "484"
  },
  "settings": {
   "points_base": 23.0,
@@ -32,55 +32,37 @@
    "away_name": "Baltimore",
    "home_name": "Cincinnati",
    "away_rank": 10,
-   "home_rank": 17,
+   "home_rank": 19,
    "neutral": false,
    "started": true,
    "away_qb": "Jacoby Brissett",
    "home_qb": "Joe Burrow",
-   "books": 3,
-   "mkt_spread": -6.5,
-   "mkt_total": 67.5,
-   "spread_src": "median",
-   "best_home": {
-    "pt": -6.5,
-    "px": -1800,
-    "book": "FanDuel"
-   },
-   "best_away": {
-    "pt": 6.5,
-    "px": 900,
-    "book": "ESPN BET"
-   },
-   "best_over": {
-    "pt": 67.5,
-    "px": 640,
-    "book": "FanDuel"
-   },
-   "best_under": {
-    "pt": 67.5,
-    "px": -1450,
-    "book": "FanDuel"
-   },
+   "books": 0,
+   "mkt_spread": -10.5,
+   "mkt_total": 52.5,
+   "spread_src": "nflverse",
+   "best_home": null,
+   "best_away": null,
+   "best_over": null,
+   "best_under": null,
    "open_spread": -10.0,
    "open_total": 51.5,
    "flags": [
-    "Baltimore: Brissett started 5 of 15"
+    "Baltimore: Brissett started 6 of 16"
    ],
    "model": {
-    "away_pts": 26.2,
-    "home_pts": 26.0,
-    "home_spread": 0.2,
-    "total": 52.2
+    "away_pts": 27.4,
+    "home_pts": 26.1,
+    "home_spread": 1.3,
+    "total": 53.5
    },
-   "edge": 6.7,
-   "move": 3.5,
-   "pick": "Baltimore +6.5",
+   "edge": 11.8,
+   "move": -0.5,
+   "pick": "Baltimore +10.5",
    "pick_side": "away",
-   "market": "agrees",
-   "total_edge": -15.3,
-   "total_move": 16.0,
-   "total_pick": "Under 67.5",
-   "total_side": "under",
+   "market": "against",
+   "total_edge": 1.0,
+   "total_move": 1.0,
    "blocked": true
   },
   {
@@ -91,7 +73,7 @@
    "away_name": "Washington",
    "home_name": "Jacksonville",
    "away_rank": 15,
-   "home_rank": 19,
+   "home_rank": 18,
    "neutral": false,
    "started": false,
    "away_qb": "Jayden Daniels",
@@ -107,8 +89,8 @@
    },
    "best_away": {
     "pt": 7.0,
-    "px": -116,
-    "book": "BetOnline"
+    "px": -115,
+    "book": "BetRivers"
    },
    "best_over": {
     "pt": 43.0,
@@ -117,24 +99,24 @@
    },
    "best_under": {
     "pt": 43.5,
-    "px": -105,
-    "book": "FanDuel"
+    "px": -108,
+    "book": "BetRivers"
    },
    "open_spread": -7.0,
    "open_total": 45.5,
    "flags": [],
    "model": {
-    "away_pts": 22.9,
-    "home_pts": 23.6,
-    "home_spread": -0.7,
-    "total": 46.4
+    "away_pts": 22.8,
+    "home_pts": 23.5,
+    "home_spread": -0.8,
+    "total": 46.3
    },
-   "edge": 6.3,
+   "edge": 6.2,
    "move": 0.0,
    "pick": "Washington +7",
    "pick_side": "away",
    "market": "flat",
-   "total_edge": 3.4,
+   "total_edge": 3.3,
    "total_move": -2.5,
    "blocked": false
   },
@@ -156,24 +138,24 @@
    "mkt_total": 44.0,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 7.5,
-    "px": -109,
+    "pt": 8.0,
+    "px": -112,
     "book": "BetRivers"
    },
    "best_away": {
     "pt": -7.0,
-    "px": -117,
-    "book": "Bovada"
+    "px": -115,
+    "book": "BetMGM"
    },
    "best_over": {
     "pt": 43.5,
-    "px": -115,
-    "book": "FanDuel"
+    "px": -122,
+    "book": "DraftKings"
    },
    "best_under": {
     "pt": 44.5,
-    "px": -114,
-    "book": "BetRivers"
+    "px": -113,
+    "book": "BetOnline"
    },
    "open_spread": 7.0,
    "open_total": 44.0,
@@ -181,12 +163,12 @@
    "model": {
     "away_pts": 26.7,
     "home_pts": 17.4,
-    "home_spread": 9.3,
-    "total": 44.2
+    "home_spread": 9.2,
+    "total": 44.1
    },
-   "edge": 1.8,
+   "edge": 1.7,
    "move": 0.5,
-   "total_edge": 0.2,
+   "total_edge": 0.1,
    "total_move": 0.0,
    "blocked": false
   },
@@ -213,9 +195,9 @@
     "book": "BetRivers"
    },
    "best_away": {
-    "pt": -2.0,
-    "px": -110,
-    "book": "BetOnline"
+    "pt": -1.5,
+    "px": -120,
+    "book": "ESPN BET"
    },
    "best_over": {
     "pt": 44.5,
@@ -234,17 +216,17 @@
     "Atlanta: Jones started 1 of 15"
    ],
    "model": {
-    "away_pts": 20.6,
-    "home_pts": 25.8,
+    "away_pts": 20.5,
+    "home_pts": 25.7,
     "home_spread": -5.2,
-    "total": 46.4
+    "total": 46.2
    },
    "edge": -7.7,
    "move": 0.0,
    "pick": "Atlanta +2.5",
    "pick_side": "home",
    "market": "flat",
-   "total_edge": 1.4,
+   "total_edge": 1.2,
    "total_move": 0.0,
    "blocked": true
   },
@@ -256,24 +238,24 @@
    "away_name": "Seattle",
    "home_name": "Carolina",
    "away_rank": 3,
-   "home_rank": 10,
+   "home_rank": 11,
    "neutral": false,
    "started": false,
    "away_qb": "Sam Darnold",
    "home_qb": "Bryce Young",
    "books": 8,
-   "mkt_spread": 3.5,
+   "mkt_spread": 4.0,
    "mkt_total": 45.5,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": 4.0,
-    "px": -112,
-    "book": "BetMGM"
+    "px": -107,
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": -3.5,
-    "px": -110,
-    "book": "FanDuel"
+    "px": -111,
+    "book": "DraftKings"
    },
    "best_over": {
     "pt": 45.0,
@@ -282,7 +264,7 @@
    },
    "best_under": {
     "pt": 45.5,
-    "px": -108,
+    "px": -109,
     "book": "Pinnacle"
    },
    "open_spread": 3.5,
@@ -292,11 +274,11 @@
     "away_pts": 24.5,
     "home_pts": 19.4,
     "home_spread": 5.1,
-    "total": 44.0
+    "total": 43.8
    },
-   "edge": 1.6,
-   "move": 0.0,
-   "total_edge": -1.5,
+   "edge": 1.1,
+   "move": 0.5,
+   "total_edge": -1.7,
    "total_move": 0.0,
    "blocked": false
   },
@@ -320,12 +302,12 @@
    "best_home": {
     "pt": -6.5,
     "px": -105,
-    "book": "FanDuel"
+    "book": "ESPN BET"
    },
    "best_away": {
-    "pt": 7.0,
-    "px": -115,
-    "book": "Bovada"
+    "pt": 6.5,
+    "px": -102,
+    "book": "Pinnacle"
    },
    "best_over": {
     "pt": 40.5,
@@ -344,14 +326,14 @@
     "Cleveland: Sanders started 5 of 15"
    ],
    "model": {
-    "away_pts": 17.3,
-    "home_pts": 26.1,
+    "away_pts": 17.2,
+    "home_pts": 26.0,
     "home_spread": -8.8,
-    "total": 43.4
+    "total": 43.2
    },
    "edge": -2.3,
    "move": -2.0,
-   "total_edge": 2.4,
+   "total_edge": 2.2,
    "total_move": 1.0,
    "blocked": true
   },
@@ -362,7 +344,7 @@
    "home": "DAL",
    "away_name": "NY Giants",
    "home_name": "Dallas",
-   "away_rank": 23,
+   "away_rank": 24,
    "home_rank": 23,
    "neutral": false,
    "started": false,
@@ -374,22 +356,22 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -2.5,
-    "px": -121,
-    "book": "BetRivers"
+    "px": -120,
+    "book": "FanDuel"
    },
    "best_away": {
     "pt": 3.0,
-    "px": -112,
-    "book": "BetMGM"
+    "px": -115,
+    "book": "ESPN BET"
    },
    "best_over": {
-    "pt": 53.5,
-    "px": -107,
-    "book": "DraftKings"
+    "pt": 53.0,
+    "px": -110,
+    "book": "BetMGM"
    },
    "best_under": {
     "pt": 53.5,
-    "px": -105,
+    "px": -111,
     "book": "Pinnacle"
    },
    "open_spread": -3.0,
@@ -399,11 +381,11 @@
     "away_pts": 25.7,
     "home_pts": 27.2,
     "home_spread": -1.5,
-    "total": 53.0
+    "total": 52.9
    },
    "edge": 1.0,
    "move": 0.5,
-   "total_edge": -0.5,
+   "total_edge": -0.6,
    "total_move": 0.0,
    "blocked": false
   },
@@ -426,8 +408,8 @@
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": 17.0,
-    "px": -107,
-    "book": "BetRivers"
+    "px": -118,
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": -16.0,
@@ -436,8 +418,8 @@
    },
    "best_over": {
     "pt": 43.5,
-    "px": -113,
-    "book": "BetRivers"
+    "px": -120,
+    "book": "FanDuel"
    },
    "best_under": {
     "pt": 44.5,
@@ -451,16 +433,16 @@
    ],
    "model": {
     "away_pts": 26.2,
-    "home_pts": 21.3,
-    "home_spread": 4.9,
-    "total": 47.5
+    "home_pts": 21.2,
+    "home_spread": 5.0,
+    "total": 47.4
    },
-   "edge": -12.1,
+   "edge": -12.0,
    "move": 0.0,
    "pick": "Miami +17",
    "pick_side": "home",
    "market": "flat",
-   "total_edge": 3.5,
+   "total_edge": 3.4,
    "total_move": 0.0,
    "blocked": true
   },
@@ -478,13 +460,13 @@
    "away_qb": "Kirk Cousins",
    "home_qb": "Geno Smith",
    "books": 8,
-   "mkt_spread": 4.5,
+   "mkt_spread": 4.0,
    "mkt_total": 37.5,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": 4.5,
-    "px": -116,
-    "book": "Pinnacle"
+    "px": -120,
+    "book": "FanDuel"
    },
    "best_away": {
     "pt": -3.5,
@@ -493,7 +475,7 @@
    },
    "best_over": {
     "pt": 37.5,
-    "px": -108,
+    "px": -112,
     "book": "BetRivers"
    },
    "best_under": {
@@ -512,11 +494,11 @@
     "home_spread": -1.7,
     "total": 38.2
    },
-   "edge": -6.2,
-   "move": 0.0,
-   "pick": "NY Jets +4.5",
+   "edge": -5.7,
+   "move": -0.5,
+   "pick": "NY Jets +4",
    "pick_side": "home",
-   "market": "flat",
+   "market": "agrees",
    "total_edge": 0.7,
    "total_move": 0.0,
    "blocked": true
@@ -529,7 +511,7 @@
    "away_name": "LA Rams",
    "home_name": "Tampa Bay",
    "away_rank": 7,
-   "home_rank": 26,
+   "home_rank": 27,
    "neutral": false,
    "started": false,
    "away_qb": "Matthew Stafford",
@@ -545,13 +527,13 @@
    },
    "best_away": {
     "pt": -3.5,
-    "px": -111,
-    "book": "Pinnacle"
+    "px": -112,
+    "book": "FanDuel"
    },
    "best_over": {
-    "pt": 39.5,
-    "px": -124,
-    "book": "BetRivers"
+    "pt": 40.0,
+    "px": -112,
+    "book": "BetMGM"
    },
    "best_under": {
     "pt": 40.5,
@@ -563,13 +545,13 @@
    "flags": [],
    "model": {
     "away_pts": 24.5,
-    "home_pts": 19.1,
+    "home_pts": 19.0,
     "home_spread": 5.5,
-    "total": 43.6
+    "total": 43.5
    },
    "edge": 2.0,
    "move": 0.0,
-   "total_edge": 3.1,
+   "total_edge": 3.0,
    "total_move": 0.0,
    "blocked": false
   },
@@ -580,7 +562,7 @@
    "home": "TEN",
    "away_name": "Pittsburgh",
    "home_name": "Tennessee",
-   "away_rank": 20,
+   "away_rank": 19,
    "home_rank": 31,
    "neutral": false,
    "started": false,
@@ -591,14 +573,14 @@
    "mkt_total": 38.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 3.0,
-    "px": -118,
-    "book": "DraftKings"
+    "pt": 2.5,
+    "px": 101,
+    "book": "Pinnacle"
    },
    "best_away": {
     "pt": -2.5,
-    "px": -110,
-    "book": "FanDuel"
+    "px": -113,
+    "book": "Pinnacle"
    },
    "best_over": {
     "pt": 38.0,
@@ -607,7 +589,7 @@
    },
    "best_under": {
     "pt": 38.5,
-    "px": -107,
+    "px": -108,
     "book": "BetRivers"
    },
    "open_spread": 1.0,
@@ -616,14 +598,14 @@
     "Pittsburgh: Howard started 1 of 15"
    ],
    "model": {
-    "away_pts": 22.6,
-    "home_pts": 18.5,
-    "home_spread": 4.1,
-    "total": 41.0
+    "away_pts": 22.4,
+    "home_pts": 18.4,
+    "home_spread": 4.0,
+    "total": 40.8
    },
-   "edge": 1.6,
+   "edge": 1.5,
    "move": 1.5,
-   "total_edge": 2.5,
+   "total_edge": 2.3,
    "total_move": 0.0,
    "blocked": true
   },
@@ -660,9 +642,9 @@
     "book": "BetOnline"
    },
    "best_under": {
-    "pt": 46.5,
-    "px": -105,
-    "book": "DraftKings"
+    "pt": 47.5,
+    "px": -122,
+    "book": "BetRivers"
    },
    "open_spread": 5.5,
    "open_total": 46.5,
@@ -693,7 +675,7 @@
    "away_name": "Detroit",
    "home_name": "Chicago",
    "away_rank": 4,
-   "home_rank": 18,
+   "home_rank": 17,
    "neutral": false,
    "started": false,
    "away_qb": "Jared Goff",
@@ -714,7 +696,7 @@
    },
    "best_over": {
     "pt": 49.0,
-    "px": -106,
+    "px": -105,
     "book": "BetOnline"
    },
    "best_under": {
@@ -757,27 +739,27 @@
    "home_qb": "Brock Purdy",
    "books": 8,
    "mkt_spread": -16.0,
-   "mkt_total": 39.5,
+   "mkt_total": 38.0,
    "spread_src": "Pinnacle",
    "best_home": {
     "pt": -15.5,
-    "px": -112,
-    "book": "DraftKings"
+    "px": -110,
+    "book": "ESPN BET"
    },
    "best_away": {
-    "pt": 16.5,
-    "px": -110,
-    "book": "FanDuel"
+    "pt": 17.0,
+    "px": -118,
+    "book": "BetRivers"
    },
    "best_over": {
-    "pt": 38.5,
-    "px": -114,
-    "book": "DraftKings"
+    "pt": 38.0,
+    "px": -113,
+    "book": "Pinnacle"
    },
    "best_under": {
     "pt": 39.5,
-    "px": -107,
-    "book": "BetRivers"
+    "px": -120,
+    "book": "FanDuel"
    },
    "open_spread": -17.5,
    "open_total": 42.0,
@@ -792,9 +774,9 @@
    },
    "edge": -0.9,
    "move": 1.5,
-   "total_edge": 5.9,
-   "total_move": -2.5,
-   "total_pick": "Over 39.5",
+   "total_edge": 7.4,
+   "total_move": -4.0,
+   "total_pick": "Over 38",
    "total_side": "over",
    "blocked": true
   },
@@ -816,9 +798,9 @@
    "mkt_total": 38.5,
    "spread_src": "Pinnacle",
    "best_home": {
-    "pt": 3.0,
-    "px": -117,
-    "book": "BetRivers"
+    "pt": 2.5,
+    "px": -102,
+    "book": "DraftKings"
    },
    "best_away": {
     "pt": -2.5,
@@ -827,13 +809,13 @@
    },
    "best_over": {
     "pt": 38.5,
-    "px": -109,
-    "book": "BetRivers"
+    "px": -110,
+    "book": "BetOnline"
    },
    "best_under": {
-    "pt": 39.0,
-    "px": -110,
-    "book": "BetMGM"
+    "pt": 39.5,
+    "px": -113,
+    "book": "BetRivers"
    },
    "open_spread": 3.0,
    "open_total": 38.5,
@@ -880,35 +862,35 @@
     "book": "Pinnacle"
    },
    "best_away": {
-    "pt": 4.0,
-    "px": -118,
+    "pt": 3.5,
+    "px": -108,
     "book": "BetRivers"
    },
    "best_over": {
-    "pt": 40.5,
-    "px": -117,
-    "book": "DraftKings"
+    "pt": 41.0,
+    "px": -110,
+    "book": "BetOnline"
    },
    "best_under": {
-    "pt": 41.5,
-    "px": -107,
+    "pt": 42.5,
+    "px": -120,
     "book": "BetRivers"
    },
    "open_spread": -3.5,
    "open_total": 43.0,
    "flags": [],
    "model": {
-    "away_pts": 16.9,
+    "away_pts": 16.8,
     "home_pts": 25.4,
     "home_spread": -8.6,
-    "total": 42.3
+    "total": 42.2
    },
    "edge": -5.1,
    "move": 0.0,
    "pick": "Green Bay -3.5",
    "pick_side": "home",
    "market": "flat",
-   "total_edge": 0.8,
+   "total_edge": 0.7,
    "total_move": -1.5,
    "blocked": false
   }
@@ -922,11 +904,11 @@
    "off_ypp": 6.326,
    "def_ypp": 4.895,
    "raw": 1.43,
-   "O": 1.192,
-   "D": 0.414,
+   "O": 1.191,
+   "D": 0.415,
    "adj": 1.606,
-   "sos_off": 0.177,
-   "sos_def": -0.004,
+   "sos_off": 0.179,
+   "sos_def": -0.006,
    "to_pg": 0.467,
    "margin_pg": 9.133,
    "opps": [
@@ -975,11 +957,11 @@
    "off_ypp": 5.874,
    "def_ypp": 4.708,
    "raw": 1.165,
-   "O": 0.586,
-   "D": 0.683,
-   "adj": 1.269,
-   "sos_off": 0.022,
-   "sos_def": 0.079,
+   "O": 0.578,
+   "D": 0.685,
+   "adj": 1.263,
+   "sos_off": 0.018,
+   "sos_def": 0.077,
    "to_pg": 0.467,
    "margin_pg": 7.333,
    "opps": [
@@ -999,7 +981,7 @@
     "NE",
     "SF"
    ],
-   "sos": 0.1,
+   "sos": 0.094,
    "rank": 2,
    "off_rank": 4,
    "def_rank": 3,
@@ -1024,11 +1006,11 @@
    "off_ypp": 5.431,
    "def_ypp": 4.272,
    "raw": 1.159,
-   "O": 0.07,
-   "D": 1.177,
-   "adj": 1.247,
-   "sos_off": -0.052,
-   "sos_def": 0.137,
+   "O": 0.068,
+   "D": 1.18,
+   "adj": 1.248,
+   "sos_off": -0.05,
+   "sos_def": 0.135,
    "to_pg": 0.267,
    "margin_pg": 7.6,
    "opps": [
@@ -1050,12 +1032,12 @@
    ],
    "sos": 0.085,
    "rank": 3,
-   "off_rank": 13,
+   "off_rank": 14,
    "def_rank": 1,
-   "sos_rank": 15,
+   "sos_rank": 13,
    "sos_off_rank": 21,
    "sos_def_rank": 5,
-   "prev_rank": 2,
+   "prev_rank": 3,
    "proj_pf": 23.4,
    "proj_pa": 15.9,
    "qb_starts": [
@@ -1078,10 +1060,10 @@
    "def_ypp": 5.018,
    "raw": 1.019,
    "O": 0.722,
-   "D": 0.24,
+   "D": 0.241,
    "adj": 0.963,
-   "sos_off": -0.004,
-   "sos_def": -0.055,
+   "sos_off": -0.001,
+   "sos_def": -0.058,
    "to_pg": 0.267,
    "margin_pg": 5.933,
    "opps": [
@@ -1127,10 +1109,10 @@
    "def_ypp": 4.864,
    "raw": 0.761,
    "O": 0.291,
-   "D": 0.561,
+   "D": 0.562,
    "adj": 0.852,
-   "sos_off": -0.024,
-   "sos_def": 0.112,
+   "sos_off": -0.02,
+   "sos_def": 0.109,
    "to_pg": 0.4,
    "margin_pg": 1.4,
    "opps": [
@@ -1154,8 +1136,8 @@
    "rank": 5,
    "off_rank": 9,
    "def_rank": 4,
-   "sos_rank": 14,
-   "sos_off_rank": 18,
+   "sos_rank": 13,
+   "sos_off_rank": 19,
    "sos_def_rank": 6,
    "prev_rank": 5,
    "proj_pf": 24.7,
@@ -1175,11 +1157,11 @@
    "off_ypp": 5.942,
    "def_ypp": 5.449,
    "raw": 0.493,
-   "O": 0.76,
-   "D": -0.072,
-   "adj": 0.688,
-   "sos_off": 0.127,
-   "sos_def": 0.064,
+   "O": 0.757,
+   "D": -0.063,
+   "adj": 0.694,
+   "sos_off": 0.128,
+   "sos_def": 0.07,
    "to_pg": -0.533,
    "margin_pg": 7.933,
    "opps": [
@@ -1199,12 +1181,12 @@
     "CHI",
     "DEN"
    ],
-   "sos": 0.192,
+   "sos": 0.198,
    "rank": 6,
    "off_rank": 2,
    "def_rank": 16,
-   "sos_rank": 10,
-   "sos_off_rank": 6,
+   "sos_rank": 8,
+   "sos_off_rank": 7,
    "sos_def_rank": 13,
    "prev_rank": 6,
    "proj_pf": 27.6,
@@ -1224,11 +1206,11 @@
    "off_ypp": 5.524,
    "def_ypp": 5.125,
    "raw": 0.399,
-   "O": 0.289,
-   "D": 0.343,
-   "adj": 0.632,
-   "sos_off": 0.075,
-   "sos_def": 0.154,
+   "O": 0.288,
+   "D": 0.345,
+   "adj": 0.633,
+   "sos_off": 0.077,
+   "sos_def": 0.153,
    "to_pg": -0.133,
    "margin_pg": 3.467,
    "opps": [
@@ -1248,7 +1230,7 @@
     "DAL",
     "SEA"
    ],
-   "sos": 0.229,
+   "sos": 0.23,
    "rank": 7,
    "off_rank": 9,
    "def_rank": 7,
@@ -1274,10 +1256,10 @@
    "def_ypp": 5.106,
    "raw": 0.284,
    "O": 0.062,
-   "D": 0.252,
+   "D": 0.253,
    "adj": 0.315,
-   "sos_off": -0.018,
-   "sos_def": 0.046,
+   "sos_off": -0.015,
+   "sos_def": 0.043,
    "to_pg": 0.333,
    "margin_pg": 0.467,
    "opps": [
@@ -1299,12 +1281,12 @@
    ],
    "sos": 0.028,
    "rank": 8,
-   "off_rank": 14,
+   "off_rank": 15,
    "def_rank": 9,
    "sos_rank": 17,
    "sos_off_rank": 18,
-   "sos_def_rank": 14,
-   "prev_rank": 10,
+   "sos_def_rank": 15,
+   "prev_rank": 8,
    "proj_pf": 23.4,
    "proj_pa": 21.5,
    "qb_starts": [
@@ -1325,8 +1307,8 @@
    "O": -0.418,
    "D": 0.692,
    "adj": 0.274,
-   "sos_off": 0.005,
-   "sos_def": 0.217,
+   "sos_off": 0.009,
+   "sos_def": 0.213,
    "to_pg": 0.2,
    "margin_pg": 2.867,
    "opps": [
@@ -1350,10 +1332,10 @@
    "rank": 9,
    "off_rank": 26,
    "def_rank": 2,
-   "sos_rank": 6,
+   "sos_rank": 7,
    "sos_off_rank": 15,
    "sos_def_rank": 1,
-   "prev_rank": 8,
+   "prev_rank": 9,
    "proj_pf": 20.5,
    "proj_pa": 18.8,
    "qb_starts": [
@@ -1374,18 +1356,18 @@
   {
    "team": "BAL",
    "name": "Baltimore",
-   "games": 15,
-   "record": "5-9-1",
-   "off_ypp": 5.506,
-   "def_ypp": 5.047,
-   "raw": 0.459,
-   "O": -0.011,
-   "D": 0.164,
-   "adj": 0.154,
-   "sos_off": -0.207,
-   "sos_def": -0.101,
-   "to_pg": -0.667,
-   "margin_pg": -3.533,
+   "games": 16,
+   "record": "5-10-1",
+   "off_ypp": 5.647,
+   "def_ypp": 5.096,
+   "raw": 0.551,
+   "O": 0.093,
+   "D": 0.154,
+   "adj": 0.247,
+   "sos_off": -0.241,
+   "sos_def": -0.067,
+   "to_pg": -0.688,
+   "margin_pg": -3.75,
    "opps": [
     "IND",
     "NO",
@@ -1401,25 +1383,26 @@
     "HOU",
     "TB",
     "PIT",
-    "CLE"
+    "CLE",
+    "CIN"
    ],
    "sos": -0.308,
    "rank": 10,
-   "off_rank": 17,
-   "def_rank": 11,
+   "off_rank": 13,
+   "def_rank": 12,
    "sos_rank": 30,
-   "sos_off_rank": 30,
+   "sos_off_rank": 32,
    "sos_def_rank": 22,
    "prev_rank": 10,
-   "proj_pf": 22.9,
-   "proj_pa": 22.0,
+   "proj_pf": 23.6,
+   "proj_pa": 22.1,
    "qb_starts": [
     [
-     "Lamar Jackson",
-     5
+     "Jacoby Brissett",
+     6
     ],
     [
-     "Jacoby Brissett",
+     "Lamar Jackson",
      5
     ],
     [
@@ -1440,11 +1423,11 @@
    "off_ypp": 5.724,
    "def_ypp": 5.489,
    "raw": 0.235,
-   "O": 0.459,
-   "D": -0.307,
+   "O": 0.452,
+   "D": -0.3,
    "adj": 0.152,
-   "sos_off": 0.045,
-   "sos_def": -0.132,
+   "sos_off": 0.042,
+   "sos_def": -0.128,
    "to_pg": 0.733,
    "margin_pg": 2.8,
    "opps": [
@@ -1465,14 +1448,14 @@
     "PIT"
    ],
    "sos": -0.087,
-   "rank": 10,
+   "rank": 11,
    "off_rank": 6,
    "def_rank": 26,
    "sos_rank": 21,
-   "sos_off_rank": 11,
+   "sos_off_rank": 12,
    "sos_def_rank": 25,
-   "prev_rank": 12,
-   "proj_pf": 25.8,
+   "prev_rank": 10,
+   "proj_pf": 25.7,
    "proj_pa": 24.8,
    "qb_starts": [
     [
@@ -1491,9 +1474,9 @@
    "raw": -0.167,
    "O": 0.234,
    "D": -0.093,
-   "adj": 0.141,
-   "sos_off": 0.193,
-   "sos_def": 0.112,
+   "adj": 0.142,
+   "sos_off": 0.197,
+   "sos_def": 0.109,
    "to_pg": -0.467,
    "margin_pg": -1.733,
    "opps": [
@@ -1513,14 +1496,14 @@
     "KC",
     "NYJ"
    ],
-   "sos": 0.305,
+   "sos": 0.306,
    "rank": 12,
    "off_rank": 11,
    "def_rank": 20,
    "sos_rank": 2,
    "sos_off_rank": 2,
    "sos_def_rank": 6,
-   "prev_rank": 9,
+   "prev_rank": 12,
    "proj_pf": 24.4,
    "proj_pa": 23.6,
    "qb_starts": [
@@ -1543,10 +1526,10 @@
    "def_ypp": 5.172,
    "raw": -0.194,
    "O": -0.198,
-   "D": 0.291,
-   "adj": 0.093,
-   "sos_off": 0.135,
-   "sos_def": 0.149,
+   "D": 0.29,
+   "adj": 0.092,
+   "sos_off": 0.138,
+   "sos_def": 0.145,
    "to_pg": 0.133,
    "margin_pg": 2.267,
    "opps": [
@@ -1573,7 +1556,7 @@
    "sos_rank": 3,
    "sos_off_rank": 6,
    "sos_def_rank": 3,
-   "prev_rank": 14,
+   "prev_rank": 13,
    "proj_pf": 21.8,
    "proj_pa": 21.3,
    "qb_starts": [
@@ -1591,11 +1574,11 @@
    "off_ypp": 5.369,
    "def_ypp": 5.5,
    "raw": -0.131,
-   "O": 0.153,
-   "D": -0.08,
-   "adj": 0.073,
-   "sos_off": 0.094,
-   "sos_def": 0.107,
+   "O": 0.146,
+   "D": -0.073,
+   "adj": 0.072,
+   "sos_off": 0.09,
+   "sos_def": 0.11,
    "to_pg": -0.867,
    "margin_pg": -7.267,
    "opps": [
@@ -1615,16 +1598,16 @@
     "WAS",
     "TB"
    ],
-   "sos": 0.202,
+   "sos": 0.201,
    "rank": 14,
    "off_rank": 12,
-   "def_rank": 19,
+   "def_rank": 17,
    "sos_rank": 8,
    "sos_off_rank": 9,
    "sos_def_rank": 6,
-   "prev_rank": 13,
+   "prev_rank": 14,
    "proj_pf": 23.9,
-   "proj_pa": 23.5,
+   "proj_pa": 23.4,
    "qb_starts": [
     [
      "Michael Penix Jr.",
@@ -1656,11 +1639,11 @@
    "off_ypp": 5.397,
    "def_ypp": 5.26,
    "raw": 0.137,
-   "O": 0.028,
-   "D": -0.073,
-   "adj": -0.045,
-   "sos_off": -0.06,
-   "sos_def": -0.126,
+   "O": 0.02,
+   "D": -0.071,
+   "adj": -0.051,
+   "sos_off": -0.064,
+   "sos_def": -0.128,
    "to_pg": 0.867,
    "margin_pg": -0.867,
    "opps": [
@@ -1680,15 +1663,15 @@
     "ATL",
     "MIN"
    ],
-   "sos": -0.185,
+   "sos": -0.192,
    "rank": 15,
-   "off_rank": 15,
-   "def_rank": 16,
+   "off_rank": 16,
+   "def_rank": 17,
    "sos_rank": 23,
    "sos_off_rank": 23,
    "sos_def_rank": 25,
-   "prev_rank": 19,
-   "proj_pf": 23.2,
+   "prev_rank": 15,
+   "proj_pf": 23.1,
    "proj_pa": 23.4,
    "qb_starts": [
     [
@@ -1709,11 +1692,11 @@
    "off_ypp": 5.149,
    "def_ypp": 5.019,
    "raw": 0.13,
-   "O": -0.255,
-   "D": 0.158,
-   "adj": -0.097,
-   "sos_off": -0.094,
-   "sos_def": -0.136,
+   "O": -0.262,
+   "D": 0.171,
+   "adj": -0.091,
+   "sos_off": -0.098,
+   "sos_def": -0.127,
    "to_pg": -0.067,
    "margin_pg": -1.0,
    "opps": [
@@ -1733,15 +1716,15 @@
     "NYG",
     "BAL"
    ],
-   "sos": -0.23,
+   "sos": -0.225,
    "rank": 16,
    "off_rank": 21,
    "def_rank": 11,
    "sos_rank": 26,
    "sos_off_rank": 26,
-   "sos_def_rank": 27,
-   "prev_rank": 18,
-   "proj_pf": 21.5,
+   "sos_def_rank": 25,
+   "prev_rank": 16,
+   "proj_pf": 21.4,
    "proj_pa": 22.0,
    "qb_starts": [
     [
@@ -1755,55 +1738,6 @@
    ]
   },
   {
-   "team": "CIN",
-   "name": "Cincinnati",
-   "games": 15,
-   "record": "10-5",
-   "off_ypp": 5.863,
-   "def_ypp": 5.769,
-   "raw": 0.094,
-   "O": 0.539,
-   "D": -0.665,
-   "adj": -0.126,
-   "sos_off": -0.014,
-   "sos_def": -0.209,
-   "to_pg": 0.533,
-   "margin_pg": 5.267,
-   "opps": [
-    "TB",
-    "HOU",
-    "PIT",
-    "JAX",
-    "MIA",
-    "BAL",
-    "TEN",
-    "ATL",
-    "PIT",
-    "WAS",
-    "NO",
-    "CLE",
-    "KC",
-    "CAR",
-    "IND"
-   ],
-   "sos": -0.223,
-   "rank": 17,
-   "off_rank": 5,
-   "def_rank": 30,
-   "sos_rank": 25,
-   "sos_off_rank": 17,
-   "sos_def_rank": 32,
-   "prev_rank": 15,
-   "proj_pf": 26.2,
-   "proj_pa": 27.0,
-   "qb_starts": [
-    [
-     "Joe Burrow",
-     15
-    ]
-   ]
-  },
-  {
    "team": "CHI",
    "name": "Chicago",
    "games": 15,
@@ -1812,10 +1746,10 @@
    "def_ypp": 5.819,
    "raw": -0.352,
    "O": 0.333,
-   "D": -0.484,
+   "D": -0.483,
    "adj": -0.151,
-   "sos_off": 0.176,
-   "sos_def": 0.022,
+   "sos_off": 0.179,
+   "sos_def": 0.019,
    "to_pg": 0.067,
    "margin_pg": 5.933,
    "opps": [
@@ -1836,13 +1770,13 @@
     "GB"
    ],
    "sos": 0.198,
-   "rank": 18,
+   "rank": 17,
    "off_rank": 8,
    "def_rank": 27,
    "sos_rank": 8,
    "sos_off_rank": 3,
    "sos_def_rank": 17,
-   "prev_rank": 16,
+   "prev_rank": 18,
    "proj_pf": 25.0,
    "proj_pa": 25.9,
    "qb_starts": [
@@ -1868,11 +1802,11 @@
    "off_ypp": 5.427,
    "def_ypp": 5.182,
    "raw": 0.245,
-   "O": -0.1,
-   "D": -0.072,
+   "O": -0.107,
+   "D": -0.065,
    "adj": -0.172,
-   "sos_off": -0.217,
-   "sos_def": -0.203,
+   "sos_off": -0.22,
+   "sos_def": -0.2,
    "to_pg": 0.4,
    "margin_pg": 9.933,
    "opps": [
@@ -1893,19 +1827,69 @@
     "DAL"
    ],
    "sos": -0.42,
-   "rank": 19,
+   "rank": 18,
    "off_rank": 18,
-   "def_rank": 16,
+   "def_rank": 17,
    "sos_rank": 32,
-   "sos_off_rank": 31,
-   "sos_def_rank": 31,
-   "prev_rank": 17,
+   "sos_off_rank": 30,
+   "sos_def_rank": 32,
+   "prev_rank": 19,
    "proj_pf": 22.4,
    "proj_pa": 23.4,
    "qb_starts": [
     [
      "Trevor Lawrence",
      15
+    ]
+   ]
+  },
+  {
+   "team": "CIN",
+   "name": "Cincinnati",
+   "games": 16,
+   "record": "11-5",
+   "off_ypp": 5.852,
+   "def_ypp": 5.891,
+   "raw": -0.039,
+   "O": 0.54,
+   "D": -0.765,
+   "adj": -0.225,
+   "sos_off": 0.001,
+   "sos_def": -0.19,
+   "to_pg": 0.562,
+   "margin_pg": 5.375,
+   "opps": [
+    "TB",
+    "HOU",
+    "PIT",
+    "JAX",
+    "MIA",
+    "BAL",
+    "TEN",
+    "ATL",
+    "PIT",
+    "WAS",
+    "NO",
+    "CLE",
+    "KC",
+    "CAR",
+    "IND",
+    "BAL"
+   ],
+   "sos": -0.189,
+   "rank": 19,
+   "off_rank": 5,
+   "def_rank": 31,
+   "sos_rank": 23,
+   "sos_off_rank": 16,
+   "sos_def_rank": 30,
+   "prev_rank": 17,
+   "proj_pf": 26.2,
+   "proj_pa": 27.6,
+   "qb_starts": [
+    [
+     "Joe Burrow",
+     16
     ]
    ]
   },
@@ -1917,11 +1901,11 @@
    "off_ypp": 4.825,
    "def_ypp": 4.803,
    "raw": 0.022,
-   "O": -0.622,
-   "D": 0.402,
-   "adj": -0.22,
-   "sos_off": -0.138,
-   "sos_def": -0.107,
+   "O": -0.635,
+   "D": 0.409,
+   "adj": -0.226,
+   "sos_off": -0.147,
+   "sos_def": -0.104,
    "to_pg": 0.4,
    "margin_pg": 0.667,
    "opps": [
@@ -1941,16 +1925,16 @@
     "BAL",
     "CAR"
    ],
-   "sos": -0.245,
-   "rank": 20,
+   "sos": -0.251,
+   "rank": 19,
    "off_rank": 30,
-   "def_rank": 6,
+   "def_rank": 5,
    "sos_rank": 27,
    "sos_off_rank": 27,
-   "sos_def_rank": 24,
+   "sos_def_rank": 23,
    "prev_rank": 20,
-   "proj_pf": 19.3,
-   "proj_pa": 20.6,
+   "proj_pf": 19.2,
+   "proj_pa": 20.5,
    "qb_starts": [
     [
      "Aaron Rodgers",
@@ -1974,11 +1958,11 @@
    "off_ypp": 5.203,
    "def_ypp": 5.12,
    "raw": 0.083,
-   "O": -0.335,
-   "D": 0.013,
+   "O": -0.341,
+   "D": 0.019,
    "adj": -0.322,
-   "sos_off": -0.228,
-   "sos_def": -0.181,
+   "sos_off": -0.23,
+   "sos_def": -0.178,
    "to_pg": 0.133,
    "margin_pg": 2.133,
    "opps": [
@@ -1998,12 +1982,12 @@
     "JAX",
     "PHI"
    ],
-   "sos": -0.409,
+   "sos": -0.408,
    "rank": 21,
    "off_rank": 23,
    "def_rank": 14,
    "sos_rank": 31,
-   "sos_off_rank": 32,
+   "sos_off_rank": 31,
    "sos_def_rank": 29,
    "prev_rank": 21,
    "proj_pf": 21.0,
@@ -2023,11 +2007,11 @@
    "off_ypp": 4.787,
    "def_ypp": 5.423,
    "raw": -0.636,
-   "O": -0.479,
-   "D": 0.1,
-   "adj": -0.378,
-   "sos_off": 0.044,
-   "sos_def": 0.21,
+   "O": -0.487,
+   "D": 0.102,
+   "adj": -0.384,
+   "sos_off": 0.04,
+   "sos_def": 0.209,
    "to_pg": -0.2,
    "margin_pg": -10.933,
    "opps": [
@@ -2047,14 +2031,14 @@
     "GB",
     "LAC"
    ],
-   "sos": 0.255,
+   "sos": 0.249,
    "rank": 22,
-   "off_rank": 28,
+   "off_rank": 29,
    "def_rank": 13,
    "sos_rank": 4,
    "sos_off_rank": 12,
-   "sos_def_rank": 2,
-   "prev_rank": 24,
+   "sos_def_rank": 1,
+   "prev_rank": 22,
    "proj_pf": 20.1,
    "proj_pa": 22.4,
    "qb_starts": [
@@ -2076,11 +2060,11 @@
    "off_ypp": 5.703,
    "def_ypp": 6.02,
    "raw": -0.318,
-   "O": 0.437,
-   "D": -0.876,
-   "adj": -0.439,
-   "sos_off": 0.044,
-   "sos_def": -0.169,
+   "O": 0.436,
+   "D": -0.869,
+   "adj": -0.433,
+   "sos_off": 0.046,
+   "sos_def": -0.165,
    "to_pg": -0.467,
    "margin_pg": -1.0,
    "opps": [
@@ -2100,16 +2084,16 @@
     "LA",
     "JAX"
    ],
-   "sos": -0.125,
+   "sos": -0.119,
    "rank": 23,
    "off_rank": 7,
    "def_rank": 32,
    "sos_rank": 22,
-   "sos_off_rank": 12,
+   "sos_off_rank": 11,
    "sos_def_rank": 28,
-   "prev_rank": 25,
+   "prev_rank": 23,
    "proj_pf": 25.6,
-   "proj_pa": 28.3,
+   "proj_pa": 28.2,
    "qb_starts": [
     [
      "Dak Prescott",
@@ -2125,11 +2109,11 @@
    "off_ypp": 5.047,
    "def_ypp": 5.416,
    "raw": -0.37,
-   "O": -0.298,
-   "D": -0.142,
+   "O": -0.297,
+   "D": -0.143,
    "adj": -0.44,
-   "sos_off": -0.035,
-   "sos_def": -0.039,
+   "sos_off": -0.031,
+   "sos_def": -0.043,
    "to_pg": 0.067,
    "margin_pg": -1.4,
    "opps": [
@@ -2149,14 +2133,14 @@
     "CLE",
     "DET"
    ],
-   "sos": -0.074,
-   "rank": 23,
+   "sos": -0.073,
+   "rank": 24,
    "off_rank": 22,
    "def_rank": 22,
    "sos_rank": 20,
    "sos_off_rank": 20,
    "sos_def_rank": 19,
-   "prev_rank": 25,
+   "prev_rank": 23,
    "proj_pf": 21.2,
    "proj_pa": 23.9,
    "qb_starts": [
@@ -2182,11 +2166,11 @@
    "off_ypp": 4.843,
    "def_ypp": 5.647,
    "raw": -0.804,
-   "O": -0.238,
-   "D": -0.227,
+   "O": -0.239,
+   "D": -0.225,
    "adj": -0.464,
-   "sos_off": 0.229,
-   "sos_def": 0.107,
+   "sos_off": 0.232,
+   "sos_def": 0.105,
    "to_pg": -0.667,
    "margin_pg": -12.467,
    "opps": [
@@ -2212,8 +2196,8 @@
    "def_rank": 25,
    "sos_rank": 1,
    "sos_off_rank": 1,
-   "sos_def_rank": 6,
-   "prev_rank": 22,
+   "sos_def_rank": 10,
+   "prev_rank": 25,
    "proj_pf": 21.6,
    "proj_pa": 24.4,
    "qb_starts": [
@@ -2243,11 +2227,11 @@
    "off_ypp": 4.825,
    "def_ypp": 5.578,
    "raw": -0.753,
-   "O": -0.367,
-   "D": -0.163,
-   "adj": -0.53,
-   "sos_off": 0.117,
-   "sos_def": 0.102,
+   "O": -0.369,
+   "D": -0.154,
+   "adj": -0.523,
+   "sos_off": 0.119,
+   "sos_def": 0.107,
    "to_pg": -0.4,
    "margin_pg": -7.733,
    "opps": [
@@ -2267,16 +2251,16 @@
     "SF",
     "MIA"
    ],
-   "sos": 0.22,
+   "sos": 0.226,
    "rank": 26,
    "off_rank": 25,
    "def_rank": 23,
-   "sos_rank": 6,
+   "sos_rank": 5,
    "sos_off_rank": 8,
-   "sos_def_rank": 10,
-   "prev_rank": 23,
+   "sos_def_rank": 6,
+   "prev_rank": 26,
    "proj_pf": 20.8,
-   "proj_pa": 24.0,
+   "proj_pa": 23.9,
    "qb_starts": [
     [
      "Justin Herbert",
@@ -2296,11 +2280,11 @@
    "off_ypp": 4.933,
    "def_ypp": 5.506,
    "raw": -0.573,
-   "O": -0.439,
-   "D": -0.092,
-   "adj": -0.531,
-   "sos_off": -0.062,
-   "sos_def": 0.101,
+   "O": -0.445,
+   "D": -0.085,
+   "adj": -0.53,
+   "sos_off": -0.065,
+   "sos_def": 0.104,
    "to_pg": 0.333,
    "margin_pg": 0.667,
    "opps": [
@@ -2321,15 +2305,15 @@
     "ATL"
    ],
    "sos": 0.039,
-   "rank": 26,
+   "rank": 27,
    "off_rank": 27,
    "def_rank": 20,
    "sos_rank": 16,
    "sos_off_rank": 23,
    "sos_def_rank": 10,
-   "prev_rank": 27,
-   "proj_pf": 20.4,
-   "proj_pa": 23.6,
+   "prev_rank": 26,
+   "proj_pf": 20.3,
+   "proj_pa": 23.5,
    "qb_starts": [
     [
      "Baker Mayfield",
@@ -2349,11 +2333,11 @@
    "off_ypp": 5.0,
    "def_ypp": 5.548,
    "raw": -0.548,
-   "O": -0.355,
-   "D": -0.189,
+   "O": -0.363,
+   "D": -0.182,
    "adj": -0.544,
-   "sos_off": -0.045,
-   "sos_def": 0.046,
+   "sos_off": -0.05,
+   "sos_def": 0.05,
    "to_pg": -0.333,
    "margin_pg": -3.0,
    "opps": [
@@ -2380,8 +2364,8 @@
    "sos_rank": 18,
    "sos_off_rank": 21,
    "sos_def_rank": 14,
-   "prev_rank": 29,
-   "proj_pf": 20.9,
+   "prev_rank": 28,
+   "proj_pf": 20.8,
    "proj_pa": 24.1,
    "qb_starts": [
     [
@@ -2404,9 +2388,9 @@
    "raw": -0.77,
    "O": 0.02,
    "D": -0.596,
-   "adj": -0.577,
-   "sos_off": 0.157,
-   "sos_def": 0.033,
+   "adj": -0.575,
+   "sos_off": 0.161,
+   "sos_def": 0.03,
    "to_pg": 0.467,
    "margin_pg": -4.467,
    "opps": [
@@ -2426,14 +2410,14 @@
     "DEN",
     "TEN"
    ],
-   "sos": 0.19,
+   "sos": 0.191,
    "rank": 29,
    "off_rank": 16,
    "def_rank": 28,
-   "sos_rank": 10,
+   "sos_rank": 11,
    "sos_off_rank": 5,
    "sos_def_rank": 16,
-   "prev_rank": 28,
+   "prev_rank": 29,
    "proj_pf": 23.1,
    "proj_pa": 26.6,
    "qb_starts": [
@@ -2455,11 +2439,11 @@
    "off_ypp": 4.555,
    "def_ypp": 5.31,
    "raw": -0.755,
-   "O": -0.923,
-   "D": -0.04,
+   "O": -0.922,
+   "D": -0.041,
    "adj": -0.963,
-   "sos_off": -0.168,
-   "sos_def": -0.043,
+   "sos_off": -0.163,
+   "sos_def": -0.048,
    "to_pg": -0.533,
    "margin_pg": -7.267,
    "opps": [
@@ -2483,9 +2467,9 @@
    "rank": 30,
    "off_rank": 32,
    "def_rank": 15,
-   "sos_rank": 24,
+   "sos_rank": 25,
    "sos_off_rank": 28,
-   "sos_def_rank": 19,
+   "sos_def_rank": 20,
    "prev_rank": 30,
    "proj_pf": 17.5,
    "proj_pa": 23.2,
@@ -2512,11 +2496,11 @@
    "off_ypp": 5.033,
    "def_ypp": 5.883,
    "raw": -0.85,
-   "O": -0.477,
-   "D": -0.673,
-   "adj": -1.15,
-   "sos_off": -0.2,
-   "sos_def": -0.102,
+   "O": -0.484,
+   "D": -0.665,
+   "adj": -1.149,
+   "sos_off": -0.204,
+   "sos_def": -0.099,
    "to_pg": -0.067,
    "margin_pg": -7.333,
    "opps": [
@@ -2539,10 +2523,10 @@
    "sos": -0.303,
    "rank": 31,
    "off_rank": 28,
-   "def_rank": 31,
+   "def_rank": 30,
    "sos_rank": 29,
    "sos_off_rank": 29,
-   "sos_def_rank": 22,
+   "sos_def_rank": 23,
    "prev_rank": 31,
    "proj_pf": 20.1,
    "proj_pa": 27.0,
@@ -2561,11 +2545,11 @@
    "off_ypp": 4.724,
    "def_ypp": 5.768,
    "raw": -1.043,
-   "O": -0.662,
-   "D": -0.647,
-   "adj": -1.309,
-   "sos_off": -0.076,
-   "sos_def": -0.192,
+   "O": -0.669,
+   "D": -0.641,
+   "adj": -1.31,
+   "sos_off": -0.08,
+   "sos_def": -0.19,
    "to_pg": -1.133,
    "margin_pg": -5.8,
    "opps": [
@@ -2585,7 +2569,7 @@
     "TEN",
     "CIN"
    ],
-   "sos": -0.269,
+   "sos": -0.27,
    "rank": 32,
    "off_rank": 31,
    "def_rank": 29,
@@ -3795,19 +3779,19 @@
   "summary": {
    "weeks": [
     4,
-    16
+    17
    ],
    "all_ats": {
-    "w": 99,
+    "w": 100,
     "l": 86,
     "p": 6,
-    "pct": 0.535
+    "pct": 0.538
    },
    "edge_ats": {
-    "w": 63,
+    "w": 64,
     "l": 49,
     "p": 4,
-    "pct": 0.562
+    "pct": 0.566
    },
    "edge_ats_clean": {
     "w": 32,
@@ -3816,22 +3800,22 @@
     "pct": 0.582
    },
    "edge_ats_flagged": {
-    "w": 31,
+    "w": 32,
     "l": 26,
     "p": 1,
-    "pct": 0.544
+    "pct": 0.552
    },
    "su": {
     "w": 121,
-    "l": 68,
+    "l": 69,
     "p": 0,
-    "pct": 0.64
+    "pct": 0.637
    },
    "all_ou": {
     "w": 88,
-    "l": 101,
+    "l": 102,
     "p": 0,
-    "pct": 0.466
+    "pct": 0.463
    },
    "edge_ou": {
     "w": 41,
@@ -4117,6 +4101,27 @@
       "l": 7,
       "p": 2,
       "pct": 0.5
+     }
+    },
+    {
+     "week": 17,
+     "ats": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "pct": null
+     },
+     "ou": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "pct": null
+     },
+     "all": {
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pct": 1.0
      }
     }
    ]
@@ -7769,6 +7774,25 @@
     "total_line": 50.5,
     "total_edge": -2.2,
     "ou": "W"
+   },
+   {
+    "week": 17,
+    "away": "BAL",
+    "home": "CIN",
+    "model": 0.2,
+    "line": -10.5,
+    "edge": 10.7,
+    "final": [
+     30,
+     37
+    ],
+    "qb_flag": true,
+    "ats": "W",
+    "su": "L",
+    "model_total": 52.2,
+    "total_line": 52.5,
+    "total_edge": -0.3,
+    "ou": "L"
    }
   ]
  }
